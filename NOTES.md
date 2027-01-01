@@ -4,9 +4,9 @@ What is known about the game, its compiler and its source. The numbers of the la
 
 ## State
 
-The 96 C files are all present. Of the 91 with functions, 69 match in full and 22 have [open functions](#open-functions). The other five contain only data. The headers, function list and 2,252 layout checks are complete.
+The 96 C files are all present. Of the 91 with functions, 70 match in full and 21 have [open functions](#open-functions). The other five contain only data. The headers, function list and 2,252 layout checks are complete.
 
-The build matches 1,672 of 1,724 functions and 610,176 of 718,100 bytes (84.97%). The four assembly files match in full. The separate table check found no differences in 10,710 initialised variables. In `nba/player.c`, 146 of 163 functions match, including shot and rebound velocities, possession changes and the player and referee drawing code.
+The build matches 1,673 of 1,724 functions and 611,684 of 718,100 bytes (85.18%). The four assembly files match in full. The separate table check found no differences in 10,710 initialised variables. In `nba/player.c`, 146 of 163 functions match, including shot and rebound velocities, possession changes and the player and referee drawing code.
 
 ## What the executable holds
 
@@ -72,10 +72,11 @@ The middle column gives the compiled length minus the original length in bytes, 
 
 ## The compiler
 
-SN Systems' `ee-gcc2.9-991111b`, `cc1.exe`, with `-O3 -g -G0 -ffast-math -fno-common -mvu0-use-vf0-vf31`; the assembler is Sony's `as` of 2.9-ee-991111. All 91 files have the same options.
+SN Systems' `ee-gcc2.9-991111b`, `cc1.exe`, with `-O3 -g -G0 -ffast-math -fno-common -mvu0-use-vf0-vf31`; the assembler is Sony's `as` of 2.9-ee-991111. All 91 files have the same options, but for one: `nba/plyrinfox.c` was compiled without optimisation, with `-O0` in place of `-O3` (`ownflags` in `config/toolchain.json`).
 
 - **SN's and not Sony's:** the debug info writes the limits of `int` and `long` in octal digits. Sony's compilers write 24, SN's 2.9 writes 44. All files of the game have 44, the libraries in the same executable 24.
 - **`-O3`:** the code of short functions stands inside of those that call them, although no word `inline` can be the reason: functions that end in a jump to another function are never put in, and even one of 8 bytes is called (`Atw_OptionsScreen`). Such functions come first in the executable, all others behind them, in the order of their declarations. Test files that were compiled with `-O2` keep the order of the source and all calls; with `-O3` they show the original's order.
+- **`-O0` for `nba/plyrinfox.c`:** its one function, `change_ostring_value`, has a frame pointer, alone among the 1,724, keeps all parameters and locals on the stack and reads them again for every statement. With `-O0` all 377 instructions and the debug records are identical. With `-O1` it has 221 instructions, and with `-O3` 222. No command line is recorded.
 - **`-ffast-math`:** `max.s` and `min.s` for a macro, `sqrt.s` without a check of its result, a multiplication for `x / 30.0f`.
 - **`-G0`:** no variable of the game stands in a small section, and none is reached through `$gp`.
 - **`-fno-common`:** variables without a value stand in `.data` among the others of their file.
@@ -95,11 +96,11 @@ SN Systems' `ee-gcc2.9-991111b`, `cc1.exe`, with `-O3 -g -G0 -ffast-math -fno-co
 | Sony's 2.9-991111-01 | 36 | 243 | `fade`, `intercept_time`, `norm2`, `Practice_CalcObjRGB` |
 | Sony's 2.9-990721 | 24 | 212 | |
 
-- **For which files that is proven:** 74 of the 91 files show `-O3`, by the order of their functions or by code of one function inside of another (261 functions have some). The other 17 are small, 55 functions together, and have nothing that could show it. `-ffast-math` shows only in `nba/`; nothing speaks against it in the other folders, but nothing there needs it either.
+- **For which files that is proven:** 74 of the 91 files show `-O3`, by the order of their functions or by code of one function inside of another (261 functions have some). `nba/plyrinfox.c` has `-O0`. The other 16 are small, 54 functions together, and have nothing that could show it. `-ffast-math` shows only in `nba/`; nothing speaks against it in the other folders, but nothing there needs it either.
 
 ## Records that differ from ours
 
-The debug records agree for 1,608 of 1,672 matched functions. The other 64 differ in the variables or blocks recorded for debugging. The `structure` notes in `match` also flag differences such as braces around single statements.
+The debug records agree for 1,609 of 1,673 matched functions. The other 64 differ in the variables or blocks recorded for debugging. The `structure` notes in `match` also flag differences such as braces around single statements.
 
 - In `player.c`, `show_hotspot_proc`, `airball_proc`, `freethrow_hide_arrows`, `smooth_dir_turn`, `plyr_bearing2` and `lineup_players_for_tipoff` each lack an empty block.
 
@@ -125,7 +126,7 @@ The debug records agree for 1,608 of 1,672 matched functions. The other 64 diffe
 
 ## Open functions
 
-The 52 functions below account for the remaining 107,924 bytes. Size is the original length in bytes. Differences count instructions in the comparison, including insertions and deletions. The comparison length can exceed the original length. A zero means the function matches when compiled with the named function.
+The 51 functions below account for the remaining 106,416 bytes. Size is the original length in bytes. Differences count instructions in the comparison, including insertions and deletions. The comparison length can exceed the original length. A zero means the function matches when compiled with the named function.
 
 | File | Function and draft | Bytes | Differences |
 |---|---|---:|---:|
@@ -165,7 +166,6 @@ The 52 functions below account for the remaining 107,924 bytes. Size is the orig
 | `nba/player.c` | [`_mode_tipoff`](notes/open/_mode_tipoff.c) | 1,200 | 9 of 300 |
 | `nba/plyrinfo.c` | [`freethrow_meter_proc`](notes/open/freethrow_meter_proc.c) | 1,568 | 16 of 392 |
 | `nba/plyrinfo.c` | [`update_arrows_proc`](notes/open/update_arrows_proc.c) | 2,812 | 110 of 703 |
-| `nba/plyrinfox.c` | [`change_ostring_value`](notes/open/change_ostring_value.c) | 1,508 | 445 edits over 377 |
 | `nba/replay.c` | [`build_plyr_quats`](notes/open/prep_frame_quats.c) | 472 | 0 with `prep_frame_quats` |
 | `nba/replay.c` | [`prep_frame_quats`](notes/open/prep_frame_quats.c) | 1,660 | 9 of 415 |
 | `nba/sel_.c` | [`spark_proc`](notes/open/spark_proc.c) | 312 | 29 of 78 |
@@ -188,7 +188,6 @@ The three dependent functions in `player.c` were checked with and without `playe
 
 - **Tournament screens.** In `hoopz_trn_showresults` three pointers use different stack slots (9 of 223 instructions). In `hoopz_find_nextgametoplay` the series tests and loop setup differ (28 differences over 144 instructions).
 - **Player displays.** `freethrow_meter_proc` differs after the second `beginobj` (16 of 392). `update_arrows_proc` differs in stack slots and registers during projection (110 of 703).
-- **`change_ostring_value`** appears to have been compiled without optimisation. Alone among 1,724 functions it has a frame pointer. Its parameters and locals are on the stack. The original has 377 instructions and our optimised version has 224. A build without optimisation has yet to be tried.
 - **Two differ in one decision of the compiler each:** `prealloc_sprites`, `readMpeg`; `GLIDE_guLoadTextureDirect` in more than one.
 - **Registers or places on the stack alone:** `vs_pups_proc`, `ptl_init`, `prep_frame_quats`, `Dribbler` (14 of 1,224 instructions; with 14 to 25 instructions more that leave no code all match, so some statements are missing that can't be seen). `select_question` (23 of 658, around one address). **More:** `transit_proc`, `att_none`, `ptl_draw`.
 - **`isAudioOK`** gives no code before `readMpeg` is there.

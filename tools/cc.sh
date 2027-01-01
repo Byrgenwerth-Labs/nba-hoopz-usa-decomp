@@ -105,13 +105,13 @@ hh_varargs() {
 
 # The files that were compiled with other flags than the rest:
 #   ownflags   FILE.c=FLAG,FLAG for each such file, or FOLDER/=FLAG,FLAG for all files below a folder, with a space between two:
-#              these flags stand in place of -O2. The longest name that fits counts
+#              these flags stand in place of the -O option. The longest name that fits counts
 #   fastmath   files that have -ffast-math as well
 #   nosmall    files that were compiled and assembled without small data: -G0 in place of -G8
 hh_flags() {                                                   # UNIT.c
-  local f=$cflags o=" $ownflags " n=$1
+  local f=$cflags o=" $ownflags " n=${1#./}
   while :; do
-    case $o in *" $n="*) o=${o#*" $n="}; o=${o%% *}; f=${f/-O2/${o//,/ }}; break;; esac
+    case $o in *" $n="*) o=${o#*" $n="}; o=${o%% *}; f=${f/-O[0-9s]/${o//,/ }}; break;; esac
     n=${n%/}
     case $n in */*) n=${n%/*}/;; *) break;; esac
   done

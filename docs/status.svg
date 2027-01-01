@@ -5,7 +5,7 @@
 </defs>
 <rect width="1200" height="440" fill="#0d1117"/>
 <text x="12" y="26" font-size="13" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Every function, in address order</text>
-<text x="12" y="50" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">1,672 of 1,724 functions matched</text>
+<text x="12" y="50" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">1,673 of 1,724 functions matched</text>
 <text x="426" y="26" font-size="13" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">Every source file, sized by its functions</text>
 <rect x="717.0" y="16" width="11" height="11" fill="#2ea043"/><text x="732.0" y="26" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">matched</text>
 <rect x="798.1" y="16" width="11" height="11" fill="#a4a61d"/><text x="813.1" y="26" font-size="11" fill="#f0f6fc" font-family="Verdana,Geneva,sans-serif">open</text>
@@ -81,9 +81,7 @@
 <rect x="0" y="153" width="198" height="9" fill="url(#c-matched)"/>
 <rect x="198" y="153" width="9" height="9" fill="url(#c-open)"/>
 <rect x="207" y="153" width="189" height="9" fill="url(#c-matched)"/>
-<rect x="0" y="162" width="27" height="9" fill="url(#c-matched)"/>
-<rect x="27" y="162" width="9" height="9" fill="url(#c-open)"/>
-<rect x="36" y="162" width="360" height="9" fill="url(#c-matched)"/>
+<rect x="0" y="162" width="396" height="9" fill="url(#c-matched)"/>
 <rect x="0" y="171" width="81" height="9" fill="url(#c-matched)"/>
 <rect x="81" y="171" width="18" height="9" fill="url(#c-open)"/>
 <rect x="99" y="171" width="297" height="9" fill="url(#c-matched)"/>
@@ -361,7 +359,7 @@
 <rect x="1161.1" y="396.4" width="13.5" height="11.8" fill="none" stroke="#0d1117" stroke-width="2"/>
 <rect x="1174.5" y="396.4" width="13.5" height="11.8" fill="#2ea043"/>
 <rect x="1174.5" y="396.4" width="13.5" height="11.8" fill="none" stroke="#0d1117" stroke-width="2"/>
-<rect x="1161.1" y="408.3" width="9.0" height="17.7" fill="#a4a61d"/>
+<rect x="1161.1" y="408.3" width="9.0" height="17.7" fill="#2ea043"/>
 <rect x="1161.1" y="408.3" width="9.0" height="17.7" fill="none" stroke="#0d1117" stroke-width="2"/>
 <rect x="1170.1" y="408.3" width="9.0" height="17.7" fill="#2ea043"/>
 <rect x="1170.1" y="408.3" width="9.0" height="17.7" fill="none" stroke="#0d1117" stroke-width="2"/>

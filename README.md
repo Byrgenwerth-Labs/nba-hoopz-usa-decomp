@@ -28,7 +28,7 @@
   <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
 </picture>
 
-**[52 C functions remain open](NOTES.md#open-functions)** across 22 files. Of the game's 1,724 C functions, 1,672 compile to the original instructions. Most of the remaining work in [player.c](src/nba/player.c) concerns movement, passing and the updates that run every frame. The [51 draft files](notes/open/) record what still differs. Two replay functions share a file.
+**[51 C functions remain open](NOTES.md#open-functions)** across 21 files. Of the game's 1,724 C functions, 1,673 compile to the original instructions. Most of the remaining work in [player.c](src/nba/player.c) concerns movement, passing and the updates that run every frame. The [50 draft files](notes/open/) record what still differs. Two replay functions share a file.
 
 The executable preserves the original types, names, files and line numbers. All 2,252 layout checks pass. All four assembly files match across 93,064 bytes. The [libraries](NOTES.md#library-comparison) match in 754 of 810 functions (130,104 of 154,788 bytes).
 
@@ -55,7 +55,7 @@ You need your own copy of the game. Run the commands below from the root of `nba
    SN's program is a Windows one and runs through WSL as it is. The scripts are written for Windows; plain Linux isn't tested.
 3. `python tools/extract.py`, then `python tools/build.py --types`: all 2,252 layout checks must pass.
 4. Build the C tools with the host `gcc` in WSL: `wsl.exe -e make -C tools`. They go to `build/bin/`. Then `python tools/models.py` writes the 3D models of your executable into three headers, which git leaves out.
-5. `python tools/compare.py` must end with exit code 0 (now `1672 of 1724 functions match (610,176 of 718,100 bytes, 84.97%)`), and `wsl.exe -e build/bin/rules` must report 0 [match] findings.
+5. `python tools/compare.py` must end with exit code 0 (now `1673 of 1724 functions match (611,684 of 718,100 bytes, 85.18%)`), and `wsl.exe -e build/bin/rules` must report 0 [match] findings.
 6. For the libraries, install the additional tools below and run `python tools/named.py`. Exit code 1 is expected while library functions remain open.
 
 <details>
@@ -122,7 +122,7 @@ A function counts as matched when its length and every instruction are identical
 
 <img src="docs/status.svg" alt="C functions by address and by source file" width="780">
 
-<!-- status:figures -->1,672 of 1,724 functions matched (96.98%), 610,176 of 718,100 bytes (84.97%).
+<!-- status:figures -->1,673 of 1,724 functions matched (97.04%), 611,684 of 718,100 bytes (85.18%).
 
 Each square on the left represents a C function in address order. Green means matched and yellow-green means open. On the right, each file is sized by its function count and fills from the bottom as functions match.
 
@@ -190,7 +190,7 @@ The C library (newlib) and GCC's library in `named/` are other people's work und
 | Compiler | SN Systems ProDG for PS2, `ee-gcc2.9-991111b` (`cc1.exe`), C |
 | Assembler | Sony's `as` of 2.9-ee-991111 |
 | Preprocessor | Sony's `2.9-ee-991111a` |
-| Flags | `-O3 -g -G0 -ffast-math -fno-common -mvu0-use-vf0-vf31` for all files, assembler `-g -G0` |
+| Flags | `-O3 -g -G0 -ffast-math -fno-common -mvu0-use-vf0-vf31` for all files but `nba/plyrinfox.c`, which has `-O0` in place of `-O3`; assembler `-g -G0` |
 
 </details>
 <details>

@@ -9,5 +9,6 @@
   "original": "C:\\source\\NBA\\Code",
   "workdir": "",
   "prefix": "./",
-  "encoding": "cp1252"
+  "encoding": "cp1252",
+  "ownflags": "nba/plyrinfox.c=-O0"
 }

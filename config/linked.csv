@@ -37,7 +37,7 @@ nba/particle.c,2960,no,2 functions are not in its object
 nba/player.c,112920,no,17 functions are not in its object
 nba/plyrinf_.c,4524,no,.text: 25 of 1138 words differ
 nba/plyrinfo.c,27024,no,2 functions are not in its object
-nba/plyrinfox.c,1508,no,1 functions are not in its object
+nba/plyrinfox.c,1508,no,.text: 3 of 377 words differ
 nba/pmisc.c,848,no,.text: 5 of 212 words differ
 nba/practice.c,908,no,.text: 7 of 229 words differ
 nba/putil.c,6644,no,.text: 1 of 1667 words differ
