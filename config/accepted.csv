@@ -1,0 +1,54 @@
+function,form,text,evidence
+GS_SetDisplayEnvironment,uses,SYNC,"2: seven sync.l, one behind each register that is written (19621C to 1962F0, lines 89 to 133)"
+FloatToInt,asm,,"2: mfc1 v0,f0 and mtc1 v0,f0 in front of cvt.w.s and swc1 (_sysinfo.h, lines 299 to 302): C has no form that sends a number from a float register through a whole-number register and back to convert it"
+GS_RenderTriFan,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+GS_RenderTriStrip,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+GS_RenderTri,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+GS_RenderQuad,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+GS_RenderQuad2,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+transform_verts,asm,,"2: lqc2, vmulax to vadd and sqc2 (1A030C to 1A031C and 1A0360 to 1A0388, lines 1368 and 1395): the vector unit, which C can't give"
+transform_vertsbias,asm,,"2: lqc2, vmulax to vadd and sqc2 (1A0470 to 1A0480 and 1A0518 to 1A0540, lines 1460 and 1488): the vector unit, which C can't give"
+clip_triangle_t,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+clip_triangle_t3,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+draw_tris_ds_noclip,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+draw_tris_noclip,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+draw_jersey_tris,words,FloatToInt,"2: _sysinfo.h, lines 299 to 302, stands in the function for each x and y; see FloatToInt"
+handler_endimage,uses,ExitHandler,"2: sync.l and ei stand together at 1AFFFC (line 293), at the end of the handler"
+DebugBreak,asm,,"2: break (code 0) at 1972DC and nop at 1972E0 on lines 42 and 43 of an inline function without parameters, whose two empty blocks the records have; the same five times in GS_TextureLoad. C gives a break only with code 7, for a division"
+voBufIncCount,uses,DISABLE_INTERRUPTS ENABLE_INTERRUPTS,"2: di, sync.p, mfc0 of the status register and ei, which C can't give; stat is a recorded variable of the function (1AF6A8 to 1AF714, lines 68 and 75)"
+setD3_CHCR,uses,DISABLE_INTERRUPTS ENABLE_INTERRUPTS,"2: di, sync.p, mfc0 of the status register and ei, which C can't give; stat is a recorded variable of the function (1AED78 to 1AEDD8, lines 78 and 82)"
+setD4_CHCR,uses,DISABLE_INTERRUPTS ENABLE_INTERRUPTS,"2: di, sync.p, mfc0 of the status register and ei, which C can't give; stat is a recorded variable of the function (1AEDE8 to 1AEE48, lines 87 and 91)"
+vblankHandler,uses,ENABLE_INTERRUPTS ExitHandler,"2: ei alone at 1AFE4C (line 248), and sync.l with ei at 1AFF48 (line 278), in front of the two ends of the handler"
+vblankHandler,volatile,isCountVblank,2: 4 of 113 instructions differ without; startDisplay 3 of 18
+vblankHandler,volatile,vblankCount,2: 3 of 113 instructions differ without: the slot behind a call stays empty
+vblankHandler,volatile,oddeven,2: 14 of 113 instructions differ without: all four bytes are loaded where two would do
+vblankHandler,volatile,handler_error,2: 3 of 113 instructions differ without: it is read back right after it is set
+turn_transit_on,volatile,plates_on,"6: 13 of 57 instructions differ without, turn_transit_off 18 of 39: it is loaded again for each comparison"
+hoopz_run_until_chosen_option,words,goto again,10: 50 of 97 instructions differ with a do-while or while (1) in its place
+hoopz_option_controls,words,goto again,10: 22 to 31 of about 90 instructions differ with any of five loop forms in its place
+player_select_roster_cntrl,words,goto next_pos1,10: 24 of 1050 instructions differ with k == j in place of this jump
+player_select_roster_cntrl,words,goto next_pos2,10: the second of three like jumps; 24 of 1050 instructions differ with k == j in place of the first
+player_select_roster_cntrl,words,goto next_pos3,10: the third of three like jumps; 24 of 1050 instructions differ with k == j in place of the first
+pre_game_scrns,words,while (1) {,10: the endless default of the switch; 16 of 285 instructions differ without: the original has a branch to itself (original line 609)
+drone_inboundinit,words,i += 3;,"7: a statement that left no code, behind i = rndrng0(3); two lines of the original are free there (3333, 3334), and without a statement 12 of 175 instructions differ; i++ and three other forms match too, so which it was is a guess; nothing reads i"
+title_screen,words,goto retry,"9: 2 of 170 instructions differ with each of six loop forms (while, do, do with a local, for with a condition, for (;;) and while (1) with break): a nop in front of the loop"
+pass_to_speech,words,<= 40.0f) {,"9: an empty branch; the tests stand on lines 961 and 963 of the original, a line between them is free; 4 of 169 instructions differ with &&, !(<=) &&, nested ifs or a local for the distance"
+render_node_mpc_reflect,words,goto render_children,"4: 4 of 317 instructions differ with <=, !(>), 100 >= or one && condition in its place"
+_ani_vstreamtoend,words,ticks = 0;,"4: a statement that left no code, a guess: both numbers are kept as floats in $f20 and $f21 over the call, lines 2581 to 2592 of the original are free, and 27 of 91 instructions differ without a comparison of both; three different contents match"
+choose_positions_process,words,goto retry_up,"4: 47 to 174 of 441 instructions differ with each of nine loop forms; the closest is do { } while (!PadMoved)"
+choose_positions_process,words,goto retry_down,"4: the second of two like jumps, see goto retry_up"
+game_over,words,goto season_menu,"9: 25 to 50 of about 312 instructions differ with each of five loop forms"
+game_over,words,goto playoff_menu,"9: the second of two like jumps, see goto season_menu; neither label is aligned, as the head of a loop would be"
+draw_world_object,words,} while (0);,"9: a lone nop in front of the label and line 1780 for the end of the loop show a real loop; 44 to 52 of 100 instructions differ without it"
+game_clock_proc,words,cmos_ticks_per_second = 60;,"9: two equal arms; the listing has both comparisons of game_mode, and 2 to 30 of 204 instructions differ without them"
+scroll_advert_1,words,cur_img = 4;,"9: 10 of 114 instructions differ without it, and 7 of 116 with >= 4 or > 3; line 2471 of the original is free for it"
+scroll_advert_2,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+scroll_advert_3,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+scroll_advert_4,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+scroll_advert_5,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+scroll_advert_6,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+scroll_advert_7,words,cur_img = 4;,"9: the same in each of scroll_advert_1 to 7, see scroll_advert_1"
+hoopz_draft_players,words,goto again,"11: 244 to 462 instructions differ with ten loop forms"
+hoopz_season_show_table,words,goto redraw,"11: 54 to 340 of 521 instructions differ with twelve loop forms"
+hoopz_torney_chose_random_team,words,goto again,"11: four other forms differ in 9 to 60 instructions here and 19 to 98 in hoopz_torney_setup"
+clip_line_to_screen,words,goto out_of_bounds,"11: four other forms differ in 40 to 175 of 474 instructions"

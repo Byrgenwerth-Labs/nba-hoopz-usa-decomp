@@ -1,0 +1,17 @@
+header,name,first,last
+goose/ostrings.c,set_char_state,171,208
+goose/ostrings.c,set_shadow_state,213,243
+goose/ostrings.c,create_string,346,376
+goose/sprites.c,insert_alpha_snode,540,620
+nba/cambot.c,calc_accel,658,663
+nba/cambot.c,eval_spline,1698,1718
+nba/putil.c,SameText,428,435
+nba/putil.c,FEM_fopen,1191,1193
+nba/putil.c,FEM_fread,1199,1202
+nba/record.c,compare_win_streaks,635,644
+system/common/_sysinfo.h,FloatToInt,299,302
+system/ps2/gstex.c,DebugBreak,42,43
+system/ps2/mov/defs.h,DmaAddr,52,53
+system/ps2/mov/defs.h,UncAddr,57,58
+system/ps2/mov/vibuf.c,IsPtsInRegion,62,64
+system/ps2/ss.c,set_master_volume,285,287

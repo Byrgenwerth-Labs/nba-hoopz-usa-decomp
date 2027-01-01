@@ -1,0 +1,73 @@
+; vu1.dsm -- Send a GIF packet or transform four triangles in place
+; My_dma_start uploads the program to VU1. No EE caller has been identified.
+; Entry 0 sends the packet at quadword 0. Its end delay slot clears VI01.
+; On continuation, read the matrix at 0..3 and keep the GIF header at 4.
+    .data
+
+    .global My_dma_start
+My_dma_start:
+    DMAcnt 22
+    VIFNOP
+
+    ; Upload 43 pairs starting at micro address zero.
+    MPG 0x000, 43
+    NOP                                       IADDIU VI09, VI00, 0
+    NOP[E]                                    XGKICK VI09
+    NOP                                       IADDIU VI01, VI00, 0
+    NOP                                       IADDIU VI10, VI00, 4
+    NOP                                       IADDI VI02, VI00, 4
+    NOP                                       LQI.xyzw VF02, (VI01++)
+    NOP                                       LQI.xyzw VF03, (VI01++)
+    NOP                                       LQI.xyzw VF04, (VI01++)
+    NOP                                       LQI.xyzw VF05, (VI01++)
+    NOP                                       IADDI VI01, VI01, 1
+
+; Each face has one header followed by three vertices.
+_$Face_Loop:
+Face_Loop:
+    NOP                                       IADDI VI01, VI01, 1
+    NOP                                       IADDI VI03, VI00, 3
+
+; Multiply by the matrix, divide by w and store with four fractional bits.
+_$Vertex_Loop:
+Vertex_Loop:
+    NOP                                       LQ.xyzw VF06, 0(VI01)
+    MULAx.xyzw ACC, VF02, VF06x               NOP
+    MADDAy.xyzw ACC, VF03, VF06y              NOP
+    MADDAz.xyzw ACC, VF04, VF06z              NOP
+    MADDw.xyzw VF07, VF05, VF06w              NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       DIV Q, VF00w, VF07w
+    NOP                                       WAITQ
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    MULq.xyzw VF07, VF07, Q                   NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    FTOI4.xyzw VF07, VF07                     NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       SQI.xyzw VF07, (VI01++)
+    NOP                                       IADDI VI03, VI03, -1
+    NOP                                       NOP
+    NOP                                       IBNE VI03, VI00, Vertex_Loop
+    NOP                                       NOP
+    NOP                                       IADDI VI02, VI02, -1
+    NOP                                       NOP
+    NOP                                       IBNE VI02, VI00, Face_Loop
+    NOP                                       NOP
+    NOP[E]                                    XGKICK VI10
+    .EndMPG
+    VIFNOP
+    VIFNOP
+    .EndDmaData
+
+    DMAend 0
+    VIFNOP
+    VIFNOP
+    .EndDmaData

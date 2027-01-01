@@ -1,0 +1,5 @@
+address,file,section,size
+0x001A2E28,system/ps2/proc.s,.text,376
+0x003240E0,nba/plyrseqd.s,.data,90272
+0x009851F0,system/ps2/ramfont.s,.data,2032
+0x0099A520,system/ps2/vu1.dsm,.vudata,384

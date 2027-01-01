@@ -1,0 +1,1725 @@
+address,size,file,static,name,prototype,header,line,end
+0x001000B8,12,goose/draw.c,,set_bgnd_color,void set_bgnd_color(int color),,6,7
+0x001000C8,12,goose/draw.c,,get_bgnd_color,int get_bgnd_color(void),,11,12
+0x001000D8,488,goose/fonts.c,,create_font,"font_node_t *create_font(font_info_t *fi, int id)",,12,141
+0x001002C0,56,goose/fonts.c,,get_font_handle,font_node_t *get_font_handle(int id),,144,170
+0x001002F8,128,goose/fonts.c,,get_char_image_info,"image_info_t *get_char_image_info(int id, char val)",,173,196
+0x00100378,72,goose/fonts.c,,get_font_height,int get_font_height(int id),,199,214
+0x001003C0,248,goose/gfader.c,,load_gamma_table,void load_gamma_table(void),,39,100
+0x001004B8,88,goose/gfader.c,,fade,"void fade(float target, int ticks, void (*callback)())",,105,112
+0x00100510,76,goose/gfader.c,,black_screen,void black_screen(void),,122,124
+0x00100560,80,goose/gfader.c,,normal_screen,void normal_screen(void),,117,119
+0x001005B0,120,goose/mthread.c,,sleep,void sleep(int t),,52,85
+0x00100628,40,goose/mthread.c,,die,void die(int cause),,96,102
+0x00100650,556,goose/mthread.c,,process_dispatch,void process_dispatch(void),,150,310
+0x00100880,52,goose/mthread.c,,qcreate,"struct process_node *qcreate(char *name, int process_id, void (*entry_func)(), int arg1, int arg2, int arg3, int arg4)",,328,339
+0x001008B8,52,goose/mthread.c,,iqcreate,"struct process_node *iqcreate(char *name, int process_id, void (*entry_func)(), int arg1, int arg2, int arg3, int arg4)",,351,363
+0x001008F0,12,goose/mthread.c,,draw_enable,void draw_enable(int val),,366,369
+0x00100900,280,goose/object.c,static,add_object_block,void add_object_block(void),,37,99
+0x00100A18,140,goose/object.c,,delete_object,void delete_object(struct object_node *on),,222,254
+0x00100AA8,228,goose/object.c,,create_object,"struct object_node *create_object(char *name, int id, int flags, int draw_order, void *object_data, void (*object_draw_func)())",,107,144
+0x00100B90,76,goose/object.c,,delete_object_id,void delete_object_id(int id),,267,280
+0x00100BE0,104,goose/object.c,,delete_multiple_objects,"void delete_multiple_objects(int id, int mask)",,288,302
+0x00100C48,68,goose/object.c,,hide_multiple_objects,"void hide_multiple_objects(int id, int mask)",,342,352
+0x00100C90,68,goose/object.c,,unhide_multiple_objects,"void unhide_multiple_objects(int id, int mask)",,356,366
+0x00100CD8,100,goose/object.c,,clear_object_list,void clear_object_list(void),,309,338
+0x00100D40,100,goose/object.c,,draw_3d_objects,void draw_3d_objects(void),,370,396
+0x00100DA8,52,goose/object.c,,hide_all_3d_objects,void hide_all_3d_objects(void),,400,410
+0x00100DE0,52,goose/object.c,,unhide_all_3d_objects,void unhide_all_3d_objects(void),,414,424
+0x00100E18,256,goose/object.c,,prealloc_objects,void prealloc_objects(int count),,446,489
+0x00100F18,184,goose/object.c,static,insert_object,void insert_object(struct object_node *pobj),,151,215
+0x00100FD0,472,goose/ostrings.c,static,apply_justification,"void apply_justification(int num, float width, float height)",,107,167
+0x001011A8,536,goose/ostrings.c,static,decode_escape,char *decode_escape(char *seq),,248,338
+0x001013C0,1056,goose/ostrings.c,static,_oputs,"void _oputs(char *str, ostring_t *string)",,383,508
+0x001017E0,312,goose/ostrings.c,,get_string_width,int get_string_width(char *str),,512,559
+0x00101918,300,goose/ostrings.c,,oputs,ostring_t *oputs(char *str),,563,585
+0x00101A48,40,goose/ostrings.c,static,free_string,void free_string(ostring_t *string),,589,595
+0x00101A70,304,goose/ostrings.c,,change_string_state,void change_string_state(ostring_t *string),,704,760
+0x00101BA0,48,goose/ostrings.c,,set_text_position,"void set_text_position(int x, int y, float z)",,42,44
+0x00101BD0,76,goose/ostrings.c,,set_text_font,void set_text_font(int font_id),,49,57
+0x00101C20,12,goose/ostrings.c,,set_text_color,void set_text_color(int color),,65,66
+0x00101C30,12,goose/ostrings.c,,set_text_bgnd_color,void set_text_bgnd_color(int color),,70,71
+0x00101C40,12,goose/ostrings.c,,set_text_transparency_mode,void set_text_transparency_mode(int mode),,75,76
+0x00101C50,12,goose/ostrings.c,,set_text_justification_mode,void set_text_justification_mode(int mode),,80,81
+0x00101C60,12,goose/ostrings.c,,set_text_id,void set_text_id(int id),,96,97
+0x00101C70,12,goose/ostrings.c,,set_string_id,void set_string_id(int id),,101,102
+0x00101C80,128,goose/ostrings.c,,delete_string,void delete_string(ostring_t *string),,599,633
+0x00101D00,224,goose/ostrings.c,,delete_multiple_strings,"void delete_multiple_strings(int id, int mask)",,672,686
+0x00101DE0,72,goose/ostrings.c,,delete_all_strings,void delete_all_strings(void),,689,701
+0x00101E28,12,goose/ostrings.c,,set_text_z_inc,void set_text_z_inc(float val),,91,92
+0x00101E38,12,goose/ostrings.c,,set_text_drop_shadow,void set_text_drop_shadow(int drop_flag),,60,61
+0x00101E48,56,goose/ostrings.c,,change_string_cc,"void change_string_cc(void *parent, int cc)",,985,1000
+0x00101E80,312,goose/process.c,static,add_process_block,void add_process_block(void),,37,119
+0x00101FB8,448,goose/process.c,,create_process,"struct process_node *create_process(char *name, int id, int *args, void (*entry_func)(), int astack)",,126,247
+0x00102178,460,goose/process.c,,create_process_immediate,"struct process_node *create_process_immediate(char *name, int id, int *args, void (*entry_func)(), int astack)",,254,381
+0x00102348,212,goose/process.c,,delete_process,void delete_process(struct process_node *pn),,388,425
+0x00102420,40,goose/process.c,,suspend_self,void suspend_self(void),,642,653
+0x00102448,112,goose/process.c,,nbakill,"void nbakill(struct process_node *proc, int cause)",,761,794
+0x001024B8,64,goose/process.c,,kill_current,void kill_current(int cause),,797,802
+0x001024F8,360,goose/process.c,,do_process_sort,void do_process_sort(void),,976,1061
+0x00102660,44,goose/process.c,,suspend_process,void suspend_process(struct process_node *p),,661,674
+0x00102690,44,goose/process.c,,resume_process,void resume_process(struct process_node *p),,702,715
+0x001026C0,52,goose/process.c,,resume_all,void resume_all(void),,723,732
+0x001026F8,104,goose/process.c,,suspend_multiple_processes,"void suspend_multiple_processes(int id, int mask)",,881,895
+0x00102760,88,goose/process.c,,resume_multiple_processes,"void resume_multiple_processes(int id, int mask)",,903,917
+0x001027B8,60,goose/process.c,,existp,"struct process_node *existp(int process_id, int mask)",,741,753
+0x001027F8,120,goose/process.c,,killall,"void killall(int process_id, int mask)",,811,825
+0x00102870,64,goose/process.c,,set_process_run_level,"void set_process_run_level(process_node_t *proc, int level)",,935,952
+0x001028B0,64,goose/process.c,,add_sleep_process_id,"void add_sleep_process_id(int id, short ticks)",,552,567
+0x001028F0,264,goose/process.c,,prealloc_processes,void prealloc_processes(int count),,1116,1171
+0x001029F8,160,goose/process.c,,clear_free_process_list,void clear_free_process_list(void),,1069,1113
+0x00102A98,24,goose/process.c,static,_proc_sort,"int _proc_sort(void *a, void *b)",,960,968
+0x00102AB0,384,goose/sincos.c,,fcos,float fcos(float t),,40,42
+0x00102C30,368,goose/sincos.c,,fsin,float fsin(float t),,15,36
+0x00102DA0,232,goose/sprites.c,static,mxm,"void mxm(float *r, float *m1, float *m2)",,60,72
+0x00102E88,1308,goose/sprites.c,static,_generate_sprite_verts,void _generate_sprite_verts(sprite_info_t *sprite),,96,308
+0x001033A8,1016,goose/sprites.c,static,notify_check,void notify_check(sprite_info_t *sprite),,428,532
+0x001037A0,476,goose/sprites.c,,change_sprite_alpha_state,"void change_sprite_alpha_state(sprite_info_t *sprite, int mode)",,629,746
+0x00103980,204,goose/sprites.c,static,alloc_sprite_nodes,sprite_node_t *alloc_sprite_nodes(void),,780,856
+0x00103A50,1212,goose/sprites.c,,_beginobj,"sprite_info_t *_beginobj(void *parent, image_info_t *ii, float x, float y, float z, int tid)",,938,1278
+0x00103F10,148,goose/sprites.c,,free_sprite_node,void free_sprite_node(sprite_node_t *snode),,1357,1394
+0x00103FA8,224,goose/sprites.c,,delobj,void delobj(sprite_info_t *sprite),,1416,1445
+0x00104088,404,goose/sprites.c,,del1c,"void del1c(int id, int id_mask)",,1482,1488
+0x00104220,376,goose/sprites.c,,del_child_obj,void del_child_obj(void *parent),,1525,1531
+0x00104398,348,goose/sprites.c,,delete_all_sprites,void delete_all_sprites(void),,1538,1544
+0x001044F8,536,goose/sprites.c,,set_sprite_mode,void set_sprite_mode(sprite_info_t *sprite),,1551,1641
+0x00104710,496,goose/sprites.c,static,_draw_sprites,void _draw_sprites(sprite_node_t *s),,1779,1844
+0x00104900,88,goose/sprites.c,,draw_sprites,void draw_sprites(void),,1852,1871
+0x00104958,188,goose/sprites.c,,init_sprites,void init_sprites(void),,1922,1954
+0x00104A18,280,goose/sprites.c,,prealloc_sprites,void prealloc_sprites(int count),,2038,2108
+0x00104B30,236,goose/sprites.c,,generate_sprite_verts,void generate_sprite_verts(sprite_info_t *sprite),,374,377
+0x00104C20,44,goose/sprites.c,,beginobj,"sprite_info_t *beginobj(image_info_t *ii, float x, float y, float z, int tid)",,772,775
+0x00104C50,320,goose/sprites.c,,change_img,"void change_img(sprite_info_t *sprite, image_info_t *ii, int tid)",,1886,1915
+0x00104D90,20,goose/sprites.c,,hide_sprite,void hide_sprite(sprite_info_t *sprite),,1648,1656
+0x00104DA8,24,goose/sprites.c,,unhide_sprite,void unhide_sprite(sprite_info_t *sprite),,1699,1707
+0x00104DC0,44,goose/sprites.c,,set_veladd_mode,"void set_veladd_mode(sprite_info_t *sprite, int mode)",,1750,1767
+0x00104DF0,212,goose/sprites.c,,_generate_sprite_st,void _generate_sprite_st(sprite_info_t *sprite),,311,371
+0x00104EC8,100,goose/sprites.c,,sprite_exists,int sprite_exists(sprite_info_t *psprite),,2017,2035
+0x00104F30,156,goose/sprites.c,,clear_free_sprite_list,void clear_free_sprite_list(void),,1961,2009
+0x00104FD0,112,goose/sprites.c,,unlink_snode,"int unlink_snode(sprite_node_t **sn_list_ptr, sprite_node_t *snode)",,1295,1350
+0x00105040,128,goose/sprites.c,,change_sprite_children_alpha,"void change_sprite_children_alpha(void *parent, int mode, int alpha)",,749,764
+0x001050C0,216,goose/sprites.c,,_del1c,"void _del1c(sprite_node_t **snode_list_ptr, int id, int id_mask)",,1452,1475
+0x00105198,980,goose/switch.c,,_ioctl,int _ioctl(int Type),,51,272
+0x00105570,448,goose/switch.c,,switch_init,void switch_init(void),,398,431
+0x00105730,804,goose/switch.c,,scan_switches,void scan_switches(void),,476,625
+0x00105A58,72,goose/switch.c,,init_sw_handlers,void init_sw_handlers(void),,387,395
+0x00105AA0,28,goose/switch.c,,set_dcsw_handler,"void *set_dcsw_handler(int sw_id, void (*h_func)())",,378,384
+0x00105AC0,20,goose/switch.c,,get_player_49way_current,int get_player_49way_current(int pnum),,629,634
+0x00105AD8,24,goose/switch.c,,get_player_sw_current,int get_player_sw_current(int pnum),,641,646
+0x00105AF0,56,goose/switch.c,,get_all_player_sw_current,int get_all_player_sw_current(void),,653,660
+0x00105B28,188,goose/switch.c,,get_team1_player_sw_current,int get_team1_player_sw_current(void),,679,711
+0x00105BE8,188,goose/switch.c,,get_team2_player_sw_current,int get_team2_player_sw_current(void),,713,744
+0x00105CA8,16,goose/switch.c,,get_dip_coin_current,int get_dip_coin_current(void),,752,753
+0x00105CB8,20,goose/switch.c,,get_player_sw_close,int get_player_sw_close(int pnum),,758,763
+0x00105CD0,20,goose/switch.c,,get_player_sw_but_close,long get_player_sw_but_close(int pnum),,769,770
+0x00105CE8,24,goose/switch.c,,getPXbut_sw_cur,long getPXbut_sw_cur(int pnum),,800,801
+0x00105D00,8,goose/switch.c,static,null_sw_handler,"void null_sw_handler(int sig, int id)",,374,375
+0x00105D08,80,goose/switch.c,,get_all_player_sw_current_active,int get_all_player_sw_current_active(void),,664,674
+0x00105D58,48,goose/switch.c,,GetLTrig_state,int GetLTrig_state(int pnum),,805,806
+0x00105D88,48,goose/switch.c,,GetRTrig_state,int GetRTrig_state(int pnum),,810,811
+0x00105DB8,648,goose/texture.c,,create_texture,"struct texture_node *create_texture(char *name, int id, int flags, int sclamp, int maxfilt)",,120,220
+0x00106040,236,goose/texture.c,,delete_texture,void delete_texture(struct texture_node *tn),,227,309
+0x00106130,144,goose/texture.c,,clear_all_textures,void clear_all_textures(void),,340,380
+0x001061C0,100,goose/texture.c,,find_texture,"struct texture_node *find_texture(char *name, short id)",,91,111
+0x00106228,104,goose/texture.c,,delete_multiple_textures,"void delete_multiple_textures(int id, int mask)",,318,332
+0x00106290,16,goose/texture.c,,lock_texture,void lock_texture(struct texture_node *tn),,387,388
+0x001062A0,68,goose/texture.c,,lock_multiple_textures,"void lock_multiple_textures(int id, int mask)",,396,408
+0x001062E8,16,goose/texture.c,,unlock_texture,void unlock_texture(struct texture_node *tn),,415,416
+0x001062F8,76,goose/texture.c,,unlock_multiple_textures,"void unlock_multiple_textures(int id, int mask)",,425,440
+0x00106348,268,goose/texture.c,,prealloc_textures,void prealloc_textures(int count),,450,480
+0x00106458,416,nba/ani3d/anim.c,,UnCompressAniData,"void UnCompressAniData(anidata *pani, int frame, float *fp)",,146,170
+0x001065F8,444,nba/ani3d/anim.c,,UnCompressAniData_Add,"void UnCompressAniData_Add(anidata *pani, int frame, float *f1, float *f2)",,173,197
+0x001067B8,604,nba/ani3d/anim.c,,copy_quats,"void copy_quats(float *from, float *to)",,298,314
+0x00106A18,2300,nba/ani3d/anim.c,,add_deltas,"void add_deltas(float *fp, float *fdp, unsigned char *dp)",,327,343
+0x00107318,72,nba/ani3d/anim.c,,animate_model,void animate_model(obj_3d *pobj),,517,540
+0x00107360,740,nba/ani3d/anim.c,static,_next_frame,"void _next_frame(obj_3d *pobj, anidata *pani, int count)",,595,697
+0x00107648,332,nba/ani3d/anim.c,static,set_puppet_pos,"void set_puppet_pos(obj_3d *att, obj_3d *vic)",,701,731
+0x00107798,980,nba/ani3d/anim.c,static,_interpolate_frame,"void _interpolate_frame(obj_3d *pobj, anidata *pani)",,735,847
+0x00107B70,1504,nba/ani3d/anim.c,static,_stream_frame,"void _stream_frame(obj_3d *pobj, anidata *pani)",,851,1103
+0x00108150,500,nba/ani3d/anim.c,static,_ani_newseqh,"int _ani_newseqh(obj_3d *pobj, anidata *pani)",,1139,1198
+0x00108348,428,nba/ani3d/anim.c,static,_ani_newseq,"int _ani_newseq(obj_3d *pobj, anidata *pani)",,1207,1264
+0x001084F8,320,nba/ani3d/anim.c,static,_ani_code,"int _ani_code(obj_3d *pobj, anidata *pani)",,1381,1408
+0x00108638,1408,nba/ani3d/anim.c,static,_ani_inttoseqh,"int _ani_inttoseqh(obj_3d *pobj, anidata *pani)",,1476,1727
+0x00108BB8,1368,nba/ani3d/anim.c,static,_ani_inttoseq,"int _ani_inttoseq(obj_3d *pobj, anidata *pani)",,1734,2012
+0x00109110,740,nba/ani3d/anim.c,static,_ani_intstream,"int _ani_intstream(obj_3d *pobj, anidata *pani)",,2127,2247
+0x001093F8,344,nba/ani3d/anim.c,static,_ani_setvels,"int _ani_setvels(obj_3d *pobj, anidata *pani)",,2267,2290
+0x00109550,340,nba/ani3d/anim.c,static,_ani_soundcall,"int _ani_soundcall(obj_3d *pobj, anidata *pani)",,2340,2356
+0x001096A8,364,nba/ani3d/anim.c,static,_ani_vstreamtoend,"int _ani_vstreamtoend(obj_3d *pobj, anidata *pani)",,2523,2594
+0x00109818,296,nba/ani3d/anim.c,static,_ani_attack_on,"int _ani_attack_on(obj_3d *pobj, anidata *pani)",,2765,2797
+0x00109940,1660,nba/ani3d/anim.c,static,_ani_leapatt,"int _ani_leapatt(obj_3d *pobj, anidata *pani)",,2867,3014
+0x00109FC0,1020,nba/ani3d/anim.c,static,_ani_leapat_ball,"int _ani_leapat_ball(obj_3d *pobj, anidata *pani)",,3036,3094
+0x0010A3C0,648,nba/ani3d/anim.c,,get_frame,"int get_frame(int seq_index, int frame, float *dest1, float *dest2)",,3103,3213
+0x0010A648,2012,nba/ani3d/anim.c,static,_ani_dunk_ball,"int _ani_dunk_ball(obj_3d *pobj, anidata *pani)",,3223,3404
+0x0010AE28,2056,nba/ani3d/anim.c,static,_ani_dunk_ball2,"int _ani_dunk_ball2(obj_3d *pobj, anidata *pani)",,3407,3594
+0x0010B630,1396,nba/ani3d/anim.c,static,_ani_layup,"int _ani_layup(obj_3d *pobj, anidata *pani)",,3598,3700
+0x0010BBA8,88,nba/ani3d/anim.c,,anim_sys_init,void anim_sys_init(void),,351,366
+0x0010BC00,136,nba/ani3d/anim.c,,change_anim,"void change_anim(obj_3d *pobj, char *pscript)",,372,411
+0x0010BC88,124,nba/ani3d/anim.c,,change_anim1,"void change_anim1(obj_3d *pobj, char *pscript)",,417,455
+0x0010BD08,156,nba/ani3d/anim.c,,change_anim2,"void change_anim2(obj_3d *pobj, char *pscript)",,461,511
+0x0010BDA8,216,nba/ani3d/anim.c,,CopyQuatsFrame0,"void CopyQuatsFrame0(float *to, float *from, int Flip)",,121,143
+0x0010BE80,8,nba/ani3d/anim.c,static,_ani_nop,"int _ani_nop(obj_3d *pobj, anidata *pani)",,1109,1114
+0x0010BE88,20,nba/ani3d/anim.c,static,_ani_end,"int _ani_end(obj_3d *pobj, anidata *pani)",,1122,1128
+0x0010BEA0,228,nba/ani3d/anim.c,static,_ani_skipframes,"int _ani_skipframes(obj_3d *pobj, anidata *pani)",,1271,1312
+0x0010BF88,100,nba/ani3d/anim.c,static,_ani_setmode,"int _ani_setmode(obj_3d *pobj, anidata *pani)",,1318,1332
+0x0010BFF0,76,nba/ani3d/anim.c,static,_ani_goto,"int _ani_goto(obj_3d *pobj, anidata *pani)",,1338,1350
+0x0010C040,144,nba/ani3d/anim.c,static,_ani_waittrue,"int _ani_waittrue(obj_3d *pobj, anidata *pani)",,1356,1374
+0x0010C0D0,20,nba/ani3d/anim.c,static,_ani_zerovels,"int _ani_zerovels(obj_3d *pobj, anidata *pani)",,1414,1416
+0x0010C0E8,40,nba/ani3d/anim.c,static,_ani_setplyrmode,"int _ani_setplyrmode(obj_3d *pobj, anidata *pani)",,1431,1439
+0x0010C110,92,nba/ani3d/anim.c,static,_ani_setflag,"int _ani_setflag(obj_3d *pobj, anidata *pani)",,1445,1454
+0x0010C170,92,nba/ani3d/anim.c,static,_ani_clrflag,"int _ani_clrflag(obj_3d *pobj, anidata *pani)",,1460,1469
+0x0010C1D0,76,nba/ani3d/anim.c,static,_ani_rndwait,"int _ani_rndwait(obj_3d *pobj, anidata *pani)",,2018,2032
+0x0010C220,116,nba/ani3d/anim.c,static,_ani_runtoend,"int _ani_runtoend(obj_3d *pobj, anidata *pani)",,2039,2061
+0x0010C298,52,nba/ani3d/anim.c,static,_ani_waithitgnd,"int _ani_waithitgnd(obj_3d *pobj, anidata *pani)",,2067,2079
+0x0010C2D0,200,nba/ani3d/anim.c,static,_ani_waittminus,"int _ani_waittminus(obj_3d *pobj, anidata *pani)",,2086,2123
+0x0010C398,16,nba/ani3d/anim.c,static,_ani_zeroxzvels,"int _ani_zeroxzvels(obj_3d *pobj, anidata *pani)",,2251,2252
+0x0010C3A8,88,nba/ani3d/anim.c,static,_ani_setyvel,"int _ani_setyvel(obj_3d *pobj, anidata *pani)",,2294,2310
+0x0010C400,100,nba/ani3d/anim.c,static,_ani_runtoframe,"int _ani_runtoframe(obj_3d *pobj, anidata *pani)",,2314,2336
+0x0010C468,88,nba/ani3d/anim.c,static,_ani_setfriction,"int _ani_setfriction(obj_3d *pobj, anidata *pani)",,2384,2400
+0x0010C4C0,304,nba/ani3d/anim.c,static,_ani_setcambot,"int _ani_setcambot(obj_3d *pobj, anidata *pani)",,2426,2458
+0x0010C5F0,184,nba/ani3d/anim.c,static,_ani_set_face_rel_vel,"int _ani_set_face_rel_vel(obj_3d *pobj, anidata *pani)",,2362,2380
+0x0010C6A8,280,nba/ani3d/anim.c,static,_ani_streamtoend,"int _ani_streamtoend(obj_3d *pobj, anidata *pani)",,2462,2516
+0x0010C7C0,100,nba/ani3d/anim.c,static,_ani_bz,"int _ani_bz(obj_3d *pobj, anidata *pani)",,2599,2621
+0x0010C828,100,nba/ani3d/anim.c,static,_ani_bnz,"int _ani_bnz(obj_3d *pobj, anidata *pani)",,2626,2648
+0x0010C890,192,nba/ani3d/anim.c,static,_ani_jifseq,"int _ani_jifseq(obj_3d *pobj, anidata *pani)",,2654,2676
+0x0010C950,192,nba/ani3d/anim.c,static,_ani_jifnseq,"int _ani_jifnseq(obj_3d *pobj, anidata *pani)",,2682,2704
+0x0010CA10,144,nba/ani3d/anim.c,static,_ani_jifmode,"int _ani_jifmode(obj_3d *pobj, anidata *pani)",,2709,2739
+0x0010CAA0,144,nba/ani3d/anim.c,static,_ani_prep_xition,"int _ani_prep_xition(obj_3d *pobj, anidata *pani)",,2743,2761
+0x0010CB30,16,nba/ani3d/anim.c,static,_ani_attack_off,"int _ani_attack_off(obj_3d *pobj, anidata *pani)",,2801,2815
+0x0010CB40,144,nba/ani3d/anim.c,static,_ani_turnhack,"int _ani_turnhack(obj_3d *pobj, anidata *pani)",,2819,2837
+0x0010CBD0,144,nba/ani3d/anim.c,static,_ani_shaker,"int _ani_shaker(obj_3d *pobj, anidata *pani)",,2845,2863
+0x0010CC60,128,nba/ani3d/anim.c,static,_ani_code_bnz,"int _ani_code_bnz(obj_3d *pobj, anidata *pani)",,3018,3023
+0x0010CCE0,128,nba/ani3d/anim.c,static,_ani_code_bz,"int _ani_code_bz(obj_3d *pobj, anidata *pani)",,3027,3032
+0x0010CD60,320,nba/ani3d/anim.c,static,_animate_block,"void _animate_block(obj_3d *pobj, anidata *pani)",,545,589
+0x0010CEA0,192,nba/ani3d/anim.c,static,_ptangle,"int _ptangle(float *p1, float *p2)",,3705,3732
+0x0010CF60,104,nba/ani3d/anim.c,,_mid_angle,"int _mid_angle(int a, int b)",,3737,3751
+0x0010CFC8,60,nba/ani3d/anim.c,,copy_joint_quats,"void copy_joint_quats(float *from, float *to)",,290,294
+0x0010D008,124,nba/ani3d/anim.c,,add_joint_deltas,"void add_joint_deltas(float *fp, float *fdp, unsigned char *dp)",,318,322
+0x0010D088,196,nba/ani3d/anim.c,,select_csi_item,int select_csi_item(CAMSEQINFO *pcsi),,2405,2422
+0x0010D150,368,nba/arena.c,,set_limb_mode,void set_limb_mode(limb_draw_info_t *di),,1339,1425
+0x0010D2C0,5036,nba/arena.c,,Arena_proc,void Arena_proc(int *parg),,1459,1717
+0x0010E670,400,nba/arena.c,static,draw_world_object,"void draw_world_object(limb_draw_info_t *di, int num_limbs, void **decals)",,1733,1782
+0x0010E800,4032,nba/arena.c,,draw_court,void draw_court(void *oi),,1804,2425
+0x0010F7C0,456,nba/arena.c,,scroll_advert_1,void scroll_advert_1(void),,2440,2484
+0x0010F988,456,nba/arena.c,,scroll_advert_2,void scroll_advert_2(void),,2487,2531
+0x0010FB50,456,nba/arena.c,,scroll_advert_3,void scroll_advert_3(void),,2534,2578
+0x0010FD18,456,nba/arena.c,,scroll_advert_4,void scroll_advert_4(void),,2581,2625
+0x0010FEE0,456,nba/arena.c,,scroll_advert_5,void scroll_advert_5(void),,2628,2672
+0x001100A8,456,nba/arena.c,,scroll_advert_6,void scroll_advert_6(void),,2675,2719
+0x00110270,456,nba/arena.c,,scroll_advert_7,void scroll_advert_7(void),,2722,2766
+0x00110438,3100,nba/arena.c,,draw_goals,void draw_goals(void *oi),,2774,3140
+0x00111058,2492,nba/arena.c,static,gilmore_arena,void gilmore_arena(void),,3341,3424
+0x00111A18,376,nba/arena.c,static,draw_gilmore_court,void draw_gilmore_court(void *oi),,3429,3469
+0x00111B90,2536,nba/arena.c,static,draw_gilmore_goals,void draw_gilmore_goals(void *oi),,3478,3758
+0x00112578,24,nba/arena.c,static,gilmore_left_pole,void gilmore_left_pole(void),,3762,3764
+0x00112590,24,nba/arena.c,static,gilmore_right_pole,void gilmore_right_pole(void),,3770,3772
+0x001125A8,24,nba/arena.c,static,gilmore_left_bbd,void gilmore_left_bbd(void),,3778,3780
+0x001125C0,24,nba/arena.c,static,gilmore_right_bbd,void gilmore_right_bbd(void),,3786,3788
+0x001125D8,3212,nba/arena.c,static,geer_arena,void geer_arena(void),,4042,4128
+0x00113268,496,nba/arena.c,static,draw_geer_court,void draw_geer_court(void *oi),,4132,4192
+0x00113458,2468,nba/arena.c,static,draw_geer_goals,void draw_geer_goals(void *oi),,4201,4481
+0x00113E00,24,nba/arena.c,static,geer_left_pole,void geer_left_pole(void),,4485,4487
+0x00113E18,24,nba/arena.c,static,geer_right_pole,void geer_right_pole(void),,4493,4495
+0x00113E30,60,nba/arena.c,static,geer_left_bbd,void geer_left_bbd(void),,4501,4510
+0x00113E70,60,nba/arena.c,static,geer_right_bbd,void geer_right_bbd(void),,4517,4526
+0x00113EB0,212,nba/arena.c,,draw_practice_court_bench,void draw_practice_court_bench(void),,4801,4815
+0x00113F88,472,nba/arena.c,,ReloadCrowdTextures,void ReloadCrowdTextures(void),,4821,4835
+0x00114160,12,nba/arena.c,,FreeCrowdTextures,void FreeCrowdTextures(void),,4838,4839
+0x00114170,180,nba/arena.c,static,roty1616,"void roty1616(int t, float *m)",,4770,4795
+0x00114228,136,nba/arena.c,,mat_setrotz_prec,"void mat_setrotz_prec(int ang, float *m_p)",,3148,3162
+0x001142B0,128,nba/arena.c,,init_limb_draw_info,"void init_limb_draw_info(limb_draw_info_t *di, int num)",,1312,1336
+0x00114330,52,nba/arena.c,,tex_count,int tex_count(char **tex),,1428,1433
+0x00114368,88,nba/arena.c,,get_buffer,"void get_buffer(void ***decal_buffer, int amount)",,1436,1446
+0x001143C0,156,nba/arena.c,,arena_fog_adjustment,void arena_fog_adjustment(int fog_on),,4746,4766
+0x00114460,72,nba/attract.c,,attract_exit,"void attract_exit(struct process_node *ppn, int reason)",,379,389
+0x001144A8,528,nba/attract.c,,attract_loop,void attract_loop(int *null_args),,413,525
+0x001146B8,260,nba/attract.c,,nbalogo_screen,"void nbalogo_screen(int min_time, int max_time)",,594,618
+0x001147C0,680,nba/attract.c,,title_screen,"void title_screen(int min_time, int max_time)",,1080,1247
+0x00114A68,1052,nba/attract.c,,do_amode_play,"void do_amode_play(int min_time, int max_time)",,2500,2682
+0x00114E88,616,nba/attract.c,,legal_text_screen,"void legal_text_screen(int min_time, int max_time)",,2716,2815
+0x001150F0,148,nba/attract.c,,wait_for_any_butn_press_active_plyr,"void wait_for_any_butn_press_active_plyr(int min, int max, int pnum)",,558,570
+0x00115188,124,nba/attract.c,,wait_for_any_butn_press,"LONGLONG wait_for_any_butn_press(int min_ticks, int wait_ticks)",,532,553
+0x00115208,124,nba/attract.c,,show_showtime_movie,"void show_showtime_movie(int min_time, int max_time)",,575,591
+0x00115288,64,nba/attract.c,,ResetBuzzIn,void ResetBuzzIn(void),,321,329
+0x001152C8,104,nba/attract.c,,ResetPlayersButtonsForSafety,void ResetPlayersButtonsForSafety(void),,337,348
+0x00115330,80,nba/attract.c,,find_a_player,"int find_a_player(int team, int position)",,2477,2486
+0x00115380,352,nba/ball.c,,ball_init,void ball_init(void),,339,424
+0x001154E0,3492,nba/ball.c,,ball_shoot,"void ball_shoot(obj_3d *o3_p, int mode)",,741,1222
+0x00116288,428,nba/ball.c,,ball_shotsim,int ball_shotsim(void),,1306,1381
+0x00116438,376,nba/ball.c,,ball_move,int ball_move(void),,1595,1723
+0x001165B0,2876,nba/ball.c,,ball_collide,int ball_collide(void),,1737,2130
+0x001170F0,1048,nba/ball.c,,ball_collrim,"void ball_collrim(VEC *bv_p, float bkposx)",,2138,2257
+0x00117508,3028,nba/ball.c,,ball_collscore,"int ball_collscore(float rcx, float bkposx)",,2267,2628
+0x001180E0,360,nba/ball.c,,ball_collchkmode,void ball_collchkmode(float rcx),,2637,2699
+0x00118248,400,nba/ball.c,,goal_shake,"void goal_shake(int gnum, int mode, float shk)",,2709,2762
+0x001183D8,260,nba/ball.c,,rimshake_proc,void rimshake_proc(int *null_pa_p),,2770,2812
+0x001184E0,260,nba/ball.c,,bbshake_proc,void bbshake_proc(int *null_pa_p),,2821,2857
+0x001185E8,304,nba/ball.c,,ball_ingnd,void ball_ingnd(void),,2865,2961
+0x00118718,484,nba/ball.c,,draw_ball_shadow,void draw_ball_shadow(void *oi),,2970,3020
+0x00118900,1288,nba/ball.c,,draw_ball,void draw_ball(void *oi),,3030,3286
+0x00118E08,220,nba/ball.c,,flash_ball_proc,void flash_ball_proc(int *null_args),,3292,3314
+0x00118EE8,88,nba/ball.c,,flash_ball,void flash_ball(int cnt),,3320,3331
+0x00118F40,1416,nba/ball.c,,ball_fire_proc,void ball_fire_proc(int *null_pa_p),,3444,3630
+0x001194C8,1216,nba/ball.c,,ball_firespin_proc,void ball_firespin_proc(int *null_pa_p),,3680,3854
+0x00119988,68,nba/ball.c,,ball_sparkcreate,"void ball_sparkcreate(int mode, int dur, int cnt)",,3892,3899
+0x001199D0,92,nba/ball.c,,ball_spark_proc,void ball_spark_proc(int *null_pa_p),,3913,3942
+0x00119A30,648,nba/ball.c,,ball_spark,"void ball_spark(int mode, int cnt)",,3952,4018
+0x00119CB8,1268,nba/ball.c,,hotspot_fire_proc,void hotspot_fire_proc(int *null_pa_p),,4055,4380
+0x0011A1B0,2848,nba/ball.c,,net_fire_proc,void net_fire_proc(int *null_pa_p),,4436,4758
+0x0011ACD0,932,nba/ball.c,,crowd_camflash,void crowd_camflash(void),,4786,4899
+0x0011B078,772,nba/ball.c,,rain_proc,void rain_proc(int *null_pa_p),,4928,5027
+0x0011B380,460,nba/ball.c,,ptlf_rain,PTLFRET ptlf_rain(PTL *pt_p),,5035,5083
+0x0011B550,480,nba/ball.c,,mat_genvecrot,"void mat_genvecrot(VEC *vec_p, int ang, MAT4 *m_p)",,5094,5156
+0x0011B730,280,nba/ball.c,,ball_trail,void ball_trail(void),,3338,3377
+0x0011B848,80,nba/ball.c,,ptlf_trail,PTLFRET ptlf_trail(PTL *pt_p),,3384,3392
+0x0011B898,212,nba/ball.c,,ball_fireset,"void ball_fireset(int mode, int t, int t2)",,3403,3429
+0x0011B970,116,nba/ball.c,,ptlf_spiral,PTLFRET ptlf_spiral(PTL *pt_p),,3862,3880
+0x0011B9E8,192,nba/ball.c,,ptlf_smk,PTLFRET ptlf_smk(PTL *pt_p),,3638,3660
+0x0011BAA8,276,nba/ball.c,,ptlf_spark,PTLFRET ptlf_spark(PTL *pt_p),,4026,4045
+0x0011BBC0,28,nba/ball.c,,hotspot_ptlf_ring,PTLFRET hotspot_ptlf_ring(PTL *pt_p),,4388,4396
+0x0011BBE0,52,nba/ball.c,,hotspot_ptlf_ring2,PTLFRET hotspot_ptlf_ring2(PTL *pt_p),,4403,4409
+0x0011BC18,28,nba/ball.c,,crowd_ptlf_flash,PTLFRET crowd_ptlf_flash(PTL *pt_p),,4906,4913
+0x0011BC38,52,nba/ball.c,,rndrng0,int rndrng0(int max),,5165,5171
+0x0011BC70,24,nba/ball.c,,ball_rotclr,void ball_rotclr(void),,433,435
+0x0011BC88,380,nba/base.c,,get_shot_base,int get_shot_base(bbplyr_data *ppdata),,71,100
+0x0011BE08,264,nba/base.c,,get_steal_base,int get_steal_base(bbplyr_data *ppdata),,121,141
+0x0011BF10,264,nba/base.c,,get_keepball_base,int get_keepball_base(bbplyr_data *ppdata),,161,181
+0x0011C018,348,nba/base.c,,get_loseball_base,"int get_loseball_base(bbplyr_data *ppdata, bbplyr_data *att)",,210,234
+0x0011C178,264,nba/base.c,,get_swat_base,int get_swat_base(bbplyr_data *ppdata),,255,275
+0x0011C280,264,nba/base.c,,get_knockdown_base,int get_knockdown_base(bbplyr_data *ppdata),,293,313
+0x0011C388,820,nba/cambot.c,,update_cambot_xform,void update_cambot_xform(void),,516,611
+0x0011C6C0,2760,nba/cambot.c,,cambot_proc,void cambot_proc(int *null_parg),,709,1661
+0x0011D188,464,nba/cambot.c,static,DoSnap,"void DoSnap(VIEWCOORD *pcam, CAMBOTINFO *pci, int flags)",,1668,1691
+0x0011D358,488,nba/cambot.c,static,DoAccelDecel,"void DoAccelDecel(int cur_tick, int tot_tick)",,1728,1785
+0x0011D540,464,nba/cambot.c,static,ModeRevert,"int ModeRevert(VIEWCOORD *pcam, CAMBOTINFO *pci)",,1827,1843
+0x0011D710,340,nba/cambot.c,,replay_transition_proc,void replay_transition_proc(int *null_pargs),,1860,1910
+0x0011D868,1736,nba/cambot.c,static,cambot_side,"int cambot_side(VIEWCOORD *pcam, CAMBOTINFO *pci)",,1931,2145
+0x0011DF30,3996,nba/cambot.c,static,cambot_htime,"int cambot_htime(VIEWCOORD *pcam, CAMBOTINFO *pci)",,2151,2855
+0x0011EED0,532,nba/cambot.c,static,cambot_end,"int cambot_end(VIEWCOORD *pcam, CAMBOTINFO *pci)",,2861,2904
+0x0011F0E8,544,nba/cambot.c,static,cambot_shawn,"int cambot_shawn(VIEWCOORD *pcam, CAMBOTINFO *pci)",,2910,2972
+0x0011F308,528,nba/cambot.c,static,cambot_attract,"int cambot_attract(VIEWCOORD *pcam, CAMBOTINFO *pci)",,2978,3028
+0x0011F518,700,nba/cambot.c,static,cambot_zoom,"int cambot_zoom(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3037,3114
+0x0011F7D8,1672,nba/cambot.c,static,cambot_spline,"int cambot_spline(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3135,3318
+0x0011FE60,708,nba/cambot.c,static,cambot_rail,"int cambot_rail(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3333,3388
+0x00120128,584,nba/cambot.c,static,cambot_path,"int cambot_path(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3404,3461
+0x00120370,1292,nba/cambot.c,static,cambot_course,"int cambot_course(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3474,3569
+0x00120880,1072,nba/cambot.c,static,cambot_p2p,"int cambot_p2p(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3582,3705
+0x00120CB0,5328,nba/cambot.c,static,cambot_special,"int cambot_special(VIEWCOORD *pcam, CAMBOTINFO *pci, int flags)",,3853,5006
+0x00122180,72,nba/cambot.c,,set_cambot_theta,void set_cambot_theta(float theta),,493,496
+0x001221C8,72,nba/cambot.c,,set_cambot_phi,void set_cambot_phi(float phi),,503,506
+0x00122210,60,nba/cambot.c,,ValidateTheta,float ValidateTheta(float theta),,617,629
+0x00122250,68,nba/cambot.c,,ValidatePhi,float ValidatePhi(float phi),,635,643
+0x00122298,96,nba/cambot.c,,select_ptr,void *select_ptr(void *p),,1847,1854
+0x001222F8,240,nba/cambot.c,static,SetModeAngleTrgs,void SetModeAngleTrgs(int mode),,1791,1823
+0x001223E8,64,nba/cambot.c,static,cambot_gopher,"int cambot_gopher(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3711,3715
+0x00122428,28,nba/cambot.c,static,cambot_resume,"int cambot_resume(VIEWCOORD *pcam, CAMBOTINFO *pci)",,3730,3731
+0x00122448,120,nba/cambot.c,,start_playback,void start_playback(void),,3738,3747
+0x001224C0,120,nba/cambot.c,,start_playback_stored_replay,void start_playback_stored_replay(int slot),,3754,3762
+0x00122538,240,nba/cambot.c,,end_playback,void end_playback(void),,3768,3797
+0x00122628,1180,nba/detect.c,,player_detect_proc,void player_detect_proc(int *null_parg),,195,389
+0x00122AC8,1548,nba/detect.c,static,line_int_check,"float line_int_check(float *a1, float *a2, float *b1, float *b2, float d)",,399,560
+0x001230D8,856,nba/detect.c,static,att_none,"void att_none(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,646,751
+0x00123430,772,nba/detect.c,static,att_swat,"void att_swat(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,755,872
+0x00123738,2196,nba/detect.c,static,att_push,"void att_push(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,940,1196
+0x00123FD0,248,nba/detect.c,static,att_elbows,"void att_elbows(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,1273,1306
+0x001240C8,140,nba/detect.c,static,point2line_d,"float point2line_d(float *l1, float *l2, float *p)",,566,581
+0x00124158,136,nba/detect.c,static,do_collision,"void do_collision(bbplyr_data *att, bbplyr_data *def, int mode)",,625,642
+0x001241E0,356,nba/detect.c,static,extend_line,"void extend_line(float *p1, float *p2, float x1, float x2, float *xp1, float *xp2, bbplyr_data *ppdata)",,588,620
+0x00124348,316,nba/detect.c,static,att_dunk,"void att_dunk(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,876,934
+0x00124488,72,nba/detect.c,static,att_run,"void att_run(bbplyr_data *att, bbplyr_data *def, int dir1, int dir2)",,1200,1269
+0x001244D0,4896,nba/dribbler.c,,Dribbler,void Dribbler(obj_3d *pobj),,756,1321
+0x001257F0,224,nba/drone.c,,init_drones,void init_drones(void),,249,305
+0x001258D0,292,nba/drone.c,,drone_update,void drone_update(void),,313,380
+0x001259F8,948,nba/drone.c,,get_drone_switches,void get_drone_switches(bbplyr_data *pl_p),,454,628
+0x00125DB0,1868,nba/drone.c,,drone_offense,void drone_offense(DRONE *drn_p),,647,1038
+0x00126500,432,nba/drone.c,,drone_chk3ptr,"int drone_chk3ptr(DRONE *drn_p, int mode)",,1047,1124
+0x001266B0,1348,nba/drone.c,,drone_drvtorim,int drone_drvtorim(DRONE *drn_p),,1166,1328
+0x00126BF8,1116,nba/drone.c,,drone_pass,int drone_pass(DRONE *drn_p),,1339,1492
+0x00127058,1004,nba/drone.c,,drone_injmp,"void drone_injmp(DRONE *drn_p, int onfire)",,1500,1601
+0x00127448,16,nba/drone.c,,drone_findplay,int drone_findplay(DRONE *drn_p),,1649,1844
+0x00127458,1404,nba/drone.c,,drone_offwoball,void drone_offwoball(DRONE *drn_p),,2016,2232
+0x001279D8,2024,nba/drone.c,,drone_defense,void drone_defense(DRONE *drn_p),,2308,2643
+0x001281C0,656,nba/drone.c,,drone_defensechk,"int drone_defensechk(DRONE *drn_p, DRONE *drn2_p)",,2655,2709
+0x00128450,2996,nba/drone.c,,drone_chaseball,void drone_chaseball(DRONE *drn_p),,2758,3206
+0x00129008,692,nba/drone.c,,drone_inboundinit,void drone_inboundinit(int mode),,3245,3374
+0x001292C0,1296,nba/drone.c,,drone_inbound,int drone_inbound(DRONE *drn_p),,3382,3674
+0x001297D0,416,nba/drone.c,,drone_inbounddef,int drone_inbounddef(DRONE *drn_p),,3684,3750
+0x00129970,508,nba/drone.c,,drone_closest_opptopush,"DRONE *drone_closest_opptopush(DRONE *drn_p, float time)",,3889,3952
+0x00129B70,804,nba/drone.c,,drone_adjskill,void drone_adjskill(int min),,4148,4288
+0x00129E98,8,nba/drone.c,,inbound_passwait,int inbound_passwait(void),,3760,3761
+0x00129EA0,272,nba/drone.c,,pt_dir8,"int pt_dir8(float sx, float sz, float dx, float dz)",,1860,1934
+0x00129FB0,8,nba/drone.c,,drone_playload,void drone_playload(void),,1943,1988
+0x00129FB8,92,nba/drone.c,,drone_getcurskill,int drone_getcurskill(DRONE *drn_p),,4077,4091
+0x0012A018,112,nba/drone.c,,drone_closest_plyrtoball,DRONE *drone_closest_plyrtoball(DRONE *drn_p),,3807,3822
+0x0012A088,100,nba/drone.c,,drone_closest_opptoball,DRONE *drone_closest_opptoball(DRONE *drn_p),,3772,3803
+0x0012A0F0,228,nba/drone.c,,drone_closest_opptome,"DRONE *drone_closest_opptome(DRONE *drn_p, float time)",,3831,3880
+0x0012A1D8,128,nba/drone.c,,drone_firechk,int drone_firechk(DRONE *drn_p),,3961,3989
+0x0012A258,32,nba/drone.c,,drone_seek,int drone_seek(DRONE *drn_p),,3998,3999
+0x0012A278,284,nba/drone.c,,drone_seekxy,"int drone_seekxy(DRONE *drn_p, float skx, float skz)",,4009,4068
+0x0012A398,44,nba/drone.c,,drone_timeok,int drone_timeok(void),,4296,4308
+0x0012A3C8,32,nba/drone.c,,dir2stick,int dir2stick(int dir),,4324,4327
+0x0012A3E8,200,nba/drone.c,,pt_angledist,"int pt_angledist(void *pt1_p, void *pt2_p, float *dist_p)",,411,446
+0x0012A4B0,64,nba/drone.c,,drone_calcstatus,void drone_calcstatus(DRONE *drn_p),,386,401
+0x0012A4F0,8,nba/drone.c,,dump_drone_states,void dump_drone_states(void),,4336,4402
+0x0012A4F8,120,nba/drone.c,,plyr_crossed_halfcourt,int plyr_crossed_halfcourt(int player),,4532,4538
+0x0012A570,8,nba/drone.c,,drone_init_walk_off_court,void drone_init_walk_off_court(void),,4542,4543
+0x0012A578,460,nba/drone21.c,,Drone21_ChooseFreeThrowMessage,int Drone21_ChooseFreeThrowMessage(int Player),,285,357
+0x0012A748,204,nba/drone21.c,static,Init_DoPlay,void Init_DoPlay(int Drone),,456,472
+0x0012A818,500,nba/drone21.c,static,Mode_DoPlay,"void Mode_DoPlay(bbplyr_data *pPlayer, DRONE *drn_p)",,476,528
+0x0012AA10,740,nba/drone21.c,static,Mode_OffensiveRun,"void Mode_OffensiveRun(bbplyr_data *pPlayer, DRONE *drn_p)",,532,708
+0x0012ACF8,1100,nba/drone21.c,static,Mode_Defense,"void Mode_Defense(bbplyr_data *pPlayer, DRONE *pDrone)",,776,909
+0x0012B148,304,nba/drone21.c,,Drone21_Init,void Drone21_Init(void),,913,929
+0x0012B278,84,nba/drone21.c,static,Mode_ClearBall,"void Mode_ClearBall(bbplyr_data *pPlayer, DRONE *pDrone)",,940,945
+0x0012B2D0,1312,nba/drone21.c,static,Mode_ChaseBall,"void Mode_ChaseBall(bbplyr_data *pPlayer, DRONE *pDrone)",,994,1190
+0x0012B7F0,220,nba/drone21.c,,Drone21_GetFreeThrowBall,void Drone21_GetFreeThrowBall(void),,1195,1238
+0x0012B8D0,1664,nba/drone21.c,,Drone21_DoFreeThrow,void Drone21_DoFreeThrow(int Player),,1242,1406
+0x0012BF50,644,nba/drone21.c,,Drone21_PostionPlayersAfterScore,void Drone21_PostionPlayersAfterScore(void),,1412,1477
+0x0012C1D8,504,nba/drone21.c,,Drone21_GetSwitches,void Drone21_GetSwitches(bbplyr_data *pPlayer),,1481,1572
+0x0012C3D0,304,nba/drone21.c,,Drone21_InitWinnerCelebration,void Drone21_InitWinnerCelebration(),,1605,1620
+0x0012C500,452,nba/drone21.c,,Drone21_UpdateScore,void Drone21_UpdateScore(void),,1625,1695
+0x0012C6C8,40,nba/drone21.c,,Drone21_DeleteClearBallMsg,void Drone21_DeleteClearBallMsg(void),,1700,1702
+0x0012C6F0,368,nba/drone21.c,,Drone21_BallClearedCheck,void Drone21_BallClearedCheck(void),,1708,1745
+0x0012C860,188,nba/drone21.c,,Drone21_HideFreeThrowMessage,void Drone21_HideFreeThrowMessage(int bHide),,233,255
+0x0012C920,72,nba/drone21.c,,Get2ndDefender,int Get2ndDefender(int Drone),,426,436
+0x0012C968,256,nba/drone21.c,,IsPlayerBlocked,"int IsPlayerBlocked(int me, int him, float dist)",,440,452
+0x0012CA68,36,nba/drone21.c,,GetSkill,int GetSkill(DRONE *drn_p),,712,722
+0x0012CA90,348,nba/drone21.c,,ClosestToPush,"int ClosestToPush(int Player, float time, float *pdist)",,726,773
+0x0012CBF0,160,nba/drone2b.c,,Drone2Ball_Init,void Drone2Ball_Init(void),,62,81
+0x0012CC90,1016,nba/drone2b.c,,Drone2Ball_SetMode,"void Drone2Ball_SetMode(bbplyr_data *pPlayer, int mode)",,122,177
+0x0012D088,448,nba/drone2b.c,,Drone2Ball_RunToSpot,void Drone2Ball_RunToSpot(bbplyr_data *pPlayer),,181,195
+0x0012D248,444,nba/drone2b.c,,Drone2Ball_WaitStart,void Drone2Ball_WaitStart(bbplyr_data *pPlayer),,199,215
+0x0012D408,928,nba/drone2b.c,,Drone2Ball_CollectBall,void Drone2Ball_CollectBall(bbplyr_data *pPlayer),,219,262
+0x0012D7A8,564,nba/drone2b.c,,Drone2Ball_WaitForBall,void Drone2Ball_WaitForBall(bbplyr_data *pPlayer),,266,302
+0x0012D9E0,60,nba/drone2b.c,,Drone2Ball_Pass,void Drone2Ball_Pass(bbplyr_data *pPlayer),,86,92
+0x0012DA20,272,nba/drone2b.c,,Drone2Ball_GetSpot,int Drone2Ball_GetSpot(bbplyr_data *pPlayer),,101,118
+0x0012DB30,252,nba/drone2b.c,,Drone2Ball_GetSwitches,void Drone2Ball_GetSwitches(bbplyr_data *pPlayer),,306,347
+0x0012DC30,444,nba/droneatw.c,,DroneAtw_Init,void DroneAtw_Init(void),,163,214
+0x0012DDF0,460,nba/droneatw.c,,DroneAtw_RetakeShotMessage,int DroneAtw_RetakeShotMessage(int Player),,277,349
+0x0012DFC0,416,nba/droneatw.c,,DroneAtw_Mode_CollectBall,"void DroneAtw_Mode_CollectBall(bbplyr_data *pPlayer, DRONE *pDrone)",,506,538
+0x0012E160,304,nba/droneatw.c,,DroneAtw_InitFreeThrow,void DroneAtw_InitFreeThrow(),,543,557
+0x0012E290,116,nba/droneatw.c,,DroneAtw_Mode_RunToNextSpot,"void DroneAtw_Mode_RunToNextSpot(bbplyr_data *pPlayer, DRONE *pDrone)",,562,574
+0x0012E308,1336,nba/droneatw.c,,DroneAtw_DoFreeThrow,void DroneAtw_DoFreeThrow(void),,634,737
+0x0012E840,216,nba/droneatw.c,,DroneAtw_GetSwitches,void DroneAtw_GetSwitches(bbplyr_data *pPlayer),,579,615
+0x0012E918,64,nba/droneatw.c,,DroneAtw_GetSpot,int DroneAtw_GetSpot(int Player),,219,223
+0x0012E958,72,nba/droneatw.c,,DroneAtw_GetCurrentSpot,int DroneAtw_GetCurrentSpot(void),,230,232
+0x0012E9A0,84,nba/droneatw.c,,DroneAtw_GetSpotX,float DroneAtw_GetSpotX(int Player),,237,239
+0x0012E9F8,84,nba/droneatw.c,,DroneAtw_GetSpotZ,float DroneAtw_GetSpotZ(int Player),,244,246
+0x0012EA50,176,nba/droneatw.c,,DroneAtw_AnnouncePlayer,void DroneAtw_AnnouncePlayer(void),,619,630
+0x0012EB00,100,nba/droneatw.c,,DroneAtw_RetakeShot,int DroneAtw_RetakeShot(int Drone),,475,487
+0x0012EB68,8,nba/droneatw.c,,DroneAtw_GetSpotIndex,void DroneAtw_GetSpotIndex(int Drone),,492,494
+0x0012EB70,8,nba/droneatw.c,,DroneAtw_Mode_WaitingToShoot,"void DroneAtw_Mode_WaitingToShoot(bbplyr_data *pPlayer, DRONE *pDrone)",,499,501
+0x0012EB78,432,nba/droneso.c,,DroneShootout_ModeShotTimeout,"void DroneShootout_ModeShotTimeout(bbplyr_data *pPlayer, DRONE *pDrone)",,142,181
+0x0012ED28,592,nba/droneso.c,,DroneShootout_GetSwitches,void DroneShootout_GetSwitches(bbplyr_data *pPlayer),,223,271
+0x0012EF78,140,nba/droneso.c,,DroneShootout_SetBallHandler,void DroneShootout_SetBallHandler(void),,276,283
+0x0012F008,76,nba/droneso.c,,DroneShootout_ShotStart,void DroneShootout_ShotStart(void),,289,293
+0x0012F058,60,nba/droneso.c,,DroneShootout_ShootBall,"void DroneShootout_ShootBall(bbplyr_data *pPlayer, DRONE *pDrone)",,209,219
+0x0012F098,80,nba/droneso.c,,DroneShootout_PositionOnSpot,void DroneShootout_PositionOnSpot(bbplyr_data *pPlayer),,75,80
+0x0012F0E8,124,nba/droneso.c,,DroneShootout_SlideCorrection,void DroneShootout_SlideCorrection(bbplyr_data *pPlayer),,86,95
+0x0012F168,152,nba/droneso.c,,DroneShootout_Init,void DroneShootout_Init(void),,99,112
+0x0012F200,128,nba/droneso.c,,DroneShootout_ModeRunning,"void DroneShootout_ModeRunning(bbplyr_data *pPlayer, DRONE *pDrone)",,117,125
+0x0012F280,84,nba/droneso.c,,DroneShootout_RunToNextRack,void DroneShootout_RunToNextRack(DRONE *pDrone),,130,135
+0x0012F2D8,232,nba/droneso.c,,DroneShootout_ModeWaitShot,"void DroneShootout_ModeWaitShot(bbplyr_data *pPlayer, DRONE *pDrone)",,186,204
+0x0012F3C0,400,nba/shootout.c,,Shootout_MoveBallsInRack,void Shootout_MoveBallsInRack(int Rack),,195,206
+0x0012F550,124,nba/shootout.c,,Shootout_RemoveBallFromRack,void Shootout_RemoveBallFromRack(int Rack),,211,222
+0x0012F5D0,72,nba/shootout.c,,Shootout_RemoveBallFromCurrRack,void Shootout_RemoveBallFromCurrRack(void),,232,238
+0x0012F618,460,nba/shootout.c,,Shootout_CreateRack,void Shootout_CreateRack(int Rack),,267,286
+0x0012F7E8,460,nba/shootout.c,,Shootout_PreGameInit,void Shootout_PreGameInit(void),,291,312
+0x0012F9B8,812,nba/shootout.c,,Shootout_InitGame,void Shootout_InitGame(void),,316,402
+0x0012FCE8,120,nba/shootout.c,,Shootout_StartGame,void Shootout_StartGame(void),,453,462
+0x0012FD60,132,nba/shootout.c,,Shootout_GameOver,void Shootout_GameOver(void),,468,482
+0x0012FDE8,312,nba/shootout.c,,Shootout_SkipDroneGame,void Shootout_SkipDroneGame(void),,487,505
+0x0012FF20,504,nba/shootout.c,,Shootout_DrawBallRacks,void Shootout_DrawBallRacks(void *oi),,509,551
+0x00130118,8,nba/shootout.c,,Shootout_OptionsScreen,void Shootout_OptionsScreen(void),,556,557
+0x00130120,428,nba/shootout.c,,Shootout_UpdateScorePanel,void Shootout_UpdateScorePanel(void),,562,582
+0x001302D0,156,nba/shootout.c,,Shootout_UpdateScore,void Shootout_UpdateScore(void),,595,608
+0x00130370,20,nba/shootout.c,,Shootout_InstructionsScreen,void Shootout_InstructionsScreen(void),,612,626
+0x00130388,184,nba/shootout.c,,Shootout_SelectScreens,void Shootout_SelectScreens(void),,632,654
+0x00130440,152,nba/shootout.c,,Shootout_StartGameMessage,void Shootout_StartGameMessage(void),,659,664
+0x001304D8,1136,nba/shootout.c,,Shootout_CreateLeaderboard,void Shootout_CreateLeaderboard(void),,670,777
+0x00130948,44,nba/shootout.c,,Shootout_DestroyLeaderboard,void Shootout_DestroyLeaderboard(void),,781,784
+0x00130978,1056,nba/shootout.c,,Shootout_Leaderboard,void Shootout_Leaderboard(void),,789,845
+0x00130D98,56,nba/shootout.c,,Shootout_AnnouncePlayer,void Shootout_AnnouncePlayer(void),,849,851
+0x00130DD0,44,nba/shootout.c,,Shootout_GetNumBallsInCurrRack,int Shootout_GetNumBallsInCurrRack(void),,226,227
+0x00130E00,56,nba/shootout.c,,Shootout_GetCurrRackPos,void Shootout_GetCurrRackPos(float *p),,243,245
+0x00130E38,20,nba/shootout.c,,Shootout_NextRack,void Shootout_NextRack(void),,250,251
+0x00130E50,52,nba/shootout.c,,Shootout_UpdateRacks,void Shootout_UpdateRacks(void),,256,262
+0x00130E88,132,nba/shootout.c,,Shootout_CalcBallRotMatrix,"void Shootout_CalcBallRotMatrix(ball_data *pBallData, MAT4 *m1)",,408,424
+0x00130F10,36,nba/shootout.c,,Shootout_GetBallDecal,void *Shootout_GetBallDecal(ball_data *pBallData),,428,435
+0x00130F38,12,nba/shootout.c,,Shootout_IsBallAMoney,int Shootout_IsBallAMoney(void),,439,440
+0x00130F48,60,nba/shootout.c,,Shootout_SetGameTime,void Shootout_SetGameTime(void),,587,588
+0x00130F88,208,nba/shootout.c,,Shootout_SetBallPosInRack,"void Shootout_SetBallPosInRack(int Rack, int Ball)",,183,190
+0x00131058,8,nba/shootout.c,,Shootout_SelectPlayers,void Shootout_SelectPlayers(void),,445,448
+0x00131060,20,nba/atw.c,,Atw_RulesScreen,void Atw_RulesScreen(void),,145,159
+0x00131078,592,nba/atw.c,,Atw_PreGameInit,void Atw_PreGameInit(void),,166,209
+0x001312C8,444,nba/atw.c,,Atw_InitGame,void Atw_InitGame(void),,213,278
+0x00131488,168,nba/atw.c,,Atw_HidePlayerBoxes,void Atw_HidePlayerBoxes(int bHide),,284,299
+0x00131530,124,nba/atw.c,,Atw_Pause,void Atw_Pause(void),,321,330
+0x001315B0,124,nba/atw.c,,Atw_UnPause,void Atw_UnPause(void),,335,344
+0x00131630,1540,nba/atw.c,,Atw_AerialViewModeProc,void Atw_AerialViewModeProc(int *null_parg),,352,517
+0x00131C38,8,nba/atw.c,,Atw_OptionsScreen,void Atw_OptionsScreen(void),,521,522
+0x00131C40,28,nba/atw.c,,Atw_StartGame,void Atw_StartGame(void),,527,529
+0x00131C60,48,nba/atw.c,,Atw_SelectScreens,void Atw_SelectScreens(void),,534,537
+0x00131C90,124,nba/atw.c,,Atw_StartGameMessage,void Atw_StartGameMessage(void),,544,549
+0x00131D10,204,nba/atw.c,,Atw_SetCurrPlayerName,void Atw_SetCurrPlayerName(void),,554,572
+0x00131DE0,968,nba/atw.c,,Atw_CreateFinalStandings,void Atw_CreateFinalStandings(void),,587,678
+0x001321A8,44,nba/atw.c,,Atw_DestroyFinalStandings,void Atw_DestroyFinalStandings(void),,682,685
+0x001321D8,680,nba/atw.c,,Atw_FinalStandings,void Atw_FinalStandings(void),,690,737
+0x00132480,116,nba/atw.c,,Atw_FlashPlyrProc,void Atw_FlashPlyrProc(int *null_args),,305,316
+0x001324F8,20,nba/twentyone.c,,TwentyOne_InstructionsScreen,void TwentyOne_InstructionsScreen(void),,89,103
+0x00132510,332,nba/twentyone.c,,TwentyOne_PreGameInit,void TwentyOne_PreGameInit(void),,109,129
+0x00132660,304,nba/twentyone.c,,TwentyOne_InitGame,void TwentyOne_InitGame(void),,133,173
+0x00132790,28,nba/twentyone.c,,TwentyOne_StartGame,void TwentyOne_StartGame(void),,177,179
+0x001327B0,36,nba/twentyone.c,,TwentyOne_SelectScreens,void TwentyOne_SelectScreens(void),,184,186
+0x001327D8,124,nba/twentyone.c,,TwentyOne_StartGameMessage,void TwentyOne_StartGameMessage(void),,192,197
+0x00132858,716,nba/twentyone.c,,TwentyOne_CreateFinalStandings,void TwentyOne_CreateFinalStandings(void),,202,267
+0x00132B28,44,nba/twentyone.c,,TwentyOne_DestroyFinalStandings,void TwentyOne_DestroyFinalStandings(void),,271,274
+0x00132B58,488,nba/twentyone.c,,TwentyOne_FinalStandings,void TwentyOne_FinalStandings(void),,279,325
+0x00132D40,496,nba/dronex.c,,SETBALLHANDLER,void SETBALLHANDLER(void),,100,136
+0x00132F30,408,nba/dronex.c,,FINDBESTTEAMMATE,"void FINDBESTTEAMMATE(int plyrnum, int team)",,140,180
+0x001330C8,348,nba/dronex.c,,ADJUSTTEAMMATES,void ADJUSTTEAMMATES(void),,184,217
+0x00133228,160,nba/dronex.c,,SETOPPTEAMMATES,void SETOPPTEAMMATES(int plyrnum),,239,267
+0x001332C8,68,nba/dronex.c,,CLEARALLQUICKPASSES,void CLEARALLQUICKPASSES(void),,62,70
+0x00133310,24,nba/dronex.c,,EOR3ON3,int EOR3ON3(int i),,40,41
+0x00133328,20,nba/dronex.c,,OPPTEAM,int OPPTEAM(int i),,35,36
+0x00133340,12,nba/dronex.c,,FINDTEAM,int FINDTEAM(int plyrnum),,487,489
+0x00133350,92,nba/dronex.c,,SETQUICKPASS,void SETQUICKPASS(bbplyr_data *pl_p),,45,58
+0x001333B0,184,nba/dronex.c,,FINDODDPLAYEROUT,"int FINDODDPLAYEROUT(int Plyr1, int Plyr2)",,73,97
+0x00133468,168,nba/dronex.c,,FORCETEAMMATES,"void FORCETEAMMATES(int basenum, int plyrnum, int teamplyrnum)",,220,232
+0x00133510,32,nba/dronex.c,,DRONEMATE,int DRONEMATE(DRONE *drn_p),,270,272
+0x00133530,52,nba/dronex.c,,DRONEMATEPTR,bbplyr_data *DRONEMATEPTR(DRONE *drn_p),,280,282
+0x00133568,288,nba/dronex.c,,DRONE_SEEK,int DRONE_SEEK(DRONE *drn_p),,290,403
+0x00133688,8,nba/dronex.c,,SETGUARD_TEAM,void SETGUARD_TEAM(int Team),,407,440
+0x00133690,8,nba/dronex.c,,SETGUARDNUMS,void SETGUARDNUMS(void),,443,446
+0x00133698,184,nba/dronex.c,,FINDACTIVEMATEPTR,void FINDACTIVEMATEPTR(DRONE *drn_p),,450,474
+0x00133750,60,nba/dronex.c,,GUARDMATE,int GUARDMATE(DRONE *drn_p),,477,479
+0x00133790,200,nba/dronep_.c,,InitPlaysOfInBounds,void InitPlaysOfInBounds(void),,172,196
+0x00133858,352,nba/dronep_.c,,Play_CheckForCrowding,void Play_CheckForCrowding(void),,245,261
+0x001339B8,504,nba/dronep_.c,,Play_WaitTime,void Play_WaitTime(void),,300,380
+0x00133BB0,424,nba/dronep_.c,,Play_Guard_Hop,void Play_Guard_Hop(void),,384,413
+0x00133D58,136,nba/dronep_.c,,plyr_into_runningzone,int plyr_into_runningzone(int player),,601,607
+0x00133DE0,12,nba/dronep_.c,,PlayPositionToMask,int PlayPositionToMask(int Position),,133,134
+0x00133DF0,92,nba/dronep_.c,,CountTeamInZones,"int CountTeamInZones(int team, int mask)",,204,213
+0x00133E50,144,nba/dronep_.c,,PickRandomPlayPosition,int PickRandomPlayPosition(int mask),,216,237
+0x00133EE0,148,nba/dronep_.c,,turn_from_pick,"int turn_from_pick(obj_3d *pobj, int plyr)",,264,284
+0x00133F78,48,nba/dronep_.c,,after_pick,int after_pick(obj_3d *pobj),,287,297
+0x00133FA8,268,nba/dronep_.c,,drone_find_which_zone,int drone_find_which_zone(bbplyr_data *pl_p),,612,645
+0x001340B8,108,nba/main.c,,nba_main,void nba_main(int *args),,34,53
+0x00134128,416,nba/mainproc.c,,main_proc,void main_proc(int *null_args),,120,187
+0x001342C8,792,nba/mainproc.c,,plyr_strt_butn,"void plyr_strt_butn(int sig, int swid)",,252,373
+0x001345E0,8,nba/mainproc.c,,load_permanent_snds,void load_permanent_snds(void),,399,409
+0x001345E8,524,nba/mainproc.c,,main_load_fonts,void main_load_fonts(void),,415,484
+0x001347F8,116,nba/mainproc.c,,start_enable,void start_enable(int flag),,491,499
+0x00134870,28,nba/mainproc.c,,main_init_sound,void main_init_sound(void),,389,391
+0x00134890,120,nba/mainproc.c,,do_start_press,int do_start_press(int pnum),,203,220
+0x00134908,8,nba/mainproc.c,,no_start,"void no_start(int sig, int swid)",,487,488
+0x00134910,12,nba/mainproc.c,,get_start_state,int get_start_state(void),,506,507
+0x00134920,84,nba/mainproc.c,,Animinit,void Animinit(void),,110,117
+0x00134978,56,nba/mainproc.c,,scan_for_arcade_pad,int scan_for_arcade_pad(int console_pnum),,230,239
+0x001349B0,100,nba/nba.c,,wipeout,void wipeout(void),,321,337
+0x00134A18,172,nba/nba.c,,restart_game_audio,void restart_game_audio(void),,380,396
+0x00134AC8,7564,nba/nba.c,,game_proc,void game_proc(int *null_parg),,408,1522
+0x00136858,40,nba/nba.c,,unload_team_speech_banks,void unload_team_speech_banks(void),,1587,1589
+0x00136880,156,nba/nba.c,,load_ingame_textures,void load_ingame_textures(void),,1597,1674
+0x00136920,668,nba/nba.c,static,start_new_quarter,void start_new_quarter(void),,1679,1776
+0x00136BC0,312,nba/nba.c,,crowd_stomp_proc,void crowd_stomp_proc(int *null_args),,1785,1807
+0x00136CF8,708,nba/nba.c,static,eoq_handling,void eoq_handling(void),,1852,1947
+0x00136FC0,1232,nba/nba.c,,game_over,int game_over(int ingame),,1964,2264
+0x00137490,816,nba/nba.c,static,game_clock_proc,void game_clock_proc(int *null_args),,2310,2475
+0x001377C0,560,nba/nba.c,,monkey_snds_proc,void monkey_snds_proc(int *null_args),,2484,2520
+0x001379F0,432,nba/nba.c,,monkey_snds2_proc,void monkey_snds2_proc(int *null_args),,2529,2558
+0x00137BA0,312,nba/nba.c,static,shot_clock_proc,void shot_clock_proc(int *null_args),,2607,2667
+0x00137CD8,512,nba/nba.c,static,shot_clock_expired_proc,void shot_clock_expired_proc(int *null_args),,2674,2731
+0x00137ED8,508,nba/nba.c,static,do_court_fog,void do_court_fog(void),,2734,2776
+0x001380D8,8,nba/nba.c,static,draw_fogon,void draw_fogon(void *dummy),,2779,2780
+0x001380E0,8,nba/nba.c,static,draw_fogoff,void draw_fogoff(void *dummy),,2784,2785
+0x001380E8,68,nba/nba.c,,compute_score,int compute_score(int tm_nbr),,1824,1831
+0x00138130,52,nba/nba.c,,check_scores,int check_scores(void),,1816,1817
+0x00138168,68,nba/nba.c,,launch_game_proc,void launch_game_proc(void),,342,343
+0x001381B0,128,nba/nba.c,,load_player_speech_banks,void load_player_speech_banks(void),,1529,1546
+0x00138230,80,nba/nba.c,,unload_player_speech_banks,void unload_player_speech_banks(void),,1551,1557
+0x00138280,172,nba/nba.c,,load_team_speech_banks,void load_team_speech_banks(void),,1563,1576
+0x00138330,68,nba/nba.c,,set_plyr_control,void set_plyr_control(void),,348,359
+0x00138378,316,nba/particle.c,,ptl_init,void ptl_init(void),,190,239
+0x001384B8,2412,nba/particle.c,,ptl_draw,void ptl_draw(void),,352,840
+0x00138E28,56,nba/particle.c,,ptl_shutdown,void ptl_shutdown(void),,246,250
+0x00138E60,100,nba/particle.c,,ptl_get,PTL *ptl_get(PTLFUNC *func_p),,260,282
+0x00138EC8,76,nba/particle.c,,ptl_free,void ptl_free(PTL *p_p),,291,313
+0x00138F18,696,nba/ani3d/pipe3d.c,,render_node,"void render_node(SNODE *limb, LIMB **model, float *parent_matrix, float *fp, void **decal_array, float *jpos)",,132,222
+0x001391D0,896,nba/ani3d/pipe3d.c,,fgenerate_matrices,"void fgenerate_matrices(short *script, SNODE *toplimb, bbplyr_data *ppdata, float *parent_matrix, float *quats, float hs, float fs)",,228,300
+0x00139550,900,nba/ani3d/pipe3d.c,,generate_matrices,"void generate_matrices(SNODE *limb, float *parent_matrix, float *fp, float *matrix, float *jpos, float hs, float fs)",,308,389
+0x001398D8,956,nba/ani3d/pipe3d.c,,generate_matrices_flipy,"void generate_matrices_flipy(SNODE *limb, float *parent_matrix, float *fp, float *matrix, float *jpos, float hs, float fs, float *inv_m, float *inv_camera)",,392,489
+0x00139C98,840,nba/ani3d/pipe3d.c,,render_node_mpc,"void render_node_mpc(SNODE *limb, LIMB **model, float *matrix, void **decal_array, float *jpos)",,600,725
+0x00139FE0,1268,nba/ani3d/pipe3d.c,,render_node_mpc_reflect,"void render_node_mpc_reflect(SNODE *limb, LIMB **model, float *matrix, void **decal_array, float *jpos, float *inv_camera)",,742,932
+0x0013A4D8,604,nba/ani3d/pipe3d.c,,mxm,"void mxm(float *m1, float *m2, float *m3)",,954,966
+0x0013A738,644,nba/ani3d/pipe3d.c,,slerp,"void slerp(float *p, float *q, float t, float *qt)",,1017,1073
+0x0013A9C0,332,nba/ani3d/pipe3d.c,,iasin,int iasin(float x),,1133,1178
+0x0013AB10,340,nba/ani3d/pipe3d.c,,asin_rad,float asin_rad(float x),,1182,1223
+0x0013AC68,768,nba/ani3d/pipe3d.c,,cos_rad,float cos_rad(float x),,1292,1341
+0x0013AF68,736,nba/ani3d/pipe3d.c,,sin_rad,float sin_rad(float x),,1345,1400
+0x0013B248,292,nba/ani3d/pipe3d.c,,rotx,"void rotx(int t, float *m)",,1410,1427
+0x0013B370,292,nba/ani3d/pipe3d.c,,roty,"void roty(int t, float *m)",,1431,1448
+0x0013B498,292,nba/ani3d/pipe3d.c,,rotz,"void rotz(int t, float *m)",,1452,1469
+0x0013B5C0,224,nba/ani3d/pipe3d.c,,load_textures,"void load_textures(char **tex_list, void **decals, int max_decals, int id)",,67,101
+0x0013B6A0,268,nba/ani3d/pipe3d.c,,load_head_textures,"void load_head_textures(char **tex_list, void **decals, int max_decals, int id, int index, int index2)",,105,122
+0x0013B7B0,52,nba/ani3d/pipe3d.c,,render_limb,"void render_limb(LIMB *limb, float *xform, void **decals)",,939,947
+0x0013B7E8,260,nba/ani3d/pipe3d.c,,qxq,"void qxq(float *q1, float *q2, float *q)",,1003,1008
+0x0013B8F0,176,nba/ani3d/pipe3d.c,,adjust_quat,"void adjust_quat(float *p, float *q)",,1078,1098
+0x0013B9A0,164,nba/ani3d/pipe3d.c,,quat2mat,"void quat2mat(float *q, float *mat)",,983,996
+0x0013BA48,152,nba/ani3d/pipe3d.c,,isin,float isin(int t),,1104,1113
+0x0013BAE0,156,nba/ani3d/pipe3d.c,,icos,float icos(int t),,1118,1127
+0x0013BB80,36,nba/ani3d/pipe3d.c,,iacos,int iacos(float x),,1227,1228
+0x0013BBA8,44,nba/ani3d/pipe3d.c,,acos_rad,float acos_rad(float x),,1404,1405
+0x0013BBD8,176,nba/ani3d/pipe3d.c,,rotxyz,"void rotxyz(int x, int y, int z, float *m)",,1473,1486
+0x0013BC88,116,nba/ani3d/pipe3d.c,,vxv,"void vxv(vec3d *v1, vec3d *v2, vec3d *v3)",,1249,1253
+0x0013BD00,80,nba/ani3d/pipe3d.c,,norm,void norm(vec3d *v),,1235,1242
+0x0013BD50,48,nba/ani3d/pipe3d.c,,magv,float magv(vec3d *v),,1261,1273
+0x0013BD80,96,nba/ani3d/pipe3d.c,,det,float det(float *m),,1279,1287
+0x0013BDE0,588,nba/player.c,,referee_proc,void referee_proc(int *null_parg),,903,995
+0x0013C030,88,nba/player.c,,referee_release_ball,"void referee_release_ball(obj_3d *pobj, int arg)",,1007,1016
+0x0013C088,776,nba/player.c,,reinit_player_data,"void reinit_player_data(int plyrnum, int plyrteam)",,1133,1207
+0x0013C390,4152,nba/player.c,,player_proc,void player_proc(int *null_parg),,1228,1817
+0x0013D3C8,632,nba/player.c,,FindNearestPlayerViaDirection,int FindNearestPlayerViaDirection(int plyrnum),,1900,1954
+0x0013D640,6980,nba/player.c,static,_mode_offense,int _mode_offense(bbplyr_data *ppdata),,1960,2909
+0x0013F188,3380,nba/player.c,,do_shot,void do_shot(bbplyr_data *ppdata),,2914,3328
+0x0013FEC0,1224,nba/player.c,,Get_A_Dunk,void Get_A_Dunk(obj_3d *pobj),,3456,3608
+0x00140388,496,nba/player.c,,Get_A_Double_Dunk,void Get_A_Double_Dunk(obj_3d *pobj),,3629,3712
+0x00140578,492,nba/player.c,,Get_A_AllyOop,void Get_A_AllyOop(obj_3d *pobj),,3735,3821
+0x00140768,740,nba/player.c,,choose_shake_anim,void choose_shake_anim(bbplyr_data *ppdata),,3972,4115
+0x00140A50,192,nba/player.c,,sethangonrim,"void sethangonrim(obj_3d *pobj, int set, int both_hands, int clear_both_hands_on_rim)",,4172,4200
+0x00140B10,344,nba/player.c,,settipoffvels,"void settipoffvels(obj_3d *pobj, int time)",,4230,4255
+0x00140C68,740,nba/player.c,,setreboundvels,"void setreboundvels(obj_3d *pobj, int seq, int frame, int contact_time)",,4296,4386
+0x00140F50,480,nba/player.c,,setquickreboundvels,"void setquickreboundvels(obj_3d *pobj, int seq, int frame, int contact_time)",,4391,4439
+0x00141130,1668,nba/player.c,,setblockshotvels,"void setblockshotvels(obj_3d *pobj, int seq, int frame, int joint)",,4444,4625
+0x001417B8,6508,nba/player.c,static,_mode_defense,int _mode_defense(bbplyr_data *ppdata),,4635,5387
+0x00143128,468,nba/player.c,,ball_hit_me,int ball_hit_me(obj_3d *pobj),,5393,5443
+0x00143300,612,nba/player.c,,rebound_auto,void *rebound_auto(bbplyr_data *pl_p),,5450,5511
+0x00143568,2008,nba/player.c,,defensive_steal_logic,void defensive_steal_logic(bbplyr_data *ppdata),,5516,5734
+0x00143D40,1964,nba/player.c,,defensive_swat_logic,void defensive_swat_logic(bbplyr_data *swater),,5740,6003
+0x001444F0,2092,nba/player.c,,defensive_block_logic,void defensive_block_logic(bbplyr_data *blocker),,6008,6231
+0x00144D20,900,nba/player.c,,rebound_logic,void rebound_logic(bbplyr_data *rebounder),,6236,6370
+0x001450A8,556,nba/player.c,,do_goaltending_logic,void do_goaltending_logic(void),,6376,6413
+0x001452D8,3132,nba/player.c,static,defense_run,void defense_run(obj_3d *pobj),,6419,6809
+0x00145F18,252,nba/player.c,,jumpshot_timeout,int jumpshot_timeout(obj_3d *pobj),,6814,6871
+0x00146018,1268,nba/player.c,,swat_plyr_button_hit_timeout,int swat_plyr_button_hit_timeout(obj_3d *pobj),,6877,7023
+0x00146510,1236,nba/player.c,static,WhatKindOfShot,int WhatKindOfShot(obj_3d *pobj),,7072,7146
+0x001469E8,292,nba/player.c,static,_mode_chill,int _mode_chill(bbplyr_data *ppdata),,7151,7174
+0x00146B10,4244,nba/player.c,,Get_A_Pass,"void Get_A_Pass(obj_3d *pobj, int receiver, int allyoop)",,7352,7814
+0x00147BA8,732,nba/player.c,,passrelease,"void passrelease(obj_3d *pobj, int bouncepass, int both_hands)",,7915,8026
+0x00147E88,1860,nba/player.c,,SetAllyPassVels,void SetAllyPassVels(obj_3d *pobj),,8047,8296
+0x001485D0,680,nba/player.c,,PlayerInAllyZone,int PlayerInAllyZone(obj_3d *pobj),,8302,8346
+0x00148878,84,nba/player.c,,get_backboard_ally,void get_backboard_ally(obj_3d *pobj),,8390,8392
+0x001488D0,272,nba/player.c,,hand_closet_to_ball,int hand_closet_to_ball(obj_3d *pobj),,8628,8657
+0x001489E0,212,nba/player.c,,maybe_pumpfake,"int maybe_pumpfake(obj_3d *pobj, int but)",,8755,8800
+0x00148AB8,312,nba/player.c,,shake_defender,"void shake_defender(obj_3d *pobj, int way)",,8883,8906
+0x00148BF0,964,nba/player.c,,setshotvels,"void setshotvels(obj_3d *pobj, int fade)",,8928,9023
+0x00148FB8,76,nba/player.c,,neutral_stick_general_run,void neutral_stick_general_run(obj_3d *pobj),,9031,9043
+0x00149008,6372,nba/player.c,static,offense_run,void offense_run(obj_3d *pobj),,9065,10076
+0x0014A8F0,1612,nba/player.c,,oob_correction,"int oob_correction(obj_3d *pobj, int *new_dir)",,10081,10286
+0x0014AF40,308,nba/player.c,,turn_toward_tgt,void turn_toward_tgt(obj_3d *pobj),,10487,10547
+0x0014B078,632,nba/player.c,,pre_player_proc,void pre_player_proc(int *null_parg),,10552,10709
+0x0014B2F0,2696,nba/player.c,,last_player_proc,void last_player_proc(int *null_parg),,10801,11106
+0x0014BD78,3208,nba/player.c,,LookAt,"void LookAt(bbplyr_data *p1, int i)",,11110,11279
+0x0014CA00,108,nba/player.c,static,player_pre_draw,void player_pre_draw(void *oi),,11385,11403
+0x0014CA70,700,nba/player.c,,pass_ball,"void pass_ball(obj_3d *pobj, obj_3d *ptgt, int hurl)",,11468,11527
+0x0014CD30,4640,nba/player.c,static,set_ball_vels,"void set_ball_vels(obj_3d *pobj, obj_3d *ptgt, int both)",,11533,12039
+0x0014DF50,800,nba/player.c,,plyr_will_be_at,"void plyr_will_be_at(int *nfwd, float *rx, float *rz, int catch_time, int plyr)",,12044,12127
+0x0014E270,64,nba/player.c,,ChooseAnim,void ChooseAnim(bbplyr_data *ppdata),,12243,12331
+0x0014E2B0,1328,nba/player.c,static,draw_player,void draw_player(void *oi),,12358,12470
+0x0014E7E0,436,nba/player.c,static,draw_referee,void draw_referee(void *oi),,12477,12526
+0x0014E998,364,nba/player.c,static,draw_player_reflection,void draw_player_reflection(void *oi),,12536,12584
+0x0014EB08,124,nba/player.c,,flash_plyr,"void flash_plyr(obj_3d *pobj, int plyr)",,12589,12599
+0x0014EB88,140,nba/player.c,,flash_plyr_proc,void flash_plyr_proc(int *null_args),,12604,12621
+0x0014EC18,80,nba/player.c,,flash_plyr_red,"void flash_plyr_red(obj_3d *pobj, int plyr)",,12626,12632
+0x0014EC68,140,nba/player.c,static,flash_plyr_red_proc,void flash_plyr_red_proc(int *null_args),,12637,12654
+0x0014ECF8,636,nba/player.c,,get_some_hands,unsigned int get_some_hands(obj_3d *pobj),,12769,12917
+0x0014EF78,340,nba/player.c,,player_shadow_predraw,void player_shadow_predraw(void *oi),,12936,12973
+0x0014F0D0,112,nba/player.c,,show_hotspot_proc,void show_hotspot_proc(int *null_parg),,13280,13299
+0x0014F140,1036,nba/player.c,static,draw_hotspot_cursors_team1,void draw_hotspot_cursors_team1(void *oi),,13304,13383
+0x0014F550,1036,nba/player.c,static,draw_hotspot_cursors_team2,void draw_hotspot_cursors_team2(void *oi),,13386,13465
+0x0014F960,156,nba/player.c,,twoball_shooting_spots_proc,void twoball_shooting_spots_proc(int *null_parg),,13486,13509
+0x0014FA00,228,nba/player.c,,twentyone_player_circles_proc,void twentyone_player_circles_proc(int *null_parg),,13513,13540
+0x0014FAE8,104,nba/player.c,,atw_shooting_spots_proc,void atw_shooting_spots_proc(int *null_parg),,13549,13567
+0x0014FB50,608,nba/player.c,static,draw_atw_shooting_spots,void draw_atw_shooting_spots(void *oi),,13572,13629
+0x0014FDB0,636,nba/player.c,static,draw_2ball_shooting_spots,void draw_2ball_shooting_spots(void *oi),,13636,13707
+0x00150030,448,nba/player.c,static,draw_21_circles,void draw_21_circles(void *oi),,13711,13762
+0x001501F0,300,nba/player.c,,cursor_proc,void cursor_proc(int *null_parg),,13771,13820
+0x00150320,808,nba/player.c,static,draw_cursors,void draw_cursors(void *oi),,13841,13916
+0x00150648,5084,nba/player.c,,ball_proc,void ball_proc(int *null_parg),,13925,14520
+0x00151A28,1812,nba/player.c,,compute_shot_pct,int compute_shot_pct(obj_3d *pobj),,14531,14704
+0x00152140,476,nba/player.c,,freethrow_release,void freethrow_release(obj_3d *pobj),,14708,14775
+0x00152320,92,nba/player.c,static,airball_proc,void airball_proc(int *null_args),,14784,14795
+0x00152380,1540,nba/player.c,,shot_release,void shot_release(obj_3d *pobj),,14799,15002
+0x00152988,392,nba/player.c,,load_referee_txtrs,void load_referee_txtrs(void),,15026,15045
+0x00152B10,744,nba/player.c,,load_plyr_txtrs,"void load_plyr_txtrs(int team1, int team2)",,15058,15108
+0x00152DF8,772,nba/player.c,,get_joint_position,"void get_joint_position(obj_3d *pobj, int sequence, int frame, int limb, int dir, float *x, float *y, float *z)",,15152,15192
+0x00153100,928,nba/player.c,,get_joint_position_rel,"void get_joint_position_rel(obj_3d *pobj, int sequence, int frame, int limb, int dir, float *x, float *y, float *z, float relx, float rely, float relz)",,15197,15239
+0x001534A0,476,nba/player.c,,change_possession,void change_possession(void),,15261,15319
+0x00153680,612,nba/player.c,,SetUpOOBounds,"void SetUpOOBounds(int location, int goaltended, int threw_freethrow)",,15325,15446
+0x001538E8,648,nba/player.c,static,_mode_out_of_bounds,int _mode_out_of_bounds(bbplyr_data *ppdata),,15474,15540
+0x00153B70,1200,nba/player.c,,_mode_tipoff,int _mode_tipoff(bbplyr_data *ppdata),,15573,15713
+0x00154020,172,nba/player.c,,freethrow_hide_arrows,void freethrow_hide_arrows(int *null_pargs),,15717,15739
+0x001540D0,1840,nba/player.c,,do_freethrow,void do_freethrow(void),,15751,16011
+0x00154800,640,nba/player.c,,lineup_players_for_freethrow,void lineup_players_for_freethrow(void),,16016,16122
+0x00154A80,860,nba/player.c,,do_tipoff,void do_tipoff(void),,16132,16249
+0x00154DE0,92,nba/player.c,,whistle_proc,void whistle_proc(int *null_parg),,16254,16267
+0x00154E40,72,nba/player.c,,pick_random_tipoff_anim,void pick_random_tipoff_anim(obj_3d *pobj),,16272,16273
+0x00154E88,416,nba/player.c,,lineup_players_new_quarter,void lineup_players_new_quarter(void),,16279,16336
+0x00155028,432,nba/player.c,,lineup_players_for_tipoff,void lineup_players_for_tipoff(int setanim),,16341,16428
+0x001551D8,696,nba/player.c,,in_between_ball_basket,int in_between_ball_basket(bbplyr_data *ppdata),,16435,16449
+0x00155490,428,nba/player.c,,in_between_ball_basket_pow,int in_between_ball_basket_pow(bbplyr_data *ppdata),,16455,16466
+0x00155640,760,nba/player.c,,in_between_me_basket_pow,"int in_between_me_basket_pow(int me, int him)",,16472,16485
+0x00155938,192,nba/player.c,,ptangle,"int ptangle(float *p1, float *p2)",,15117,15147
+0x001559F8,248,nba/player.c,,draw_jersey_numbers,"void draw_jersey_numbers(int plyrnum, void *spds, void *decals, float *mat)",,12189,12226
+0x00155AF0,148,nba/player.c,,rot_mat,"void rot_mat(float *pm, int angle)",,11283,11299
+0x00155B88,196,nba/player.c,,TurnHead,void TurnHead(bbplyr_data *ppdata),,11303,11375
+0x00155C50,52,nba/player.c,,plyr_launched_from_hotspot,int plyr_launched_from_hotspot(int plyr),,15008,15021
+0x00155C88,96,nba/player.c,,in_bounds,int in_bounds(obj_3d *pobj),,10415,10422
+0x00155CE8,64,nba/player.c,,dist3d,"float dist3d(float *p1, float *p2)",,12165,12173
+0x00155D28,44,nba/player.c,,odistxz,"float odistxz(obj_3d *o1, obj_3d *o2)",,12177,12178
+0x00155D58,100,nba/player.c,,smooth_dir_turn,"int smooth_dir_turn(int cur_dir, int new_dir)",,10437,10480
+0x00155DC0,240,nba/player.c,,nearest_to_rim,int nearest_to_rim(int team),,16490,16515
+0x00155EB0,172,nba/player.c,,nearest_to_me,"int nearest_to_me(int me, int team)",,16520,16553
+0x00155F60,148,nba/player.c,,nearest_to_ball,int nearest_to_ball(int team),,16623,16645
+0x00155FF8,184,nba/player.c,,nearest_drone_to_ball,int nearest_drone_to_ball(int team),,16558,16588
+0x001560B0,184,nba/player.c,,nearest_human_to_ball,int nearest_human_to_ball(int team),,16592,16617
+0x00156168,224,nba/player.c,,Get_A_LayUp,void Get_A_LayUp(obj_3d *pobj),,3849,3871
+0x00156248,168,nba/player.c,static,_player_standstill,int _player_standstill(bbplyr_data *ppdata),,1822,1855
+0x001562F0,180,nba/player.c,,_mode_freethrow,int _mode_freethrow(bbplyr_data *ppdata),,15545,15567
+0x001563A8,252,nba/player.c,static,_mode_walk_off_court,int _mode_walk_off_court(bbplyr_data *ppdata),,15452,15471
+0x001564A8,88,nba/player.c,,plyr_bearing,"int plyr_bearing(int plyr1, int plyr2)",,16653,16659
+0x00156500,220,nba/player.c,,in_the_paint,"int in_the_paint(bbplyr_data *ppdata, int my_paint)",,7049,7064
+0x001565E0,180,nba/player.c,,three_pt_check,int three_pt_check(obj_3d *pobj),,7029,7044
+0x00156698,80,nba/player.c,,get_angle_to_rim,int get_angle_to_rim(bbplyr_data *ppdata),,8550,8558
+0x001566E8,96,nba/player.c,,get_dist_to_rim,float get_dist_to_rim(bbplyr_data *ppd),,8563,8571
+0x00156748,212,nba/player.c,,begin_twopart_mode,void begin_twopart_mode(obj_3d *pobj),,10291,10326
+0x00156820,116,nba/player.c,,plyr_right_of_me,"int plyr_right_of_me(obj_3d *pobj, int plyr)",,8590,8603
+0x00156898,128,nba/player.c,,defender_near_me,int defender_near_me(obj_3d *pobj),,8576,8585
+0x00156918,128,nba/player.c,,plyr_behind_backboard,int plyr_behind_backboard(obj_3d *pobj),,8511,8522
+0x00156998,168,nba/player.c,,plyr_in_front_of_me,int plyr_in_front_of_me(obj_3d *pobj),,8527,8537
+0x00156A40,52,nba/player.c,,plyr_rand,"int plyr_rand(obj_3d *pobj, int arg)",,8398,8399
+0x00156A78,16,nba/player.c,,referee_wait_timeout,int referee_wait_timeout(obj_3d *pobj),,1000,1001
+0x00156A88,164,nba/player.c,,dampen_yvel,"void dampen_yvel(obj_3d *pobj, int flag)",,8405,8451
+0x00156B30,184,nba/player.c,,maybe_fadeshot,int maybe_fadeshot(obj_3d *pobj),,8457,8476
+0x00156BE8,188,nba/player.c,,maybe_throw_elbows,void maybe_throw_elbows(obj_3d *pobj),,4121,4135
+0x00156CA8,104,nba/player.c,,maybe_hookshot_right,int maybe_hookshot_right(obj_3d *pobj),,8481,8486
+0x00156D10,8,nba/player.c,,maybe_taunt,"void maybe_taunt(obj_3d *pobj, int type_of_taunt)",,8492,8506
+0x00156D18,8,nba/player.c,,set_ball_hand,"void set_ball_hand(obj_3d *pobj, int hand)",,8874,8876
+0x00156D20,24,nba/player.c,,plyr_have_ball,int plyr_have_ball(obj_3d *pobj),,12158,12160
+0x00156D38,68,nba/player.c,,plyr_have_ball_hitgnd,int plyr_have_ball_hitgnd(obj_3d *pobj),,12148,12153
+0x00156D80,48,nba/player.c,,receiver_pass_timeout,int receiver_pass_timeout(obj_3d *pobj),,12131,12142
+0x00156DB0,80,nba/player.c,,face_teammate,void face_teammate(obj_3d *pobj),,7845,7849
+0x00156E00,52,nba/player.c,,face_receiver,void face_receiver(obj_3d *pobj),,7819,7840
+0x00156E38,300,nba/player.c,,maybe_do_rim_hang_anim,"void maybe_do_rim_hang_anim(obj_3d *pobj, int which_hang, int percent, int hands)",,4141,4167
+0x00156F68,16,nba/player.c,,clear_pumpfake,void clear_pumpfake(obj_3d *pobj),,4223,4224
+0x00156F78,20,nba/player.c,,nopump_fake,int nopump_fake(obj_3d *pobj),,4205,4206
+0x00156F90,56,nba/player.c,,rotate_to_face_ball,void rotate_to_face_ball(obj_3d *pobj),,4260,4267
+0x00156FC8,124,nba/player.c,,rotate_to_face_rim,void rotate_to_face_rim(obj_3d *pobj),,4273,4279
+0x00157048,128,nba/player.c,,face_rim,void face_rim(obj_3d *pobj),,4284,4291
+0x001570C8,264,nba/player.c,,swat_tipoff_ball,void swat_tipoff_ball(obj_3d *pobj),,8351,8383
+0x001571D0,244,nba/player.c,,allypassrelease,void allypassrelease(obj_3d *pobj),,7855,7910
+0x001572C8,40,nba/player.c,,set_unint_lowerhalf,"void set_unint_lowerhalf(obj_3d *pobj, int set)",,10406,10410
+0x001572F0,24,nba/player.c,,set_trgt_fwd,"void set_trgt_fwd(obj_3d *pobj, int tfwd, int trot)",,10330,10331
+0x00157308,24,nba/player.c,,rotate_anim,"void rotate_anim(obj_3d *pobj, int angle)",,10337,10338
+0x00157320,24,nba/player.c,,turn_player,"void turn_player(obj_3d *pobj, int angle)",,10344,10345
+0x00157338,108,nba/player.c,,turn_player_with_vel,"void turn_player_with_vel(obj_3d *pobj, int angle)",,10351,10355
+0x001573A8,16,nba/player.c,,ball_in_righthand,int ball_in_righthand(obj_3d *pobj),,8608,8609
+0x001573B8,12,nba/player.c,,plyr_is_righthanded,int plyr_is_righthanded(obj_3d *pobj),,8618,8619
+0x001573C8,108,nba/player.c,,plyr_is_holding_but,"int plyr_is_holding_but(obj_3d *pobj, int but)",,8805,8831
+0x00157438,100,nba/player.c,,non_bh_plyr_is_holding_but,"int non_bh_plyr_is_holding_but(obj_3d *pobj, int but)",,8837,8869
+0x001574A0,128,nba/player.c,,reset_x_position,void reset_x_position(obj_3d *pobj),,1112,1128
+0x00157520,52,nba/player.c,,delete_referee,void delete_referee(void),,884,888
+0x00157558,84,nba/player.c,,cursors_for_team,int cursors_for_team(int player),,13825,13838
+0x001575B0,68,nba/player.c,,plyr_bearing2,"int plyr_bearing2(int plyr1, int plyr2)",,8541,8545
+0x001575F8,152,nba/player.c,,hoopz_get_hotspot,"void hoopz_get_hotspot(bbplyr_data *ppdata, float *x, float *y)",,8911,8925
+0x00157690,68,nba/player.c,,face_carrier,void face_carrier(obj_3d *pobj),,10360,10371
+0x001576D8,68,nba/player.c,,face_catcher,void face_catcher(obj_3d *pobj),,10375,10386
+0x00157720,96,nba/player.c,,face_velocity,"void face_velocity(obj_3d *pobj, int offset)",,10390,10402
+0x00157780,168,nba/player.c,,hoopz_create_joy_remap_table,void hoopz_create_joy_remap_table(int *pRemapTable),,12336,12352
+0x00157828,28,nba/player.c,,ghosting,"void ghosting(obj_3d *pobj, int what, int doball)",,12735,12763
+0x00157848,16,nba/player.c,static,zerovels,void zerovels(obj_3d *pobj),,10427,10429
+0x00157858,1568,nba/plyrinfo.c,,freethrow_meter_proc,void freethrow_meter_proc(int *null_args),,573,721
+0x00157E78,812,nba/plyrinfo.c,,make_jump_meter_proc,void make_jump_meter_proc(int *null_args),,726,824
+0x001581A8,832,nba/plyrinfo.c,,do_jump_meters_proc,void do_jump_meters_proc(int *null_args),,827,933
+0x001584E8,548,nba/plyrinfo.c,,shot_clock_box_proc,void shot_clock_box_proc(int *null_args),,951,1031
+0x00158710,48,nba/plyrinfo.c,,update_ostring_value,"void update_ostring_value(ostring_t *string, int value, int digmin)",,1206,1210
+0x00158740,36,nba/plyrinfo.c,,update_ostring_value_nonalpha,"void update_ostring_value_nonalpha(ostring_t *string, int value, int digmin)",,1217,1218
+0x00158768,412,nba/plyrinfo.c,,score_plate_proc,void score_plate_proc(int *null_args),,1248,1503
+0x00158908,996,nba/plyrinfo.c,,eoq_score_plate_proc,void eoq_score_plate_proc(int *null_args),,1538,1680
+0x00158CF0,328,nba/plyrinfo.c,,show_3pt_proc,void show_3pt_proc(int *null_args),,1755,1810
+0x00158E38,216,nba/plyrinfo.c,,foul_msg_proc,void foul_msg_proc(int *null_args),,1818,1841
+0x00158F10,268,nba/plyrinfo.c,,free_throw_msg_proc,void free_throw_msg_proc(int *null_args),,1847,1869
+0x00159020,612,nba/plyrinfo.c,static,shrink_foul_letter_proc,void shrink_foul_letter_proc(int *null_args),,1880,1945
+0x00159288,612,nba/plyrinfo.c,static,shrink_ft_letter_proc,void shrink_ft_letter_proc(int *null_args),,1956,2021
+0x001594F0,60,nba/plyrinfo.c,static,tf_snd_proc,void tf_snd_proc(int *null_args),,2029,2036
+0x00159530,216,nba/plyrinfo.c,,teamfire_msg_proc,void teamfire_msg_proc(int *null_args),,2040,2057
+0x00159608,592,nba/plyrinfo.c,,shrink_teamfire_letter_proc,void shrink_teamfire_letter_proc(int *null_args),,2067,2132
+0x00159858,216,nba/plyrinfo.c,,onfire_msg_proc,void onfire_msg_proc(int *null_args),,2141,2158
+0x00159930,592,nba/plyrinfo.c,,shrink_onfire_letter_proc,void shrink_onfire_letter_proc(int *null_args),,2168,2233
+0x00159B80,276,nba/plyrinfo.c,,shotclock_violation_proc,void shotclock_violation_proc(int *null_args),,2240,2265
+0x00159C98,612,nba/plyrinfo.c,static,shrink_sc_letter_proc,void shrink_sc_letter_proc(int *null_args),,2276,2341
+0x00159F00,280,nba/plyrinfo.c,,goaltending_proc,void goaltending_proc(int *null_args),,2348,2373
+0x0015A018,160,nba/plyrinfo.c,static,GT_snd_proc,void GT_snd_proc(int *null_args),,2382,2394
+0x0015A0B8,576,nba/plyrinfo.c,static,shrink_gt_letter_proc,void shrink_gt_letter_proc(int *null_args),,2404,2469
+0x0015A2F8,676,nba/plyrinfo.c,static,shrink_gt_letter2_proc,void shrink_gt_letter2_proc(int *null_args),,2481,2553
+0x0015A5A0,136,nba/plyrinfo.c,,hoopz_swap_control,"void hoopz_swap_control(int Human, int Drone)",,2850,2865
+0x0015A628,356,nba/plyrinfo.c,,hoopz_check_tag_mode,void hoopz_check_tag_mode(void),,2868,2899
+0x0015A790,264,nba/plyrinfo.c,,hoopz_swap_tag_mode,void hoopz_swap_tag_mode(void),,2902,2923
+0x0015A898,3148,nba/plyrinfo.c,,score_status_box,void score_status_box(int *null_args),,2936,3409
+0x0015B4E8,1344,nba/plyrinfo.c,,twoball_score_status_box,void twoball_score_status_box(int *null_args),,3420,3630
+0x0015BA28,1260,nba/plyrinfo.c,,twentyone_score_status_box,void twentyone_score_status_box(int *null_args),,3639,3770
+0x0015BF18,440,nba/plyrinfo.c,static,plyrinfo_proc,void plyrinfo_proc(int *null_parg),,3778,3835
+0x0015C0D0,760,nba/plyrinfo.c,,plyrinfo_init,void plyrinfo_init(void),,3868,3919
+0x0015C3C8,1896,nba/plyrinfo.c,,clip_line_to_screen,"float clip_line_to_screen(VERTEX *verts, NBAPOINT *endpts, float xbord, float ybord, float *trig)",,3927,4051
+0x0015CB30,2812,nba/plyrinfo.c,static,update_arrows_proc,void update_arrows_proc(int *null_parg),,4080,4650
+0x0015D630,924,nba/plyrinfo.c,static,update_arrows_proc2,void update_arrows_proc2(int *null_parg),,4661,4777
+0x0015D9D0,344,nba/plyrinfo.c,,flash_text_slow_proc,void flash_text_slow_proc(int *null_args),,4789,4856
+0x0015DB28,344,nba/plyrinfo.c,,flash_text_proc,void flash_text_proc(int *null_args),,4865,4933
+0x0015DC80,624,nba/plyrinfo.c,,flash_alpha_text_proc,void flash_alpha_text_proc(int *null_args),,4942,5010
+0x0015DEF0,280,nba/plyrinfo.c,,wait_for_all_buttons,"void wait_for_all_buttons(int min, int max)",,5016,5050
+0x0015E008,76,nba/plyrinfo.c,,freethrow_meter_exit,"void freethrow_meter_exit(struct process_node *proc, int cause)",,556,563
+0x0015E058,56,nba/plyrinfo.c,,change_alpha_cc,"void change_alpha_cc(void *parent, int cc)",,1037,1052
+0x0015E090,168,nba/plyrinfo.c,,show_peacock_proc,void show_peacock_proc(int *null_args),,1689,1712
+0x0015E138,12,nba/plyrinfo.c,,do_jump_meters_flag,"void do_jump_meters_flag(obj_3d *pobj, int flag)",,936,937
+0x0015E148,164,nba/plyrinfo.c,,IsHumanOnSide,int IsHumanOnSide(int plyrnum),,2808,2825
+0x0015E1F0,72,nba/plyrinfo.c,,hoopz_sidehasball,int hoopz_sidehasball(int plyrnum),,2837,2846
+0x0015E238,180,nba/plyrinf_.c,,in_game_stats_delete,void in_game_stats_delete(void),,73,93
+0x0015E2F0,148,nba/plyrinf_.c,,in_game_stats_hide_all,void in_game_stats_hide_all(void),,96,111
+0x0015E388,148,nba/plyrinf_.c,,in_game_stats_unhide_all,void in_game_stats_unhide_all(void),,114,129
+0x0015E420,456,nba/plyrinf_.c,,in_game_stats_set__fouls,void in_game_stats_set__fouls(void),,187,217
+0x0015E5E8,344,nba/plyrinf_.c,,in_game_stats_set__scorer,void in_game_stats_set__scorer(void),,220,245
+0x0015E740,608,nba/plyrinf_.c,,in_game_stats_set__stats,void in_game_stats_set__stats(void),,248,293
+0x0015E9A0,540,nba/plyrinf_.c,,in_game_stats_set__teamassits,void in_game_stats_set__teamassits(void),,296,337
+0x0015EBC0,540,nba/plyrinf_.c,,in_game_stats_set__teamrebounds,void in_game_stats_set__teamrebounds(void),,340,379
+0x0015EDE0,1020,nba/plyrinf_.c,,in_game_stats_setfor,"void in_game_stats_setfor(int player, int type)",,386,476
+0x0015F1E0,228,nba/plyrinf_.c,,in_game_stats_plate_proc,void in_game_stats_plate_proc(int *null_args),,480,516
+0x0015F2C8,8,nba/plyrinf_.c,,in_game_stats_loadheads,void in_game_stats_loadheads(void),,38,57
+0x0015F2D0,152,nba/plyrinf_.c,,in_game_stats_create_frame,void in_game_stats_create_frame(void),,133,147
+0x0015F368,152,nba/plyrinf_.c,,in_game_stats_create_player_frame,void in_game_stats_create_player_frame(void),,152,182
+0x0015F400,1508,nba/plyrinfox.c,,change_ostring_value,"void change_ostring_value(sprite_node_t *psn, ostring_t *string, int value, int digmin, float xpos, int justify)",,30,168
+0x0015F9E8,432,nba/pmisc.c,,intercept_time,"int intercept_time(int attacker, int target, float vmax)",,448,502
+0x0015FB98,80,nba/pmisc.c,,norm2,void norm2(float *v),,368,382
+0x0015FBE8,168,nba/pmisc.c,,hide_string,void hide_string(void *parent),,392,416
+0x0015FC90,168,nba/pmisc.c,,unhide_string,void unhide_string(void *parent),,421,445
+0x0015FD38,580,nba/putil.c,static,get_nba_player_textures,"void get_nba_player_textures(player_team *team, struct stat_plyr_data *p_spd, player_textures *tex)",,644,707
+0x0015FF80,8,nba/putil.c,,get_player_textures,"void get_player_textures(player_team *team, struct stat_plyr_data *p_spd, player_textures *tex, int is_creatp)",,1170,1175
+0x0015FF88,980,nba/putil.c,,load_player_model,"void load_player_model(int which_model, LIMB ***body_model, LIMB ***jnum_model, LIMB ***reflect_model)",,1213,1320
+0x00160360,428,nba/putil.c,,unload_player_models,void unload_player_models(void),,1323,1365
+0x00160510,328,nba/putil.c,,init_player_head_buffer,"void init_player_head_buffer(int index, int num_vertex, int num_st, int num_svert, int num_sinfo)",,1368,1393
+0x00160658,1268,nba/putil.c,,load_player_head,"void load_player_head(int reload, int index, struct stat_plyr_data *p_spd, LIMB **head_model, float *head_scale)",,1399,1559
+0x00160B50,384,nba/putil.c,,unload_player_heads,void unload_player_heads(void),,1564,1621
+0x00160CD0,428,nba/putil.c,,AnimatePlayerHeads,void AnimatePlayerHeads(bbplyr_data *ppdata),,1651,1690
+0x00160E80,172,nba/putil.c,,StartHeadAnim,"void StartHeadAnim(bbplyr_data *ppdata, int anim)",,1693,1711
+0x00160F30,1144,nba/putil.c,,find_player_record,"void find_player_record(char *name, char *pin, int team, int which_player, int index, player_record_info *record)",,1716,1806
+0x001613A8,248,nba/putil.c,,set_player_record,"void set_player_record(int team, int which_player, int override_cmos, player_record_info *record)",,1809,1824
+0x001614A0,296,nba/putil.c,,calc_player_head_scale,"float calc_player_head_scale(int is_creatp, int h, plyr_record_t *cmos_data)",,1863,1874
+0x001615C8,184,nba/putil.c,,calc_player_scale,"void calc_player_scale(int is_creatp, int h, int height, int weight, float *xz_scale, float *ay_scale)",,1842,1860
+0x00161680,16,nba/putil.c,,bighead_scale,float bighead_scale(void),,1877,1906
+0x00161690,48,nba/putil.c,,hoopz_weight_attrib,int hoopz_weight_attrib(int weight),,1828,1836
+0x001616C0,132,nba/putil.c,,MorphMyVerts,"void MorphMyVerts(float *vertoutptr, float *vertbaseptr, float *vertmorphptr, int numverts, float am)",,1627,1646
+0x00161748,1360,nba/record.c,,save_player_records,void save_player_records(void),,268,380
+0x00161C98,704,nba/record.c,,check_world_records,void check_world_records(void),,466,545
+0x00161F58,308,nba/record.c,,get_free_record_nbr,int get_free_record_nbr(void),,574,604
+0x00162090,216,nba/record.c,,sort_points_scored,"int sort_points_scored(plyr_record_t *rec1, plyr_record_t *rec2)",,780,808
+0x00162168,220,nba/record.c,,sort_points_allowed,"int sort_points_allowed(plyr_record_t *rec1, plyr_record_t *rec2)",,816,851
+0x00162248,156,nba/record.c,,validate_plyr_records,int validate_plyr_records(void),,184,207
+0x001622E8,132,nba/record.c,,set_default_plyr_records,void set_default_plyr_records(void),,216,230
+0x00162370,84,nba/record.c,,set_default_world_records,void set_default_world_records(void),,239,245
+0x001623C8,44,nba/record.c,,clear_cmos_record,"void clear_cmos_record(char *rec, int bytes_in_rec)",,254,258
+0x001623F8,184,nba/record.c,,find_record_in_cmos,int find_record_in_cmos(char *pname_and_pin),,428,438
+0x001624B0,120,nba/record.c,,find_record_in_ram,int find_record_in_ram(char *pname_and_pin),,447,459
+0x00162528,60,nba/record.c,,compare_record,"int compare_record(char *plr_name_n_pin1, char *plr_name_n_pin2, int n)",,557,565
+0x00162568,132,nba/record.c,,get_new_record_into_ram,int get_new_record_into_ram(char *name_and_pin),,387,402
+0x001625F0,108,nba/record.c,,get_all_records,void get_all_records(void),,613,631
+0x00162660,84,nba/record.c,,sort_trivia,"int sort_trivia(plyr_record_t *rec1, plyr_record_t *rec2)",,653,667
+0x001626B8,84,nba/record.c,,sort_wins,"int sort_wins(plyr_record_t *rec1, plyr_record_t *rec2)",,675,689
+0x00162710,144,nba/record.c,,sort_win_streaks,"int sort_win_streaks(plyr_record_t *rec1, plyr_record_t *rec2)",,697,712
+0x001627A0,116,nba/record.c,,sort_win_percent,"int sort_win_percent(plyr_record_t *rec1, plyr_record_t *rec2)",,720,745
+0x00162818,144,nba/record.c,,sort_games_played,"int sort_games_played(plyr_record_t *rec1, plyr_record_t *rec2)",,753,772
+0x001628A8,204,nba/record.c,,sort_teams_defeated,"int sort_teams_defeated(plyr_record_t *rec1, plyr_record_t *rec2)",,860,879
+0x00162978,156,nba/record.c,,sort_dunk_percent,"int sort_dunk_percent(plyr_record_t *rec1, plyr_record_t *rec2)",,887,936
+0x00162A18,156,nba/record.c,,sort_3pt_percent,"int sort_3pt_percent(plyr_record_t *rec1, plyr_record_t *rec2)",,944,994
+0x00162AB8,44,nba/record.c,,calc_tms_def,int calc_tms_def(int tms_def),,1000,1008
+0x00162AE8,132,nba/record.c,,inc_cmos_records_used_cnt,void inc_cmos_records_used_cnt(void),,407,419
+0x00162B70,8,nba/record.c,static,team_tier,int team_tier(int team),,1014,1025
+0x00162B78,440,nba/replay.c,,replay_proc,void replay_proc(int *null_args),,300,686
+0x00162D30,104,nba/replay.c,static,inc_and_write,void inc_and_write(void),,690,703
+0x00162D98,1200,nba/replay.c,static,record_cur_frame,void record_cur_frame(void),,709,938
+0x00163248,192,nba/replay.c,static,reset_replay,void reset_replay(void),,942,963
+0x00163308,472,nba/replay.c,static,build_plyr_quats,"void build_plyr_quats(replay_plyr_t *prp, float *pq, int hackval)",,967,1029
+0x001634E0,1660,nba/replay.c,static,prep_frame_quats,void prep_frame_quats(int frame),,1054,1341
+0x00163B60,888,nba/replay.c,static,replay_draw_prep,void replay_draw_prep(void),,1347,1432
+0x00163ED8,508,nba/replay.c,,set_playback_mode,"int set_playback_mode(int mode, int sframe, int eframe, int ticks)",,1479,1561
+0x001640D8,432,nba/replay.c,static,draw_replay,void draw_replay(void *oi),,1618,1684
+0x00164288,968,nba/replay.c,,compress,"int compress(char *pin, char *pout, int nbytes)",,1899,1976
+0x00164650,448,nba/replay.c,,decompress,"void decompress(char *pin, char *pout, int count)",,1979,2002
+0x00164810,68,nba/replay.c,,retrieve_frame,"void retrieve_frame(frame_list_t *pfl, unsigned int n, replay_t *pframe)",,2051,2055
+0x00164858,564,nba/replay.c,,store_replay,void store_replay(int slot),,2094,2114
+0x00164A90,496,nba/replay.c,,get_replay,void get_replay(int slot),,2119,2138
+0x00164C80,268,nba/replay.c,,replay_set_game_state,void replay_set_game_state(int replay),,2205,2213
+0x00164D90,228,nba/replay.c,,replay_save_game_state,void replay_save_game_state(int slot),,2218,2231
+0x00164E78,340,nba/replay.c,,replay_playback_tape,int replay_playback_tape(int ticks),,2236,2255
+0x00164FD0,312,nba/replay.c,,replay_playback_saved,"int replay_playback_saved(int slot, int ticks)",,2260,2279
+0x00165108,136,nba/replay.c,,set_recorder_mode,int set_recorder_mode(int mode),,1440,1467
+0x00165190,40,nba/replay.c,,get_replay_obj_ptr,void *get_replay_obj_ptr(int objnum),,1566,1570
+0x001651B8,228,nba/replay.c,static,draw_replay_shadows,void draw_replay_shadows(void *oi),,1575,1611
+0x001652A0,164,nba/replay.c,static,suspend_players,void suspend_players(void),,1688,1702
+0x00165348,152,nba/replay.c,static,resume_players,void resume_players(void),,1708,1723
+0x001653E0,40,nba/replay.c,,get_c,int get_c(void),,1878,1880
+0x00165408,48,nba/replay.c,,put_c,void put_c(int c),,1884,1887
+0x00165438,240,nba/replay.c,,store_frame,"int store_frame(frame_list_t *pfl, unsigned int n, replay_t *pf)",,2021,2046
+0x00165528,60,nba/replay.c,,init_replay_frame_list,void init_replay_frame_list(void),,2006,2008
+0x00165568,84,nba/replay.c,,put_buff,"void put_buff(char *p, int n)",,1891,1896
+0x001655C0,56,nba/replay.c,,replay_rewind_to_start,void replay_rewind_to_start(void),,2142,2145
+0x001655F8,16,nba/replay.c,,replay_init,void replay_init(void),,2149,2151
+0x00165608,24,nba/replay.c,,replay_pause,void replay_pause(void),,2158,2160
+0x00165620,76,nba/replay.c,,replay_play_frame,int replay_play_frame(void),,2167,2172
+0x00165670,80,nba/replay.c,,replay_next_frame,int replay_next_frame(void),,2178,2183
+0x001656C0,80,nba/replay.c,,replay_previous_frame,int replay_previous_frame(void),,2189,2194
+0x00165710,52,nba/replay.c,,replay_get_frames_stored,int replay_get_frames_stored(void),,2200,2201
+0x00165748,1140,nba/select.c,,pre_game_scrns,void pre_game_scrns(int *null_args),,451,612
+0x00165BC0,188,nba/select.c,,select_game_tune,void select_game_tune(void),,681,695
+0x00165C80,1828,nba/select.c,,halftime_substitutions,void halftime_substitutions(void),,701,1002
+0x001663A8,2176,nba/select.c,,team_selection,"void team_selection(int bChooseTeam, int bChoosePlayers)",,1009,1314
+0x00166C28,2436,nba/select.c,,team_select_cntrl,void team_select_cntrl(int *null_args),,1342,1727
+0x001675B0,1232,nba/select.c,,team_select_cntrl_2,void team_select_cntrl_2(int *null_args),,1739,1864
+0x00167A80,4200,nba/select.c,,player_select_roster_cntrl,void player_select_roster_cntrl(int *null_args),,1909,2267
+0x00168AE8,552,nba/select.c,,update_roster_stats,"void update_roster_stats(int statbx_x, int statbx_y, struct stat_plyr_data *stat_ptr, int selected_player_array_index, int AllowHide)",,2339,2417
+0x00168D10,536,nba/select.c,,cycle_ostring_color_proc,void cycle_ostring_color_proc(int *null_args),,2607,2679
+0x00168F28,1136,nba/select.c,,update_tm_data,"void update_tm_data(short c_pos, short tm_nbr)",,2716,2789
+0x00169398,52,nba/select.c,,flash_obj_proc,void flash_obj_proc(int *null_args),,2952,2958
+0x001693D0,740,nba/select.c,,coaching_tip_scrn,void coaching_tip_scrn(void),,3047,3775
+0x001696B8,268,nba/select.c,,return_best_percent,"int return_best_percent(int *num, int *den)",,3804,3829
+0x001697C8,36,nba/select.c,,load_mugshot_tpage,void load_mugshot_tpage(void *pii_mug),,4176,4188
+0x001697F0,320,nba/select.c,,pick_cpu_roster,"void pick_cpu_roster(int team, int base_index)",,4192,4258
+0x00169930,136,nba/select.c,,wait_for_button_press,"void wait_for_button_press(int plyr_num, int min_ticks, int wait_ticks)",,4087,4097
+0x001699B8,192,nba/select.c,,change_img_tmu,"void change_img_tmu(sprite_info_t *obj, image_info_t *ii, int tid)",,4106,4147
+0x00169A78,108,nba/select.c,,load_textures_into_tmu,int load_textures_into_tmu(tmu_ram_texture_t *tex_tbl),,4156,4173
+0x00169AE8,32,nba/select.c,,get_joy_val_down,int get_joy_val_down(int pnum),,3996,4004
+0x00169B08,32,nba/select.c,,get_joy_val_cur,int get_joy_val_cur(int pnum),,4013,4021
+0x00169B28,36,nba/select.c,,get_but_val_down,int get_but_val_down(int pnum),,3840,3848
+0x00169B50,36,nba/select.c,,get_but_val_cur,int get_but_val_cur(int pnum),,3979,3987
+0x00169B78,32,nba/select.c,,get_psw_val_down,int get_psw_val_down(int pnum),,4050,4058
+0x00169B98,32,nba/select.c,,get_psw_val_cur,int get_psw_val_cur(int pnum),,4067,4075
+0x00169BB8,196,nba/select.c,,flash_obj_white,"void flash_obj_white(sprite_info_t *obj, int cnt, int delay)",,2967,3036
+0x00169C80,124,nba/select.c,,load_team_mugs,void load_team_mugs(int team),,663,676
+0x00169D00,252,nba/select.c,,draw_statsbxtext,"void draw_statsbxtext(int statbx_x, int statbx_y)",,1896,1906
+0x00169E00,136,nba/select.c,,force_special_weather,void force_special_weather(void),,4478,4487
+0x00169E88,96,nba/select.c,,find_best_total,int find_best_total(int *num),,3780,3795
+0x00169EE8,104,nba/select.c,,return_best_total,int return_best_total(int *num),,3798,3801
+0x00169F50,60,nba/select.c,,ResetPlayerSelBoxes,void ResetPlayerSelBoxes(void),,1731,1736
+0x00169F90,8,nba/select.c,,get_alt_ladder_size,int get_alt_ladder_size(void),,4350,4351
+0x00169F98,8,nba/help.c,,SetThickieInstructionText,void SetThickieInstructionText(int Type),,231,330
+0x00169FA0,8,nba/help.c,,FreeThickieInstructionText,void FreeThickieInstructionText(void),,36,43
+0x00169FA8,312,nba/sel_.c,,spark_proc,void spark_proc(int *null_args),,105,143
+0x0016A0E0,28,nba/sel_.c,,hoopz_update_sound_volume,void hoopz_update_sound_volume(void),,1177,1179
+0x0016A100,3088,nba/sel_.c,,hoopz_select_process,void hoopz_select_process(int *null_args),,1218,1627
+0x0016AD10,956,nba/sel_.c,,hoopz_create_options_page,"void hoopz_create_options_page(int nPage, int nStartOption)",,1634,1713
+0x0016B0D0,228,nba/sel_.c,,hoopz_free_options_page,void hoopz_free_options_page(void),,1720,1742
+0x0016B1B8,60,nba/sel_.c,,hoopz_free_all_options_page,void hoopz_free_all_options_page(void),,1749,1756
+0x0016B1F8,332,nba/sel_.c,,hoopz_display_main_option_screen,void hoopz_display_main_option_screen(void),,1795,1812
+0x0016B348,376,nba/sel_.c,,hoopz_run_until_chosen_option,void hoopz_run_until_chosen_option(void),,1866,1900
+0x0016B4C0,100,nba/sel_.c,,hoopz_save_after_custom,void hoopz_save_after_custom(void),,1908,1930
+0x0016B528,568,nba/sel_.c,,hoopz_option_main_handler,void hoopz_option_main_handler(void),,1948,2024
+0x0016B760,36,nba/sel_.c,,hoopz_option_gamemode,void hoopz_option_gamemode(void),,2027,2030
+0x0016B788,316,nba/sel_.c,,hoopz_option_gamemode_handler,void hoopz_option_gamemode_handler(void),,2034,2062
+0x0016B8C8,36,nba/sel_.c,,hoopz_option_continueseason,void hoopz_option_continueseason(void),,2070,2075
+0x0016B8F0,344,nba/sel_.c,,hoopz_option_continueseason_handler,void hoopz_option_continueseason_handler(void),,2079,2104
+0x0016BA48,344,nba/sel_.c,,hoopz_option_seasonlength_handler,void hoopz_option_seasonlength_handler(void),,2124,2160
+0x0016BBA0,732,nba/sel_.c,,hoopz_option_tournament_handler,void hoopz_option_tournament_handler(void),,2216,2252
+0x0016BE80,348,nba/sel_.c,,hoopz_option_continuetournament_handler,void hoopz_option_continuetournament_handler(void),,2297,2316
+0x0016BFE0,352,nba/sel_.c,,hoopz_option_options_handler,void hoopz_option_options_handler(void),,2389,2409
+0x0016C140,336,nba/sel_.c,,hoopz_option_controls,void hoopz_option_controls(int nStartOption),,2487,2518
+0x0016C290,224,nba/sel_.c,,hoopz_option_scan_pads,void hoopz_option_scan_pads(void),,2521,2541
+0x0016C370,432,nba/sel_.c,,hoopz_option_controls_handler,void hoopz_option_controls_handler(void),,2544,2581
+0x0016C520,80,nba/sel_.c,,hoopz_option_update_team_logo,void hoopz_option_update_team_logo(void),,2591,2597
+0x0016C570,1632,nba/sel_.c,,hoopz_option_customize_handler,void hoopz_option_customize_handler(void),,2698,2771
+0x0016CBD0,504,nba/sel_.c,,hoopz_option_loadsave_handler,void hoopz_option_loadsave_handler(void),,2823,2849
+0x0016CDC8,400,nba/sel_.c,,hoopz_create_controller_box,void hoopz_create_controller_box(void),,2960,3017
+0x0016CF58,324,nba/sel_.c,,hoopz_update_controller_box,void hoopz_update_controller_box(void),,3020,3045
+0x0016D0A0,152,nba/sel_.c,,hoopz_option_controller,void hoopz_option_controller(int controller),,3071,3090
+0x0016D138,260,nba/sel_.c,,hoopz_option_controller_handler,void hoopz_option_controller_handler(void),,3094,3107
+0x0016D240,280,nba/sel_.c,,hoopz_play_again,int hoopz_play_again(void),,3118,3146
+0x0016D358,36,nba/sel_.c,,hoopz_playagain,void hoopz_playagain(void),,3149,3152
+0x0016D380,300,nba/sel_.c,,hoopz_after_season_game,int hoopz_after_season_game(int nStartOption),,3181,3198
+0x0016D4B0,88,nba/sel_.c,,hoopz_after_season,"void hoopz_after_season(int bMakeOptions, int nStartOption)",,3201,3207
+0x0016D508,164,nba/sel_.c,,hoopz_option_after_season_handler,void hoopz_option_after_season_handler(void),,3211,3246
+0x0016D5B0,288,nba/sel_.c,,hoopz_view_division_game,int hoopz_view_division_game(void),,3253,3272
+0x0016D6D0,300,nba/sel_.c,,hoopz_after_playoff_game,int hoopz_after_playoff_game(int nStartOption),,3315,3332
+0x0016D800,88,nba/sel_.c,,hoopz_after_playoff,"void hoopz_after_playoff(int bMakeOptions, int nStartOption)",,3335,3341
+0x0016D858,152,nba/sel_.c,,hoopz_option_after_playoff_handler,void hoopz_option_after_playoff_handler(void),,3345,3370
+0x0016D8F0,300,nba/sel_.c,,hoopz_after_torney_game,int hoopz_after_torney_game(int nStartOption),,3380,3397
+0x0016DA20,88,nba/sel_.c,,hoopz_after_torney,"void hoopz_after_torney(int bMakeOptions, int nStartOption)",,3400,3406
+0x0016DA78,144,nba/sel_.c,,hoopz_option_after_torney_handler,void hoopz_option_after_torney_handler(void),,3410,3429
+0x0016DB08,168,nba/sel_.c,,hoopz_option_screen,int hoopz_option_screen(int pnum),,1827,1862
+0x0016DBB0,196,nba/sel_.c,,hoopz_main,void hoopz_main(int nStartOption),,1936,1945
+0x0016DC78,192,nba/sel_.c,,hoopz_option_seasonlength,void hoopz_option_seasonlength(void),,2110,2121
+0x0016DD38,196,nba/sel_.c,,hoopz_option_options,void hoopz_option_options(int nStartOption),,2375,2386
+0x0016DE00,192,nba/sel_.c,,hoopz_option_game,void hoopz_option_game(void),,2415,2426
+0x0016DEC0,212,nba/sel_.c,,hoopz_option_game_handler,void hoopz_option_game_handler(void),,2429,2443
+0x0016DF98,192,nba/sel_.c,,hoopz_option_sound,void hoopz_option_sound(void),,2449,2460
+0x0016E058,212,nba/sel_.c,,hoopz_option_sound_handler,void hoopz_option_sound_handler(void),,2463,2481
+0x0016E130,8,nba/sel_.c,,hoopz_option_enter_customize,int hoopz_option_enter_customize(void),,2618,2678
+0x0016E138,196,nba/sel_.c,,hoopz_option_customize,void hoopz_option_customize(int nStartOption),,2682,2693
+0x0016E200,224,nba/sel_.c,,hoopz_option_load_save,void hoopz_option_load_save(int bMakeOptions),,2799,2820
+0x0016E2E0,64,nba/sel_.c,,hoopz_option_playagain_handler,void hoopz_option_playagain_handler(void),,3156,3168
+0x0016E320,8,nba/sel_.c,,hoopz_update_music_volume,void hoopz_update_music_volume(void),,1171,1174
+0x0016E328,200,nba/sel_.c,,hoopz_option_tournament,void hoopz_option_tournament(int nStartOption),,2180,2194
+0x0016E3F0,128,nba/sel_.c,,hoopz_option_scan_torny_pads,int hoopz_option_scan_torny_pads(void),,2197,2213
+0x0016E470,196,nba/sel_.c,,hoopz_option_continuetournament,void hoopz_option_continuetournament(int nStartOption),,2259,2273
+0x0016E538,12,nba/sel_.c,,hoopz_cursor_reset,void hoopz_cursor_reset(void),,1184,1185
+0x0016E548,60,nba/sel_.c,,hoopz_check_cursor_directions,"int hoopz_check_cursor_directions(int sw_curr, int sw_curr_old)",,1189,1205
+0x0016E588,244,nba/sel_.c,,hoopz_create_options_backdrop,"void hoopz_create_options_backdrop(char *pTitle, image_info_t *pBackground)",,1764,1788
+0x0016E680,60,nba/sel_.c,,hoopz_count_number_controllers,int hoopz_count_number_controllers(void),,2163,2174
+0x0016E6C0,152,nba/sel_.c,,WaitPadsClear,void WaitPadsClear(void),,67,82
+0x0016E758,172,nba/sel_.c,,CreateOptionsTitleString,void CreateOptionsTitleString(char *pTitle),,1149,1158
+0x0016E808,12,nba/sel_.c,,hoopz_main_option_reset_timer,void hoopz_main_option_reset_timer(void),,1165,1166
+0x0016E818,12,nba/sel_.c,,hoopz_chosen_option,int hoopz_chosen_option(void),,1818,1819
+0x0016E828,184,nba/sel_.c,,hoopz_option_select_for_team,void hoopz_option_select_for_team(void),,2602,2615
+0x0016E8E0,176,nba/sel_.c,,hoopz_free_controller_box,void hoopz_free_controller_box(void),,3048,3063
+0x0016E990,176,nba/selsea_.c,,hoopz_clear_stats_ongame,void hoopz_clear_stats_ongame(void),,259,270
+0x0016EA40,64,nba/selsea_.c,,hoopz_conference_default,void hoopz_conference_default(void),,274,289
+0x0016EA80,48,nba/selsea_.c,,hoopz_conference_end,void hoopz_conference_end(void),,293,301
+0x0016EAB0,200,nba/selsea_.c,,hoopz_season_init,void hoopz_season_init(int Team),,307,330
+0x0016EB78,68,nba/selsea_.c,,hoopz_free_season_show_table,void hoopz_free_season_show_table(void),,334,341
+0x0016EBC0,660,nba/selsea_.c,static,qst,"void qst(char *base, char *max)",,370,479
+0x0016EE58,508,nba/selsea_.c,,qsort_ps2,"void qsort_ps2(void *base0, size_t n, size_t size, int (*compar)())",,490,551
+0x0016F058,300,nba/selsea_.c,,hoopz_season_order_division,void hoopz_season_order_division(int Division),,565,591
+0x0016F188,288,nba/selsea_.c,,hoopz_season_show_table_button,int hoopz_season_show_table_button(void),,597,628
+0x0016F2A8,2084,nba/selsea_.c,,hoopz_season_show_table,"void hoopz_season_show_table(int Division, int EndOfGame, int bBringOnTransit)",,632,863
+0x0016FAD0,756,nba/selsea_.c,,hoopz_season_playgames,void hoopz_season_playgames(int Week),,867,930
+0x0016FDC8,1156,nba/selsea_.c,,hoopz_winloose_season,"int hoopz_winloose_season(int SeasonTournament, int bWinTournament, int bInFinal, int Team)",,1101,1458
+0x00170250,156,nba/selsea_.c,,hoopz_season_findnextgametoplay,int hoopz_season_findnextgametoplay(int Week),,963,984
+0x001702F0,92,nba/selsea_.c,,hoopz_season_findplayingteams,"void hoopz_season_findplayingteams(int Week, int Index, int *Team1, int *Team2)",,988,995
+0x00170350,48,nba/selsea_.c,,hoopz_season_is_end,int hoopz_season_is_end(void),,934,935
+0x00170380,140,nba/selsea_.c,,hoopz_season_after_game,int hoopz_season_after_game(void),,942,958
+0x00170410,16,nba/selsea_.c,,DivisionOrderCompare,"int DivisionOrderCompare(void *arg1, void *arg2)",,556,561
+0x00170420,324,nba/selht_.c,static,return_best_percent,"int return_best_percent(int *num, int *den, int entries)",,183,210
+0x00170568,2388,nba/selht_.c,,hoopz_calc_halftime_stats,void hoopz_calc_halftime_stats(void),,214,379
+0x00170EC0,196,nba/selht_.c,,hoopz_add_stat,"void hoopz_add_stat(int i, int value, int best, int x, int y)",,383,387
+0x00170F88,192,nba/selht_.c,,hoopz_add_stat_red,"void hoopz_add_stat_red(int i, int value, int best, int x, int y)",,391,395
+0x00171048,580,nba/selht_.c,,hoopz_add_stat_percent,"void hoopz_add_stat_percent(int i, int value1, int value2, int best, int x, int y, int onright)",,399,421
+0x00171290,816,nba/selht_.c,,hoopz_halftime_team_stats,void hoopz_halftime_team_stats(int IsFullTime),,425,517
+0x001715C0,108,nba/selht_.c,,hoopz_free_halftime_team_stats,void hoopz_free_halftime_team_stats(void),,520,534
+0x00171630,1516,nba/selht_.c,,hoopz_halftime_player_stats,"void hoopz_halftime_player_stats(int tm, int IsFullTime)",,539,672
+0x00171C20,164,nba/selht_.c,,hoopz_free_halftime_player_stats,void hoopz_free_halftime_player_stats(void),,675,692
+0x00171CC8,492,nba/selht_.c,,hoopz_halftime_stats,void hoopz_halftime_stats(int IsFullTime),,732,790
+0x00171EB8,56,nba/selht_.c,,hoopz_halftime_wait_button,void hoopz_halftime_wait_button(void),,697,726
+0x00171EF0,220,nba/seladj_.c,,hoopz_update_attribute_points_display,void hoopz_update_attribute_points_display(void),,209,236
+0x00171FD0,184,nba/seladj_.c,,hoopz_adjust_attrib,int hoopz_adjust_attrib(int value),,240,266
+0x00172088,236,nba/seladj_.c,,hoopz_adjust_height_attrib,int hoopz_adjust_height_attrib(int value),,269,323
+0x00172178,260,nba/seladj_.c,,hoopz_adjust_weight_attrib,int hoopz_adjust_weight_attrib(int value),,326,363
+0x00172280,156,nba/seladj_.c,,hoopz_set_for_attrib,void hoopz_set_for_attrib(int index),,366,380
+0x00172320,52,nba/seladj_.c,,hoopz_set_attrib_colour,void hoopz_set_attrib_colour(int value),,383,389
+0x00172358,208,nba/seladj_.c,,hoopz_attrib_player_adjust_height,void hoopz_attrib_player_adjust_height(void),,402,415
+0x00172428,1120,nba/seladj_.c,,hoopz_attrib_player_select_process,void hoopz_attrib_player_select_process(int *null_args),,538,668
+0x00172888,1764,nba/seladj_.c,,hoopz_adjust_player_cp,"void hoopz_adjust_player_cp(struct stat_plyr_data *p_spd, int bLoad)",,672,853
+0x00172F70,332,nba/seladj_.c,,hoopz_adjust_select_for_teams_handler,void hoopz_adjust_select_for_teams_handler(void),,877,890
+0x001730C0,352,nba/seladj_.c,,hoopz_adjust_select_for_players,void hoopz_adjust_select_for_players(void),,893,906
+0x00173220,476,nba/seladj_.c,,hoopz_adjust_show_select_names,void hoopz_adjust_show_select_names(void),,925,953
+0x00173400,568,nba/seladj_.c,,hoopz_attrib_select_process,void hoopz_attrib_select_process(int *null_args),,989,1059
+0x00173638,1504,nba/seladj_.c,,hoopz_adjust_player,"int hoopz_adjust_player(int bCreateP, int Team)",,1063,1230
+0x00173C18,216,nba/seladj_.c,,SRClear,void SRClear(void),,1232,1257
+0x00173CF0,12,nba/seladj_.c,,hoopz_adjust_clean_select_process,void hoopz_adjust_clean_select_process(void),,956,958
+0x00173D00,156,nba/seladj_.c,,hoopz_adjust_clean_select_names,void hoopz_adjust_clean_select_names(void),,983,986
+0x00173DA0,64,nba/seladj_.c,,hoopz_adjust_wipe_select_names,void hoopz_adjust_wipe_select_names(void),,975,980
+0x00173DE0,156,nba/seladj_.c,,hoopz_adjust_clean_select_names_only,void hoopz_adjust_clean_select_names_only(void),,962,972
+0x00173E80,16,nba/seladj_.c,,calc_height_weight,"void calc_height_weight(char cp_height, unsigned char cp_weight, char *height, int *weight)",,174,190
+0x00173E90,68,nba/seladj_.c,,hoopz_find_attrib_colour,void hoopz_find_attrib_colour(int value),,392,398
+0x00173ED8,120,nba/seladj_.c,,hoopz_attrib_player_adjust_weight,void hoopz_attrib_player_adjust_weight(void),,417,427
+0x00173F50,128,nba/seladj_.c,,hoopz_attrib_player_adjust_power,void hoopz_attrib_player_adjust_power(void),,429,432
+0x00173FD0,128,nba/seladj_.c,,hoopz_attrib_player_adjust_speed,void hoopz_attrib_player_adjust_speed(void),,435,438
+0x00174050,128,nba/seladj_.c,,hoopz_attrib_player_adjust_2ptrs,void hoopz_attrib_player_adjust_2ptrs(void),,441,444
+0x001740D0,128,nba/seladj_.c,,hoopz_attrib_player_adjust_3ptrs,void hoopz_attrib_player_adjust_3ptrs(void),,447,450
+0x00174150,128,nba/seladj_.c,,hoopz_attrib_player_adjust_steal,void hoopz_attrib_player_adjust_steal(void),,453,456
+0x001741D0,128,nba/seladj_.c,,hoopz_attrib_player_adjust_block,void hoopz_attrib_player_adjust_block(void),,459,462
+0x00174250,128,nba/seladj_.c,,hoopz_attrib_player_adjust_dunks,void hoopz_attrib_player_adjust_dunks(void),,465,468
+0x001742D0,128,nba/seladj_.c,,hoopz_attrib_player_adjust_dribble,void hoopz_attrib_player_adjust_dribble(void),,471,474
+0x00174350,16,nba/seladj_.c,,hoopz_attrib_player_colour_height,void hoopz_attrib_player_colour_height(void),,491,492
+0x00174360,16,nba/seladj_.c,,hoopz_attrib_player_colour_weight,void hoopz_attrib_player_colour_weight(void),,494,495
+0x00174370,80,nba/seladj_.c,,hoopz_attrib_player_colour_power,void hoopz_attrib_player_colour_power(void),,497,499
+0x001743C0,80,nba/seladj_.c,,hoopz_attrib_player_colour_speed,void hoopz_attrib_player_colour_speed(void),,500,502
+0x00174410,80,nba/seladj_.c,,hoopz_attrib_player_colour_2ptrs,void hoopz_attrib_player_colour_2ptrs(void),,503,505
+0x00174460,80,nba/seladj_.c,,hoopz_attrib_player_colour_3ptrs,void hoopz_attrib_player_colour_3ptrs(void),,506,508
+0x001744B0,80,nba/seladj_.c,,hoopz_attrib_player_colour_steal,void hoopz_attrib_player_colour_steal(void),,509,511
+0x00174500,80,nba/seladj_.c,,hoopz_attrib_player_colour_block,void hoopz_attrib_player_colour_block(void),,512,514
+0x00174550,80,nba/seladj_.c,,hoopz_attrib_player_colour_dunks,void hoopz_attrib_player_colour_dunks(void),,515,517
+0x001745A0,80,nba/seladj_.c,,hoopz_attrib_player_colour_dribble,void hoopz_attrib_player_colour_dribble(void),,518,520
+0x001745F0,176,nba/seladj_.c,,hoopz_adjust_select_for_teams,void hoopz_adjust_select_for_teams(void),,909,922
+0x001746A0,284,nba/selcp_.c,,hoopz_create_select_for_teams_handler,void hoopz_create_select_for_teams_handler(void),,421,433
+0x001747C0,408,nba/selcp_.c,,hoopz_create_select_player_process,void hoopz_create_select_player_process(int *null_args),,436,489
+0x00174958,272,nba/selcp_.c,,hoopz_create_player_number_handler,void hoopz_create_player_number_handler(void),,505,528
+0x00174A68,316,nba/selcp_.c,,hoopz_create_player_attributes_handler,void hoopz_create_player_attributes_handler(void),,533,539
+0x00174BA8,948,nba/selcp_.c,,hoopz_choose_hotspot,void hoopz_choose_hotspot(void),,605,679
+0x00174F60,324,nba/selcp_.c,,hoopz_create_change_uniform,void hoopz_create_change_uniform(void),,686,702
+0x001750A8,660,nba/selcp_.c,,hoopz_create_choose_uniform,void hoopz_create_choose_uniform(void),,722,756
+0x00175340,1320,nba/selcp_.c,,hoopz_create_privilege_select_process,void hoopz_create_privilege_select_process(int *null_args),,772,906
+0x00175868,828,nba/selcp_.c,,hoopz_create_player_privileges_handler,void hoopz_create_player_privileges_handler(void),,909,982
+0x00175BA8,400,nba/selcp_.c,,hoopz_create_player_nickname_handler,void hoopz_create_player_nickname_handler(void),,1026,1064
+0x00175D38,120,nba/selcp_.c,,hoopz_create_player_editname_handler,void hoopz_create_player_editname_handler(void),,1081,1094
+0x00175DB0,700,nba/selcp_.c,,hoopz_createplayer_select_process,void hoopz_createplayer_select_process(int *null_args),,1108,1192
+0x00176070,912,nba/selcp_.c,,hoopz_create_player,"void hoopz_create_player(int Team, int Player)",,1197,1333
+0x00176400,172,nba/selcp_.c,,hoopz_create_player_hide_left,void hoopz_create_player_hide_left(int leaveitem),,380,396
+0x001764B0,164,nba/selcp_.c,,hoopz_create_player_unhide_left,void hoopz_create_player_unhide_left(void),,399,411
+0x00176558,140,nba/selcp_.c,,hoopz_create_player_ammend_number,void hoopz_create_player_ammend_number(void),,494,501
+0x001765E8,176,nba/selcp_.c,,hoopz_hide_privileges,void hoopz_hide_privileges(void),,572,584
+0x00176698,168,nba/selcp_.c,,hoopz_unhide_privileges,void hoopz_unhide_privileges(void),,587,599
+0x00176740,216,nba/selcp_.c,,hoopz_create_set_choose_uniform,void hoopz_create_set_choose_uniform(void),,706,719
+0x00176818,44,nba/selcp_.c,,count_privilege_bits,int count_privilege_bits(int bits),,760,769
+0x00176848,172,nba/selcp_.c,,hoopz_create_player_play_nickname,void hoopz_create_player_play_nickname(void),,989,1004
+0x001768F8,200,nba/selcp_.c,,hoopz_adjust_select_for_nicknames,void hoopz_adjust_select_for_nicknames(void),,1008,1021
+0x001769C0,160,nba/selcp_.c,,hoopz_create_player_ammend_editname,void hoopz_create_player_ammend_editname(void),,1068,1077
+0x00176A60,336,nba/seltm_.c,,hoopz_create_team_set_uniforms,void hoopz_create_team_set_uniforms(void),,489,506
+0x00176BB0,120,nba/seltm_.c,static,player_pre_draw,void player_pre_draw(void),,509,522
+0x00176C28,692,nba/seltm_.c,static,draw_player,void draw_player(obj_3d *obj),,532,607
+0x00176EE0,40,nba/seltm_.c,static,draw_player_createp,void draw_player_createp(void *ob),,609,613
+0x00176F08,608,nba/seltm_.c,,proc_player_display,void proc_player_display(int *null_args),,657,723
+0x00177168,84,nba/seltm_.c,static,load_a_player_texture,"void load_a_player_texture(char *tex_name, int tex_id, void **tex_data, int wrap)",,729,746
+0x001771C0,236,nba/seltm_.c,static,load_player_textures,void load_player_textures(void),,749,766
+0x001772B0,108,nba/seltm_.c,,SwitchPlayerTexture,void SwitchPlayerTexture(char *newuni),,769,774
+0x00177320,60,nba/seltm_.c,,hoopz_create_team_free_player,void hoopz_create_team_free_player(void),,797,804
+0x00177360,480,nba/seltm_.c,,hoopz_create_team_set_uniform,"int hoopz_create_team_set_uniform(int HomeAway, int Offset)",,831,870
+0x00177540,40,nba/seltm_.c,static,set_sprite_pos,"void set_sprite_pos(sprite_info_t *sprite, int x, int y)",,976,979
+0x00177568,196,nba/seltm_.c,,hoopz_create_team_set_text_letter,void hoopz_create_team_set_text_letter(void),,986,999
+0x00177630,276,nba/seltm_.c,,creatp_check_bad_name,"int creatp_check_bad_name(char *name, int count)",,1011,1047
+0x00177748,1456,nba/seltm_.c,,hoopz_create_team_enter_text,void hoopz_create_team_enter_text(void),,1062,1201
+0x00177CF8,196,nba/seltm_.c,,hoopz_create_team_set_num_letter,void hoopz_create_team_set_num_letter(void),,1205,1218
+0x00177DC0,1388,nba/seltm_.c,,hoopz_create_team_enter_number,void hoopz_create_team_enter_number(void),,1221,1348
+0x00178330,1920,nba/seltm_.c,,hoopz_create_team_select_process,void hoopz_create_team_select_process(int *null_args),,1352,1574
+0x00178AB0,1488,nba/seltm_.c,,hoopz_create_team,void hoopz_create_team(void),,1578,1727
+0x00179080,56,nba/seltm_.c,,hoopz_create_team_find_logo_by_image,int hoopz_create_team_find_logo_by_image(image_info_t *image),,218,228
+0x001790B8,192,nba/seltm_.c,,hoopz_create_team_load_player,void hoopz_create_team_load_player(struct stat_plyr_data *p_spd),,779,793
+0x00179178,144,nba/seltm_.c,,hoopz_create_team_set_logo,void hoopz_create_team_set_logo(int Index),,204,210
+0x00179208,156,nba/seltm_.c,,hoopz_create_team_find_uniform_by_geoid,"int hoopz_create_team_find_uniform_by_geoid(int HomeAway, char *pGeoIDs)",,467,484
+0x001792A8,44,nba/seltm_.c,,reset_creatp_pos,void reset_creatp_pos(obj_3d *pobj),,616,621
+0x001792D8,8,nba/seltm_.c,,hoopz_create_team_preload_uniforms,void hoopz_create_team_preload_uniforms(void),,811,823
+0x001792E0,8,nba/seltm_.c,,hoopz_create_team_unload_uniforms,void hoopz_create_team_unload_uniforms(void),,825,828
+0x001792E8,164,nba/seltm_.c,,hoopz_create_team_ammend_text,void hoopz_create_team_ammend_text(void),,1002,1007
+0x00179390,80,nba/seltm_.c,,boopz_string_empty,int boopz_string_empty(void),,1050,1059
+0x001793E0,344,nba/seldrft_.c,,hoopz_draft_show_roster,void hoopz_draft_show_roster(int Team),,61,86
+0x00179538,184,nba/seldrft_.c,,hoopz_draft_update_team_logo,void hoopz_draft_update_team_logo(void),,93,111
+0x001795F0,200,nba/seldrft_.c,,hoopz_draft_update_team_logo_noextras,void hoopz_draft_update_team_logo_noextras(void),,114,135
+0x001796B8,672,nba/seldrft_.c,,hoopz_draft_choose_team,int hoopz_draft_choose_team(int bIncludeExtras),,157,227
+0x00179958,484,nba/seldrft_.c,,hoopz_draft_player_handler,void hoopz_draft_player_handler(void),,248,261
+0x00179B40,600,nba/seldrft_.c,,hoopz_draft_select_player_process,void hoopz_draft_select_player_process(int *null_args),,264,324
+0x00179D98,3080,nba/seldrft_.c,,hoopz_draft_players,void hoopz_draft_players(void),,328,490
+0x0017A9A0,88,nba/seldrft_.c,,hoopz_draft_delete_roster_names,void hoopz_draft_delete_roster_names(void),,50,58
+0x0017A9F8,252,nba/seldrft_.c,,hoopz_draft_select_for_team,void hoopz_draft_select_for_team(int bIncludeExtras),,138,154
+0x0017AAF8,3808,nba/seltrn_.c,,hoopz_torney_drawtable,void hoopz_torney_drawtable(TORNEY_TABLE *pTorneyTable),,262,510
+0x0017B9D8,420,nba/seltrn_.c,,hoopz_torney_shownextgame,void hoopz_torney_shownextgame(TORNEY_TABLE *pTorneyTable),,513,539
+0x0017BB80,892,nba/seltrn_.c,,hoopz_trn_showresults,void hoopz_trn_showresults(TORNEY_TABLE *pTorneyTable),,560,651
+0x0017BF00,116,nba/seltrn_.c,,hoopz_torney_showresults,void hoopz_torney_showresults(int EndGame),,654,679
+0x0017BF78,340,nba/seltrn_.c,,hoopz_torney_show_teamnames,void hoopz_torney_show_teamnames(int k),,789,810
+0x0017C0D0,1212,nba/seltrn_.c,,hoopz_torney_setup,int hoopz_torney_setup(void),,846,947
+0x0017C590,488,nba/seltrn_.c,,hoopz_updatelegs,void hoopz_updatelegs(TORNEY_TABLE *pTorneyTable),,965,1059
+0x0017C778,332,nba/seltrn_.c,,hoopz_fillinscore,"void hoopz_fillinscore(TORNEY_TABLE *pTorneyTable, int i)",,1069,1088
+0x0017C8C8,556,nba/seltrn_.c,,hoopz_find_nextgametoplay,"int hoopz_find_nextgametoplay(TORNEY_TABLE *pTorneyTable, int GameJustPlayed)",,1091,1176
+0x0017CAF8,836,nba/seltrn_.c,,hoopz_torney_endgame,int hoopz_torney_endgame(TORNEY_TABLE *pTorneyTable),,1200,1281
+0x0017CE40,32,nba/seltrn_.c,,hoopz_torney_findgamesplayed,"int hoopz_torney_findgamesplayed(TORNEY_TABLE *pTorneyTable, int Index)",,545,546
+0x0017CE60,144,nba/seltrn_.c,,hoopz_torney_set_playoff_gametype,void hoopz_torney_set_playoff_gametype(TORNEY_TABLE *pTorneyTable),,1181,1195
+0x0017CEF0,92,nba/seltrn_.c,,hoopz_torney_findhomeaway,int hoopz_torney_findhomeaway(TORNEY_TABLE *pTorneyTable),,550,557
+0x0017CF50,120,nba/seltrn_.c,,hoopz_torney_check_if_won_matches,"void hoopz_torney_check_if_won_matches(TORNEY_TABLE *pTorneyTable, int Index)",,163,173
+0x0017CFC8,180,nba/seltrn_.c,,hoopz_torney_select_numplayers,void hoopz_torney_select_numplayers(void),,715,728
+0x0017D080,184,nba/seltrn_.c,,hoopz_torney_select_teamnames,void hoopz_torney_select_teamnames(void),,731,744
+0x0017D138,184,nba/seltrn_.c,,hoopz_option_select_for_torneyteam,void hoopz_option_select_for_torneyteam(void),,747,760
+0x0017D1F0,180,nba/seltrn_.c,,hoopz_torney_select_gametype,void hoopz_torney_select_gametype(void),,773,786
+0x0017D2A8,180,nba/seltrn_.c,,hoopz_torney_chose_random_team,int hoopz_torney_chose_random_team(TORNEY_TABLE *pTorneyTable),,825,843
+0x0017D360,24,nba/seltrn_.c,,hoopz_is_alreadyplayed,"int hoopz_is_alreadyplayed(TORNEY_TABLE *pTorneyTable, int i)",,951,952
+0x0017D378,56,nba/seltrn_.c,,hoopz_is_humanleg,"int hoopz_is_humanleg(TORNEY_TABLE *pTorneyTable, int i)",,958,961
+0x0017D3B0,204,nba/selplay_.c,,hoopz_playoffs_order,void hoopz_playoffs_order(void),,67,93
+0x0017D480,932,nba/selplay_.c,,hoopz_playoff_setup,void hoopz_playoff_setup(void),,97,190
+0x0017D828,116,nba/selplay_.c,,hoopz_playoff_showresults,void hoopz_playoff_showresults(int EndGame),,193,218
+0x0017D8A0,104,nba/sounds.c,,freethrow_taunt_speech_proc,void freethrow_taunt_speech_proc(int *null_args),,357,364
+0x0017D908,728,nba/sounds.c,,win_game_speech_proc,void win_game_speech_proc(int *null_args),,380,427
+0x0017DBE0,88,nba/sounds.c,,throw_elbows_speech,void throw_elbows_speech(void),,432,433
+0x0017DC38,272,nba/sounds.c,,freethrow_take_speech,void freethrow_take_speech(obj_3d *pobj),,439,457
+0x0017DD48,324,nba/sounds.c,,freethrow_make_speech,void freethrow_make_speech(void),,464,490
+0x0017DE90,304,nba/sounds.c,,announce_ball_handler_name_proc,void announce_ball_handler_name_proc(int *null_args),,496,518
+0x0017DFC0,312,nba/sounds.c,,announce_players_name,void announce_players_name(obj_3d *pobj),,525,554
+0x0017E0F8,312,nba/sounds.c,,announce_players_last_name,void announce_players_last_name(obj_3d *pobj),,558,587
+0x0017E230,88,nba/sounds.c,,game_underway_speech,void game_underway_speech(void),,593,594
+0x0017E288,88,nba/sounds.c,,goto_freethrow_line_speech,void goto_freethrow_line_speech(void),,600,601
+0x0017E2E0,360,nba/sounds.c,,push_speech,"void push_speech(bbplyr_data *pusher, int hit_ball_handler)",,607,630
+0x0017E448,88,nba/sounds.c,,goaltending_speech,void goaltending_speech(void),,635,636
+0x0017E4A0,88,nba/sounds.c,,clock_low_speech,void clock_low_speech(void),,666,667
+0x0017E4F8,88,nba/sounds.c,,shotclock_low_speech,void shotclock_low_speech(void),,673,674
+0x0017E550,40,nba/sounds.c,,shotclock_expired_speech,void shotclock_expired_speech(void),,680,681
+0x0017E578,132,nba/sounds.c,,expired_speech_proc,void expired_speech_proc(int *null_args),,688,698
+0x0017E600,116,nba/sounds.c,,intercepted_speech,void intercepted_speech(void),,704,707
+0x0017E678,532,nba/sounds.c,,versus_speech_proc,void versus_speech_proc(int *null_args),,718,763
+0x0017E890,1236,nba/sounds.c,,inbound_ball_speech_proc,void inbound_ball_speech_proc(int *null_args),,768,865
+0x0017ED68,136,nba/sounds.c,,plyr_speech,"void plyr_speech(obj_3d *pobj, int sp)",,875,880
+0x0017EDF0,220,nba/sounds.c,,shoe_squeak,void shoe_squeak(obj_3d *pobj),,886,896
+0x0017EED0,40,nba/sounds.c,,juke_shoe_squeak,void juke_shoe_squeak(obj_3d *pobj),,901,902
+0x0017EEF8,524,nba/sounds.c,,juke_squeaks_proc,void juke_squeaks_proc(int *null_args),,908,935
+0x0017F108,676,nba/sounds.c,,pass_to_speech,"void pass_to_speech(obj_3d *pobj, int receiver)",,941,988
+0x0017F3B0,312,nba/sounds.c,,steal_ball_speech_proc,void steal_ball_speech_proc(int *null_args),,993,1017
+0x0017F4E8,88,nba/sounds.c,,deflected_ball_speech,void deflected_ball_speech(void),,1022,1026
+0x0017F540,40,nba/sounds.c,,loose_ball_speech,void loose_ball_speech(obj_3d *pobj),,1032,1038
+0x0017F568,236,nba/sounds.c,,loose_ball_speech_proc,void loose_ball_speech_proc(int *null_args),,1044,1064
+0x0017F658,292,nba/sounds.c,,swated_ball_speech_proc,void swated_ball_speech_proc(int *null_args),,1069,1102
+0x0017F780,304,nba/sounds.c,,blocked_shot_speech_proc,void blocked_shot_speech_proc(int *null_args),,1107,1139
+0x0017F8B0,564,nba/sounds.c,,one_on_one_move_speech,"void one_on_one_move_speech(obj_3d *pobj, int seq)",,1156,1226
+0x0017FAE8,264,nba/sounds.c,,rebound_speech_proc,void rebound_speech_proc(int *null_args),,1231,1252
+0x0017FBF0,392,nba/sounds.c,,replay_speech,void replay_speech(void),,1257,1287
+0x0017FD78,372,nba/sounds.c,,dunk_ball_speech,"void dunk_ball_speech(obj_3d *pobj, int which_dunk)",,1293,1326
+0x0017FEF0,276,nba/sounds.c,,dunk_take_fx,void dunk_take_fx(float dist),,1332,1353
+0x00180008,100,nba/sounds.c,,layup_ball_speech,"void layup_ball_speech(obj_3d *pobj, int kind)",,1358,1361
+0x00180070,324,nba/sounds.c,,put_back_ball_speech,"void put_back_ball_speech(obj_3d *pobj, int not_used)",,1368,1395
+0x001801B8,72,nba/sounds.c,,shoot_ball_speech,"void shoot_ball_speech(obj_3d *pobj, int not_used)",,1410,1420
+0x00180200,2132,nba/sounds.c,,shoot_ball_speech_proc,void shoot_ball_speech_proc(int *null_args),,1425,1677
+0x00180A58,256,nba/sounds.c,,freethrow_made_speech_proc,void freethrow_made_speech_proc(int *null_args),,1682,1699
+0x00180B58,4176,nba/sounds.c,,shot_made_speech_proc,void shot_made_speech_proc(int *null_args),,1704,2062
+0x00181BA8,964,nba/sounds.c,,shot_missed_speech_proc,void shot_missed_speech_proc(int *null_args),,2067,2184
+0x00181F70,212,nba/sounds.c,,get_hit_snd,"void get_hit_snd(obj_3d *pobj, int snd1, int snd2, int snd3)",,2189,2201
+0x00182048,276,nba/sounds.c,,grnd_hit_snd,"void grnd_hit_snd(obj_3d *pobj, int snd1, int snd2, int snd3)",,2212,2231
+0x00182160,276,nba/sounds.c,,attack_snd,"void attack_snd(obj_3d *pobj, int snd1, int snd2, int snd3)",,2242,2264
+0x00182278,80,nba/sounds.c,,make_dunk_snd,void make_dunk_snd(unsigned int snd),,2298,2300
+0x001822C8,80,nba/sounds.c,,make_net_on_fire_snd,void make_net_on_fire_snd(unsigned int lvl),,2306,2308
+0x00182318,80,nba/sounds.c,,make_net_on_fire2_snd,void make_net_on_fire2_snd(unsigned int lvl),,2314,2316
+0x00182368,80,nba/sounds.c,,make_hit_backboard1_snd,void make_hit_backboard1_snd(unsigned int vol),,2322,2324
+0x001823B8,80,nba/sounds.c,,make_hit_backboard3_snd,void make_hit_backboard3_snd(unsigned int vol),,2330,2332
+0x00182408,80,nba/sounds.c,,make_hit_rim_snd,void make_hit_rim_snd(unsigned int vol),,2338,2340
+0x00182458,100,nba/sounds.c,,make_net_snd,void make_net_snd(unsigned int vol),,2346,2348
+0x001824C0,80,nba/sounds.c,,make_dribble1_snd,void make_dribble1_snd(unsigned int vol),,2354,2360
+0x00182510,80,nba/sounds.c,,make_dribble2_snd,void make_dribble2_snd(unsigned int vol),,2366,2372
+0x00182560,104,nba/sounds.c,,shake_defender_speech,void shake_defender_speech(void),,1144,1146
+0x001825C8,104,nba/sounds.c,,pump_fake_speech,"void pump_fake_speech(obj_3d *pobj, int not_used)",,1401,1403
+0x00182630,132,nba/sounds.c,,one_minute_speech,void one_minute_speech(void),,644,660
+0x001826B8,220,nba/sounds.c,,plyr_taunt_speech,"void plyr_taunt_speech(obj_3d *pobj, int snd1, int snd2, int snd3)",,2274,2293
+0x00182798,72,nba/sounds.c,,teams_speech_names_ok,int teams_speech_names_ok(void),,369,371
+0x001827E0,9240,nba/teamdata.c,,teamdata_set_default_rosters,void teamdata_set_default_rosters(void),,6105,6140
+0x00184BF8,292,nba/teamdata.c,,teamdata_copy_rosters,"int teamdata_copy_rosters(struct stat_plyr_data *dest_spd, struct stat_plyr_data **src_spd, int nPlayers)",,6074,6098
+0x00184D20,184,nba/teamdata.c,,teamdata_set_default_teams,void teamdata_set_default_teams(void),,6143,6145
+0x00184DD8,32,nba/transit.c,,onscreen_transit_loading_msg,void onscreen_transit_loading_msg(void),,217,221
+0x00184DF8,40,nba/transit.c,static,set_sprite_pos,"void set_sprite_pos(sprite_info_t *sprite, int x, int y)",,309,312
+0x00184E20,356,nba/transit.c,static,build_trans,"int build_trans(int which_trans, int transit_mode, trans_strip *strip_data)",,316,408
+0x00184F88,544,nba/transit.c,,create_plates,void create_plates(void),,415,447
+0x001851A8,1120,nba/transit.c,,transit_proc,void transit_proc(int *null_args),,467,583
+0x00185608,156,nba/transit.c,,kill_plates,void kill_plates(void),,450,464
+0x001856A8,228,nba/transit.c,,turn_transit_on,void turn_transit_on(void),,586,608
+0x00185790,156,nba/transit.c,,turn_transit_off,void turn_transit_off(int sleep_until_off),,612,620
+0x00185830,196,nba/transit.c,,create_transit_loading_msg,void create_transit_loading_msg(void),,233,249
+0x001858F8,76,nba/transit.c,,delete_transit_loading_msg,void delete_transit_loading_msg(void),,282,298
+0x00185948,1896,nba/trivia.c,,trivia_contest,void trivia_contest(void),,262,514
+0x001860B0,1844,nba/trivia.c,static,trivia_cursor_proc,void trivia_cursor_proc(int *null_args),,522,774
+0x001867E8,2632,nba/trivia.c,static,select_question,int select_question(void),,779,1027
+0x00187230,248,nba/trivia.c,static,trivia_plaq_proc,void trivia_plaq_proc(int *null_args),,1036,1061
+0x00187328,112,nba/trivia.c,,trivia_contest_init,int trivia_contest_init(void),,240,256
+0x00187398,88,nba/trivia.c,,TFOPEN,"TRIVIA_FILE TFOPEN(char *FileName, char *rw)",,182,193
+0x001873F0,36,nba/trivia.c,,FSEEK,"int FSEEK(TRIVIA_FILE stream, long offset, int origin)",,199,201
+0x00187418,56,nba/trivia.c,,FERROR,int FERROR(TRIVIA_FILE stream),,210,212
+0x00187450,204,nba/trivia.c,,FGETS,"char *FGETS(char *String, int n, TRIVIA_FILE stream)",,217,232
+0x00187520,240,nba/trivia.c,,test_trivia_contest,"void test_trivia_contest(int min, int max)",,1068,1105
+0x00187610,128,nba/vsscreen.c,,vs_unhide_proc,void vs_unhide_proc(int *null_args),,287,301
+0x00187690,1760,nba/vsscreen.c,,vs_pups_proc,void vs_pups_proc(int *null_args),,313,591
+0x00187D70,284,nba/vsscreen.c,,load_all_audio,void load_all_audio(void),,604,672
+0x00187E90,568,nba/vsscreen.c,,vs_screen,void vs_screen(void),,685,763
+0x001880C8,52,nba/vsscreen.c,,clear_pups,void clear_pups(void),,276,281
+0x00188100,60,nba/vsscreen.c,,clear_tourney_pups,void clear_tourney_pups(void),,256,270
+0x00188140,56,nba/eurocom.c,,pause_controller,void pause_controller(int *null_args),,328,340
+0x00188178,56,nba/eurocom.c,,pulled_controller,void pulled_controller(int *null_args),,465,479
+0x001881B0,792,nba/eurocom.c,,mainmenu_select_process,void mainmenu_select_process(int *null_args),,491,595
+0x001884C8,640,nba/eurocom.c,,are_you_sure,void are_you_sure(int pnum),,598,678
+0x00188748,816,nba/eurocom.c,,pause_rep_select_process,void pause_rep_select_process(int *null_args),,681,796
+0x00188A78,340,nba/eurocom.c,,display_eurocom_are_you_sure,void display_eurocom_are_you_sure(void),,800,839
+0x00188BD0,104,nba/eurocom.c,,clean_eurocom_replay_pause_menu,void clean_eurocom_replay_pause_menu(void),,843,851
+0x00188C38,592,nba/eurocom.c,,display_eurocom_replay_pause_menu,void display_eurocom_replay_pause_menu(int console_pnum),,854,910
+0x00188E88,588,nba/eurocom.c,,display_eurocom_pause_menu,void display_eurocom_pause_menu(int console_pnum),,916,970
+0x001890D8,72,nba/eurocom.c,,get_target_name,void get_target_name(char *pstr),,977,981
+0x00189120,100,nba/eurocom.c,,set_target_name,void set_target_name(void),,986,999
+0x00189188,92,nba/eurocom.c,,delete_replay_menu,void delete_replay_menu(void),,1011,1019
+0x001891E8,372,nba/eurocom.c,,create_replay_menu,void create_replay_menu(void),,1023,1057
+0x00189360,1304,nba/eurocom.c,,replay_control_proc,void replay_control_proc(int *null_args),,1061,1240
+0x00189878,156,nba/eurocom.c,,pre_game_scrns2,void pre_game_scrns2(int *null_args),,1267,1299
+0x00189918,1296,nba/eurocom.c,,Pause_Menu,int Pause_Menu(int console_pnum),,1314,1492
+0x00189E28,104,nba/eurocom.c,,clean_eurocom_pause_menu,void clean_eurocom_pause_menu(void),,1495,1503
+0x00189E90,468,nba/eurocom.c,,CheckPulledPads,void CheckPulledPads(void),,1578,1624
+0x0018A068,1076,nba/eurocom.c,,SetControllerSelectionStrings,void SetControllerSelectionStrings(void),,1818,1869
+0x0018A4A0,1204,nba/eurocom.c,,display_controller_selection,void display_controller_selection(int console_pnum),,1874,2068
+0x0018A958,240,nba/eurocom.c,,clean_controller_selection,void clean_controller_selection(void),,2078,2096
+0x0018AA48,1724,nba/eurocom.c,,choose_positions_process,void choose_positions_process(int *null_args),,2134,2306
+0x0018B108,508,nba/eurocom.c,,NextLowestArcadeJoyRemap,int NextLowestArcadeJoyRemap(void),,2309,2331
+0x0018B308,240,nba/eurocom.c,,controller_quickstart_selection,void controller_quickstart_selection(void),,2361,2384
+0x0018B3F8,280,nba/eurocom.c,,controller_season_selection,void controller_season_selection(int bOnLeft),,2387,2435
+0x0018B510,332,nba/eurocom.c,,controller_tourny_selection,"void controller_tourny_selection(int HumanLeft, int HumanRight)",,2438,2501
+0x0018B660,704,nba/eurocom.c,,controller_selection,void controller_selection(void),,2504,2612
+0x0018B920,136,nba/eurocom.c,,hoopz_season_select_team,void hoopz_season_select_team(void),,2649,2668
+0x0018B9A8,140,nba/eurocom.c,,hoopz_torney_start,void hoopz_torney_start(void),,2671,2686
+0x0018BA38,92,nba/eurocom.c,,hoopz_season_start,void hoopz_season_start(void),,2690,2707
+0x0018BA98,92,nba/eurocom.c,,hoopz_seasonplayoffs_start,void hoopz_seasonplayoffs_start(void),,2710,2726
+0x0018BAF8,100,nba/eurocom.c,,hoopz_quick_start,void hoopz_quick_start(void),,2730,2741
+0x0018BB60,40,nba/eurocom.c,,init_cmos,int init_cmos(void),,79,84
+0x0018BB88,132,nba/eurocom.c,,select_get_but_val_cur,"int select_get_but_val_cur(int pnum, int button_mask, int AllowStart)",,2766,2787
+0x0018BC10,132,nba/eurocom.c,,select_get_but_val_down,"int select_get_but_val_down(int pnum, int button_mask)",,2746,2762
+0x0018BC98,256,nba/eurocom.c,,select_getplyr_but_val_cur,"int select_getplyr_but_val_cur(int pnum, int button_mask, int AllowStart)",,2839,2858
+0x0018BD98,44,nba/eurocom.c,,hoopz_get_difficulty,int hoopz_get_difficulty(void),,2641,2645
+0x0018BDC8,100,nba/eurocom.c,,ignore_process,void ignore_process(char *p),,1549,1559
+0x0018BE30,304,nba/eurocom.c,,get_generic_record,"int get_generic_record(int Type, int RecNum, void *Data)",,112,125
+0x0018BF60,312,nba/eurocom.c,,set_generic_record,"int set_generic_record(int Type, int RecNum, void *Data)",,95,107
+0x0018C098,64,nba/eurocom.c,,clear_ignore_process,void clear_ignore_process(struct process_node *p),,1507,1520
+0x0018C0D8,52,nba/eurocom.c,,set_ignore_process,void set_ignore_process(void),,1536,1545
+0x0018C110,48,nba/eurocom.c,,kill_replay_control,void kill_replay_control(void),,1245,1248
+0x0018C140,84,nba/eurocom.c,,display_replay_control,void display_replay_control(int disable_save),,1254,1261
+0x0018C198,112,nba/eurocom.c,,clear_ignore_process1,void clear_ignore_process1(char *p),,1523,1533
+0x0018C208,36,nba/eurocom.c,,replaycleanup,void replaycleanup(void),,1003,1007
+0x0018C230,164,nba/eurocom.c,,IsInGame,int IsInGame(void),,1562,1574
+0x0018C2D8,216,nba/eurocom.c,,FindChosenPosition,"int FindChosenPosition(int Index, int *x, int *y)",,1727,1748
+0x0018C3B0,96,nba/eurocom.c,,FindChosenPositionSlot,"int FindChosenPositionSlot(int Index, int *x, int *y)",,1751,1768
+0x0018C410,188,nba/eurocom.c,,FindControllerSelectionX,int FindControllerSelectionX(int Index),,1771,1780
+0x0018C4D0,164,nba/eurocom.c,,FindControllerSelectionY,int FindControllerSelectionY(int Index),,1782,1787
+0x0018C578,72,nba/eurocom.c,,SlotIntoChosenPosition,"void SlotIntoChosenPosition(int padid, int x)",,1790,1800
+0x0018C5C0,88,nba/eurocom.c,,AnyoneChosenPosition,int AnyoneChosenPosition(void),,1803,1815
+0x0018C618,60,nba/eurocom.c,,SwapChosenPositions,"void SwapChosenPositions(int y, int newy, int x)",,2099,2106
+0x0018C658,80,nba/eurocom.c,,AllowToProceedPastChoosePositions,int AllowToProceedPastChoosePositions(void),,2118,2131
+0x0018C6A8,104,nba/eurocom.c,,p_status_to_index,int p_status_to_index(void),,2340,2355
+0x0018C710,8,nba/eurocom.c,,hoopz_season_set_control,void hoopz_season_set_control(int OnLeft),,2617,2637
+0x0018C718,52,nba/eurocom.c,,hoopz_can_player_change_uniform,int hoopz_can_player_change_uniform(int HoopzModel),,2790,2806
+0x0018C750,116,nba/eurocom.c,,get_all_player_sw_but_current,int get_all_player_sw_but_current(void),,2826,2836
+0x0018C7C8,44,nba/util.c,,String_Set,"void String_Set(ostring_t *pStr, char *p)",,76,78
+0x0018C7F8,8,nba/util.c,,String_SetColour,"void String_SetColour(ostring_t *pStr, unsigned int Col)",,84,86
+0x0018C800,196,nba/util.c,,ReadAllPads,"void ReadAllPads(int *pSwitches, int *pButtons, int *pCtrlMoved, int *pCtrlPressed)",,23,51
+0x0018C8C8,180,nba/util.c,,String_New,"ostring_t *String_New(char *pStr, int x, int y, float z, float ZInc, int Id, int Font, int Color, int JustFlgs)",,59,70
+0x0018C980,20,nba/twoball.c,,TwoBall_InstructionsScreen,void TwoBall_InstructionsScreen(void),,261,275
+0x0018C998,1664,nba/twoball.c,,TwoBall_TeamScreen,void TwoBall_TeamScreen(int bShowStats),,289,454
+0x0018D018,812,nba/twoball.c,,TwoBall_ResultsScreen_Create,void TwoBall_ResultsScreen_Create(void),,458,529
+0x0018D348,172,nba/twoball.c,,TwoBall_ResultsScreen_SortTeams,void TwoBall_ResultsScreen_SortTeams(void),,553,559
+0x0018D3F8,48,nba/twoball.c,,TwoBall_ResultsScreen_Delete,void TwoBall_ResultsScreen_Delete(void),,563,566
+0x0018D428,184,nba/twoball.c,static,TwoBall_SetupScreen_ToggleCtrl,"void TwoBall_SetupScreen_ToggleCtrl(int Team, int Player, int Ctrller)",,599,620
+0x0018D4E0,88,nba/twoball.c,,TwoBall_SetupScreen_LoadTPages,void TwoBall_SetupScreen_LoadTPages(void),,632,639
+0x0018D538,172,nba/twoball.c,,TwoBall_SetupScreen_FreeTPages,void TwoBall_SetupScreen_FreeTPages(void),,645,658
+0x0018D5E8,392,nba/twoball.c,,TwoBall_HighlightCurrentRow,void TwoBall_HighlightCurrentRow(int Option),,663,679
+0x0018D770,1892,nba/twoball.c,,TwoBall_SetupScreen_Create,void TwoBall_SetupScreen_Create(void),,683,815
+0x0018DED8,60,nba/twoball.c,,TwoBall_SetupScreen_Delete,void TwoBall_SetupScreen_Delete(void),,819,823
+0x0018DF18,636,nba/twoball.c,,TwoBall_SetupScreen_EditTeamCtrls,void TwoBall_SetupScreen_EditTeamCtrls(int Team),,828,890
+0x0018E198,972,nba/twoball.c,,TwoBall_SetupScreen_SelectTeam,void TwoBall_SetupScreen_SelectTeam(void),,894,962
+0x0018E568,148,nba/twoball.c,,TwoBall_SetupScreen,void TwoBall_SetupScreen(void),,996,1023
+0x0018E600,8,nba/twoball.c,,TwoBall_OptionsScreen,void TwoBall_OptionsScreen(void),,1027,1028
+0x0018E608,36,nba/twoball.c,,TwoBall_SelectScreens,void TwoBall_SelectScreens(void),,1041,1044
+0x0018E630,536,nba/twoball.c,,TwoBall_PreGameInit,void TwoBall_PreGameInit(void),,1068,1096
+0x0018E848,240,nba/twoball.c,,TwoBall_InitGame,void TwoBall_InitGame(void),,1100,1137
+0x0018E938,128,nba/twoball.c,,TwoBall_StartGame,void TwoBall_StartGame(void),,1142,1150
+0x0018E9B8,196,nba/twoball.c,,TwoBall_GameOver,void TwoBall_GameOver(void),,1170,1181
+0x0018EA80,344,nba/twoball.c,,TwoBall_UpdateScore,int TwoBall_UpdateScore(void),,1195,1224
+0x0018EBD8,484,nba/twoball.c,,TwoBall_HandleShotRelease,void TwoBall_HandleShotRelease(bbplyr_data *ppdata),,1242,1275
+0x0018EDC0,372,nba/twoball.c,,TwoBall_CalculateCpuStats,void TwoBall_CalculateCpuStats(void),,1317,1336
+0x0018EF38,380,nba/twoball.c,,TwoBall_Update,void TwoBall_Update(void),,1370,1381
+0x0018F0B8,304,nba/twoball.c,,TwoBall_BonusMess,void TwoBall_BonusMess(int *null_parg),,1385,1424
+0x0018F1E8,228,nba/twoball.c,,TwoBall_HandleShot,void TwoBall_HandleShot(bbplyr_data *ppdata),,1229,1236
+0x0018F2D0,104,nba/twoball.c,,TwoBall_GetPlayerSpot,int TwoBall_GetPlayerSpot(bbplyr_data *pl_p),,1281,1294
+0x0018F338,104,nba/twoball.c,,TwoBall_GetPlayerSpotNear,int TwoBall_GetPlayerSpotNear(bbplyr_data *pl_p),,1299,1312
+0x0018F3A0,164,nba/twoball.c,,TwoBall_ResultsScreen,void TwoBall_ResultsScreen(void),,571,594
+0x0018F448,40,nba/twoball.c,,TwoBall_GetPlyrCtrl,int TwoBall_GetPlyrCtrl(int PlayerNo),,1187,1188
+0x0018F470,88,nba/twoball.c,,TwoBall_IsTeamChosen,int TwoBall_IsTeamChosen(int Team),,1157,1165
+0x0018F4C8,8,nba/twoball.c,,TwoBall_ShootButtPressed,void TwoBall_ShootButtPressed(int Player),,1341,1342
+0x0018F4D0,28,nba/twoball.c,,TwoBall_ShootButtReleased,void TwoBall_ShootButtReleased(int Player),,1347,1348
+0x0018F4F0,60,nba/twoball.c,,TwoBall_SetGameTime,void TwoBall_SetGameTime(void),,1033,1034
+0x0018F530,68,nba/twoball.c,,TwoBall_Init,void TwoBall_Init(void),,1049,1063
+0x0018F578,96,nba/twoball.c,,TwoBall_FaceBasket,void TwoBall_FaceBasket(int Player),,1354,1365
+0x0018F5D8,76,nba/twoball.c,static,compare,"int compare(void *arg1, void *arg2)",,533,548
+0x0018F628,32,nba/twoball.c,,TwoBall_SetupScreen_SetSprAlpha,"void TwoBall_SetupScreen_SetSprAlpha(sprite_info_t *pSpr, int Alpha)",,624,626
+0x0018F648,284,nba/practice.c,,Practice_InitGame,void Practice_InitGame(void),,63,99
+0x0018F768,356,nba/practice.c,,Practice_SelectScreens,void Practice_SelectScreens(void),,104,127
+0x0018F8D0,32,nba/practice.c,,Practice_SetConstantColor,void Practice_SetConstantColor(int alpha),,158,159
+0x0018F8F0,236,nba/practice.c,,Practice_CalcObjRGB,"void Practice_CalcObjRGB(float x, float z)",,131,154
+0x0018F9E0,532,nba/mgames.c,,MiniGamesCam_Proc,void MiniGamesCam_Proc(int *null_parg),,406,461
+0x0018FBF8,272,nba/mgames.c,,TauntSounds_Proc,void TauntSounds_Proc(int *null_parg),,480,510
+0x0018FD08,1076,nba/mgames.c,,Freethrow_Proc,void Freethrow_Proc(int *null_parg),,514,659
+0x00190140,2144,nba/mgames.c,,Freethrow_MeterProc,void Freethrow_MeterProc(int *null_args),,683,907
+0x001909A0,88,nba/mgames.c,,PlayerSelect_LoadTPages,void PlayerSelect_LoadTPages(void),,917,925
+0x001909F8,172,nba/mgames.c,,PlayerSelect_FreeTPages,void PlayerSelect_FreeTPages(void),,931,944
+0x00190AA8,52,nba/mgames.c,,PlayerSelect_Delete,void PlayerSelect_Delete(void),,975,981
+0x00190AE0,384,nba/mgames.c,,PlayerSelect_HighlightCurrentRow,void PlayerSelect_HighlightCurrentRow(int Row),,986,1001
+0x00190C60,1316,nba/mgames.c,,PlayerSelect_Create,void PlayerSelect_Create(void),,1005,1113
+0x00191188,388,nba/mgames.c,,PlayerSelect_ToggleCtrl,void PlayerSelect_ToggleCtrl(int Ctrller),,1118,1151
+0x00191310,484,nba/mgames.c,,PlayerSelect_EditCtrl,void PlayerSelect_EditCtrl(int Control),,1156,1219
+0x001914F8,1460,nba/mgames.c,,PlayerSelect_Start,"void PlayerSelect_Start(int NumPlayers, image_info_t *pBackImg)",,1235,1407
+0x00191AB0,124,nba/mgames.c,,DisplayWinnerText,void DisplayWinnerText(int Winner),,1420,1425
+0x00191B30,356,nba/mgames.c,,InstructionsScreen,"void InstructionsScreen(image_info_t *pBack, char *pTitle)",,1432,1479
+0x00191C98,304,nba/mgames.c,,MiniGames_GameClockProc,void MiniGames_GameClockProc(int *null_args),,1485,1533
+0x00191DC8,1204,nba/mgames.c,,Vertical_MeterProc,void Vertical_MeterProc(int *null_args),,1549,1685
+0x00192280,576,nba/mgames.c,,MiniGames_FlashingMsgProc,void MiniGames_FlashingMsgProc(int *null_args),,1689,1767
+0x001924C0,384,nba/mgames.c,,Options_HighlightCurrentOpt,void Options_HighlightCurrentOpt(int Option),,1771,1786
+0x00192640,488,nba/mgames.c,,TwoBallOptions_SetMenuItem,"void TwoBallOptions_SetMenuItem(int Item, int bSelected)",,1791,1839
+0x00192828,664,nba/mgames.c,,TwoBallOptions_ToggleOpt,"void TwoBallOptions_ToggleOpt(int Option, int joyd_sws)",,1844,1900
+0x00192AC0,568,nba/mgames.c,,ShootoutOptions_SetMenuItem,"void ShootoutOptions_SetMenuItem(int Item, int bSelected)",,1907,1959
+0x00192CF8,712,nba/mgames.c,,ShootoutOptions_ToggleOpt,"void ShootoutOptions_ToggleOpt(int Option, int joyd_sws)",,1965,2033
+0x00192FC0,556,nba/mgames.c,,AtwOptions_SetMenuItem,"void AtwOptions_SetMenuItem(int Item, int bSelected)",,2038,2091
+0x001931F0,628,nba/mgames.c,,AtwOptions_ToggleOpt,"void AtwOptions_ToggleOpt(int Option, int joyd_sws)",,2096,2164
+0x00193468,2308,nba/mgames.c,,MiniGames_Options,void MiniGames_Options(int NumOpts),,2174,2397
+0x00193D70,480,nba/mgames.c,,MiniGames_StartGameMessage,"void MiniGames_StartGameMessage(char *pPlayerName, int Controller)",,2402,2469
+0x00193F50,240,nba/mgames.c,,MiniGames_PrintCpuGameMsg,void MiniGames_PrintCpuGameMsg(void),,2491,2530
+0x00194040,176,nba/mgames.c,,MiniGamesCam_SeekTo,"void MiniGamesCam_SeekTo(float tx, float tz)",,362,383
+0x001940F0,44,nba/mgames.c,,MiniGamesCam_EnableYTrack,void MiniGamesCam_EnableYTrack(void),,335,338
+0x00194120,12,nba/mgames.c,,MiniGames_EnableBirdsEyeMode,void MiniGames_EnableBirdsEyeMode(int bEnable),,343,344
+0x00194130,28,nba/mgames.c,,MiniGamesCam_SetCamOffsetDist,void MiniGamesCam_SetCamOffsetDist(float Dist),,349,353
+0x00194150,136,nba/mgames.c,,MiniGamesCam_SetPos,"void MiniGamesCam_SetPos(float tx, float ty, float tz)",,389,402
+0x001941D8,156,nba/mgames.c,,FreeThrow_HideMeters,void FreeThrow_HideMeters(int bHide),,663,679
+0x00194278,76,nba/mgames.c,,Freethrow_Init,"void Freethrow_Init(int Player, float MeterHorizSpeed, float MeterVertSpeed, int Taunts, int Difficulty)",,465,471
+0x001942C8,96,nba/mgames.c,,PlayerSelect_DoPlayerRosterSelect,void PlayerSelect_DoPlayerRosterSelect(void),,1411,1415
+0x00194328,116,nba/mgames.c,,PlayerSelect_IsPlayerChosen,"int PlayerSelect_IsPlayerChosen(int Team, int Player)",,961,971
+0x001943A0,84,nba/mgames.c,,PlayerSelect_IsTeamChosen,int PlayerSelect_IsTeamChosen(int Team),,949,957
+0x001943F8,12,nba/mgames.c,,FreeThrow_IsShotGood,int FreeThrow_IsShotGood(void),,911,912
+0x00194408,80,nba/mgames.c,,MiniGames_FaceBasket,void MiniGames_FaceBasket(bbplyr_data *pPlayer),,2473,2487
+0x00194458,12,nba/mgames.c,,GetShotAccuracy,int GetShotAccuracy(void),,1537,1538
+0x00194468,88,nba/mgames.c,,ControllerAssignedToPlayer,int ControllerAssignedToPlayer(int Control),,1223,1231
+0x001944C0,672,system/ps2/gs.c,,GS_SetDrawEnvironment,"void GS_SetDrawEnvironment(short oddeven, int zbufdisable, int halfoffdisable)",,152,224
+0x00194760,544,system/ps2/gs.c,,GS_ClearScreen,"void GS_ClearScreen(u_char r, u_char g, u_char b, u_char a, short pixel_mode)",,241,284
+0x00194980,576,system/ps2/gs.c,,GS_SetTextureState,void GS_SetTextureState(void),,307,357
+0x00194BC0,464,system/ps2/gs.c,,GS_RenderTriFan,"void GS_RenderTriFan(float *verts, int nverts)",,360,406
+0x00194D90,476,system/ps2/gs.c,,GS_RenderTriStrip,"void GS_RenderTriStrip(float **verts, int nverts)",,410,448
+0x00194F70,848,system/ps2/gs.c,,GS_RenderTri,"void GS_RenderTri(float *v1, float *v2, float *v3)",,452,496
+0x001952C0,20,system/ps2/gs.c,,GLIDE_grDrawSprite,void GLIDE_grDrawSprite(float *verts),,513,525
+0x001952D8,1032,system/ps2/gs.c,,GS_RenderQuad,"void GS_RenderQuad(float *v1, float *v2, float *v3, float *v4)",,528,581
+0x001956E0,20,system/ps2/gs.c,,GLIDE_grDrawSprite2,void GLIDE_grDrawSprite2(float *verts),,584,596
+0x001956F8,968,system/ps2/gs.c,,GS_RenderQuad2,"void GS_RenderQuad2(float *v1, float *v2, float *v3, float *v4)",,599,652
+0x00195AC0,296,system/ps2/gs.c,,GS_SetTexFilter,void GS_SetTexFilter(void),,663,693
+0x00195BE8,396,system/ps2/gs.c,,GS_SetAlphaBlend,void GS_SetAlphaBlend(int mode),,705,736
+0x00195D78,464,system/ps2/gs.c,,GS_Fade,void GS_Fade(void),,759,792
+0x00195F48,88,system/ps2/gs.c,,GS_RenderStart,void GS_RenderStart(void),,825,839
+0x00195FA0,420,system/ps2/gs.c,,GS_RenderEnd,void GS_RenderEnd(void),,846,908
+0x00196148,20,system/ps2/gs.c,,GS_SetZWriteDisable,void GS_SetZWriteDisable(int mode),,971,972
+0x00196160,164,system/ps2/gs.c,,GS_Init,void GS_Init(void),,928,966
+0x00196208,244,system/ps2/gs.c,,GS_SetDisplayEnvironment,void GS_SetDisplayEnvironment(short oddeven),,79,133
+0x00196300,92,system/ps2/gs.c,,argbtops2,void argbtops2(void),,292,296
+0x00196360,12,system/ps2/gs.c,,GS_SetForceToTrans,void GS_SetForceToTrans(int mode),,911,912
+0x00196370,224,system/ps2/gstex.c,,CRAM_Init,void CRAM_Init(void),,225,244
+0x00196450,508,system/ps2/gstex.c,,GS_ClutLoad,"void GS_ClutLoad(u_long128 *clut, DCTexture *tex)",,248,308
+0x00196650,316,system/ps2/gstex.c,,VRAM_Init,void VRAM_Init(void),,318,353
+0x00196790,368,system/ps2/gstex.c,,VRAM_AllocPart,"unsigned short VRAM_AllocPart(int bpp, DCTexture *tex)",,356,401
+0x00196900,488,system/ps2/gstex.c,,VRAM_Alloc,"unsigned short VRAM_Alloc(int bpp, DCTexture *tex)",,404,466
+0x00196AE8,1908,system/ps2/gstex.c,,GS_TextureLoad,"void GS_TextureLoad(DCTexture *tex, u_long128 *texture)",,680,904
+0x00197260,156,system/ps2/gstex.c,,VRAM_ClutAlloc,"unsigned short VRAM_ClutAlloc(int ncols, int bpp, DCTexture *tex)",,473,504
+0x00197300,208,system/ps2/gstex.c,,VRAM_Free,int VRAM_Free(DCTexture *tex),,508,528
+0x001973D0,148,system/ps2/gstex.c,,fb_all_clear,void fb_all_clear(void),,1100,1133
+0x00197468,364,system/ps2/pad.c,static,pad_button_read,int pad_button_read(TSLOTDATA *pSlot),,44,115
+0x001975D8,956,system/ps2/pad.c,static,attach_controller,int attach_controller(TSLOTDATA *pSlot),,118,336
+0x00197998,2632,system/ps2/pad.c,,PadInit,void PadInit(void),,366,440
+0x001983E0,316,system/ps2/pad.c,,PadExit,void PadExit(void),,443,481
+0x00198520,808,system/ps2/pad.c,,PadRead,void PadRead(void),,489,550
+0x00198848,48,system/ps2/pad.c,,SY_PerGetData,int SY_PerGetData(int i),,553,556
+0x00198878,52,system/ps2/pad.c,,SY_PerGetStatus,long SY_PerGetStatus(int DevIdx),,560,563
+0x001988B0,56,system/ps2/fs.c,,FSFileInit,void FSFileInit(void),,99,101
+0x001988E8,68,system/ps2/fs.c,,FS_Init,void FS_Init(void),,165,170
+0x00198930,380,system/ps2/fs.c,,realFS_LoadFile,int realFS_LoadFile(void),,199,321
+0x00198AB0,8,system/ps2/fs.c,,FS_StreamIoProc,"int FS_StreamIoProc(char *fileName, unsigned int *sd, unsigned char *buffer, unsigned int *size, FS_FILE_OPERATION_MODE mode)",,112,113
+0x00198AB8,8,system/ps2/fs.c,,FS_FileIoProc,"int FS_FileIoProc(char *fileName, unsigned int *fd, unsigned char *buffer, unsigned int *size, FS_FILE_OPERATION_MODE mode)",,106,107
+0x00198AC0,8,system/ps2/fs.c,,FS_Open,"int FS_Open(char *fileName, unsigned int *fd)",,403,404
+0x00198AC8,8,system/ps2/fs.c,,FS_Read,"int FS_Read(unsigned int fd, unsigned char *buffer, unsigned int size)",,377,378
+0x00198AD0,8,system/ps2/fs.c,,FS_Close,int FS_Close(unsigned int fd),,428,429
+0x00198AD8,8,system/ps2/fs.c,,FS_GetFileSize,"int FS_GetFileSize(char *fileName, unsigned int *size)",,453,454
+0x00198AE0,8,system/ps2/fs.c,,FS_Rewind,int FS_Rewind(unsigned int fd),,346,347
+0x00198AE8,96,system/ps2/fs.c,,FS_LoadFile,"int FS_LoadFile(char *fileName, unsigned int *buffer)",,186,195
+0x00198B48,8,system/ps2/fs.c,,FS_fopen,"pFS_FILE FS_fopen(char *FileName, char *AcessMode)",,459,460
+0x00198B50,8,system/ps2/fs.c,,FS_fread,"size_t FS_fread(void *Buffer, size_t Size, size_t Count, pFS_FILE Stream)",,474,477
+0x00198B58,8,system/ps2/fs.c,,FS_fclose,void FS_fclose(pFS_FILE Stream),,466,467
+0x00198B60,28,system/ps2/fs.c,,FS_DebugBreak,void FS_DebugBreak(void),,44,45
+0x00198B80,12,system/ps2/fs.c,,FS_ErrorSet,void FS_ErrorSet(FS_ERR errno),,56,57
+0x00198B90,60,system/ps2/fs.c,,FS_GetHandle,int FS_GetHandle(unsigned int *fd),,76,89
+0x00198BD0,24,system/ps2/fs.c,,FS_FreeHandle,void FS_FreeHandle(unsigned int fd),,93,94
+0x00198BE8,368,system/ps2/ss.c,,init_se,int init_se(void),,171,218
+0x00198D58,892,system/ps2/ss.c,,SS_BankLoadReal,int SS_BankLoadReal(void),,295,346
+0x001990D8,216,system/ps2/ss.c,,SS_SoundPlay,"void SS_SoundPlay(int whichbanknum, char *bankname, int soundNumber, int volume, int pan)",,352,364
+0x001991B0,180,system/ps2/ss.c,,SS_PlayEOG,void SS_PlayEOG(void),,367,379
+0x00199268,16792,system/ps2/ss.c,,snd_scall_bank,"int snd_scall_bank(char *bank_name, unsigned int scall, unsigned int volume, unsigned int pan, unsigned int priority)",,466,1091
+0x0019D400,156,system/ps2/ss.c,,SS_MidiPlay,void SS_MidiPlay(int banknum),,1096,1110
+0x0019D4A0,316,system/ps2/ss.c,,SS_StopAllReal,void SS_StopAllReal(void),,1142,1167
+0x0019D5E0,292,system/ps2/ss.c,,SS_StopAll2,void SS_StopAll2(void),,1170,1189
+0x0019D708,656,system/ps2/ss.c,,SS_Init,void SS_Init(void),,1218,1237
+0x0019D998,32,system/ps2/ss.c,,SS_SetMusicVolume,void SS_SetMusicVolume(void),,1240,1243
+0x0019D9B8,52,system/ps2/ss.c,,adpcminit,void adpcminit(void),,1326,1335
+0x0019D9F0,112,system/ps2/ss.c,,SS_BankLoad,"int SS_BankLoad(int banknum, char *bankFileName)",,402,414
+0x0019DA60,8,system/ps2/ss.c,,SS_BankFree,void SS_BankFree(char *bankname),,417,418
+0x0019DA68,16,system/ps2/ss.c,,SS_StopAll,void SS_StopAll(void),,1120,1121
+0x0019DA78,92,system/ps2/ss.c,,SS_MuteAll,void SS_MuteAll(void),,1128,1133
+0x0019DAD8,92,system/ps2/ss.c,,SS_UnMuteAll,void SS_UnMuteAll(void),,1135,1140
+0x0019DB38,100,system/ps2/ss.c,,SS_MusicFade,int SS_MusicFade(void),,386,396
+0x0019DBA0,8,system/ps2/ss.c,,snd_scall_direct,"int snd_scall_direct(unsigned int scall, unsigned int volume, unsigned int pan, unsigned int priority)",,1268,1269
+0x0019DBA8,8,system/ps2/ss.c,,snd_set_reserved,int snd_set_reserved(unsigned int track_mask),,1262,1263
+0x0019DBB0,140,system/ps2/ss.c,,snd_stop_track,int snd_stop_track(unsigned int track_mask),,1249,1258
+0x0019DC40,200,system/ps2/ss.c,,LoadHD,void LoadHD(void),,79,89
+0x0019DD08,200,system/ps2/ss.c,,LoadHDSE,void LoadHDSE(void),,92,102
+0x0019DDD0,200,system/ps2/ss.c,,LoadSQ,void LoadSQ(void),,105,115
+0x0019DE98,268,system/ps2/ss.c,,set_spu,void set_spu(void),,121,162
+0x0019DFA8,184,system/ps2/ss.c,,init_music,int init_music(void),,227,255
+0x0019E060,8,system/ps2/ss.c,,MidiCheck,void MidiCheck(void),,265,280
+0x0019E068,168,system/ps2/ss.c,,adpcm,"int adpcm(int sec, int len)",,1383,1412
+0x0019E110,152,system/ps2/ss.c,,adpcm_stop,void adpcm_stop(void),,1341,1372
+0x0019E1A8,244,system/ps2/ss.c,,SS_BankAlloc,"int SS_BankAlloc(int banknum, int bdsize, int hdsize, int sqsize)",,1192,1215
+0x0019E2A0,100,system/ps2/ss.c,,adpcm2,int adpcm2(void),,1286,1313
+0x0019E308,176,system/ps2/midi_rpc.c,,MIDIDRV_Init,void MIDIDRV_Init(void),,18,35
+0x0019E3B8,160,system/ps2/midi_rpc.c,,MIDIDRV,"int MIDIDRV(int command, int data)",,42,59
+0x0019E458,100,system/ps2/midi_rpc.c,,MIDIDRVTransToIOP,"int MIDIDRVTransToIOP(void *iopAddr, void *eeAddr, int size)",,66,82
+0x0019E4C0,112,system/ps2/adpcmrpc.c,,ADPCMDRV_RPCinit,int ADPCMDRV_RPCinit(void),,35,45
+0x0019E530,88,system/ps2/adpcmrpc.c,,ADPCMDRV_RPC,"int ADPCMDRV_RPC(int command, int data)",,49,61
+0x0019E588,64,system/ps2/mainps2.c,,SYS_Init,void SYS_Init(void),,39,51
+0x0019E5C8,764,system/ps2/mainps2.c,,PS2_Init,void PS2_Init(void),,63,187
+0x0019E8C8,152,system/ps2/mainps2.c,,main,int main(void),,199,223
+0x0019E960,1400,system/ps2/_draw.c,,clip_triangle_t,"void clip_triangle_t(ReducedVertex *in1, ReducedVertex *in2, ReducedVertex *in3)",,147,681
+0x0019EED8,1360,system/ps2/_draw.c,,clip_triangle_t3,"void clip_triangle_t3(ReducedVertex *in1, ReducedVertex *in2, ReducedVertex *in3)",,685,779
+0x0019F428,636,system/ps2/_draw.c,,object_clip,int object_clip(jonhey_t *obj),,791,912
+0x0019F6A8,868,system/ps2/_draw.c,,draw_tris_clip,"void draw_tris_clip(jonhey_t *obj, ReducedVertex *vsrc)",,925,1000
+0x0019FA10,1008,system/ps2/_draw.c,,draw_tris_ds_noclip,"void draw_tris_ds_noclip(jonhey_t *obj, ReducedVertex *vsrc)",,1014,1099
+0x0019FE00,516,system/ps2/_draw.c,,draw_tris_ds_clip,"void draw_tris_ds_clip(jonhey_t *obj, ReducedVertex *vsrc)",,1114,1174
+0x001A0008,600,system/ps2/_draw.c,,draw_tris_strip_noclip3,"void draw_tris_strip_noclip3(jonhey_t *obj, ReducedVertex *vsrc)",,1195,1308
+0x001A0260,336,system/ps2/_draw.c,,transform_verts,void transform_verts(jonhey_t *obj),,1330,1419
+0x001A03B0,460,system/ps2/_draw.c,,transform_vertsbias,void transform_vertsbias(jonhey_t *obj),,1422,1512
+0x001A0580,1000,system/ps2/_draw.c,,draw_tris_strip_clip,"void draw_tris_strip_clip(jonhey_t *obj, ReducedVertex *vsrc)",,1530,1657
+0x001A0968,1132,system/ps2/_draw.c,,draw_tris_noclip,"void draw_tris_noclip(jonhey_t *obj, ReducedVertex *vsrc)",,1670,1764
+0x001A0DD8,236,system/ps2/_draw.c,,draw_jh_object,void draw_jh_object(jonhey_t *obj),,1778,1837
+0x001A0EC8,96,system/ps2/_draw.c,,GLIDE_grDrawFanReduced,"void GLIDE_grDrawFanReduced(void *vrts, int numverts)",,1878,1886
+0x001A0F28,1104,system/ps2/_draw.c,static,draw_jersey_tris,"void draw_jersey_tris(jonhey_t *obj, ReducedVertex *vsrc, int d1, int d2)",,1890,1973
+0x001A1378,80,system/ps2/_draw.c,,render_limb_jers,"void render_limb_jers(jonhey_t *obj, int d1, int d2)",,1976,1979
+0x001A13C8,1216,system/ps2/_draw.c,,GLIDE_guLoadTextureDirect,"void *GLIDE_guLoadTextureDirect(char *FileName, IMG_HDR *Info, int sclamp, int maxfilt)",,1997,2125
+0x001A1888,12,system/ps2/_draw.c,,GLIDE_grConstantColorValue,void GLIDE_grConstantColorValue(long newargb),,2164,2166
+0x001A1898,56,system/ps2/_draw.c,,GLIDE_guColorCombineFunction,void GLIDE_guColorCombineFunction(long func),,2170,2185
+0x001A18D0,48,system/ps2/_draw.c,,GLIDE_guTexSource,void GLIDE_guTexSource(void *texture),,2198,2207
+0x001A1900,144,system/ps2/_draw.c,,GLIDE_grFreeTexture,void GLIDE_grFreeTexture(void *texture),,2129,2151
+0x001A1990,232,system/ps2/_draw.c,,GLIDE_guTexMemReset,void GLIDE_guTexMemReset(void),,2154,2158
+0x001A1A78,8,system/ps2/_draw.c,,GLIDE_grAlphaTestReferenceValue,void GLIDE_grAlphaTestReferenceValue(int value),,2210,2211
+0x001A1A80,8,system/ps2/_draw.c,,GLIDE_grAlphaTestFunction,void GLIDE_grAlphaTestFunction(int function),,2214,2215
+0x001A1A88,8,system/ps2/_draw.c,,GLIDE_grChromakeyMode,void GLIDE_grChromakeyMode(int mode),,2219,2220
+0x001A1A90,8,system/ps2/_draw.c,,GLIDE_grDepthBiasLevel,void GLIDE_grDepthBiasLevel(int level),,2224,2225
+0x001A1A98,8,system/ps2/_draw.c,,GLIDE_grDepthMask,void GLIDE_grDepthMask(int mask),,2229,2230
+0x001A1AA0,8,system/ps2/_draw.c,,GLIDE_grDepthBufferFunction,void GLIDE_grDepthBufferFunction(int function),,2234,2235
+0x001A1AA8,8,system/ps2/_draw.c,,GLIDE_grDepthBufferMode,void GLIDE_grDepthBufferMode(int mode),,2239,2240
+0x001A1AB0,8,system/ps2/_draw.c,,GLIDE_grCullMode,void GLIDE_grCullMode(int mode),,2244,2245
+0x001A1AB8,8,system/ps2/_draw.c,,GLIDE_grChromakeyValue,void GLIDE_grChromakeyValue(int value),,2249,2250
+0x001A1AC0,8,system/ps2/_draw.c,,GLIDE_grAlphaBlendFunction,"void GLIDE_grAlphaBlendFunction(int rgb_sf, int rgb_df, int alpha_sf, int alpha_df)",,2254,2255
+0x001A1AC8,8,system/ps2/_draw.c,,GLIDE_grTexClampMode,void GLIDE_grTexClampMode(int s_clampmode),,2259,2260
+0x001A1AD0,8,system/ps2/_draw.c,,GLIDE_grColorCombine,"void GLIDE_grColorCombine(int function, int factor, int local)",,2264,2265
+0x001A1AD8,8,system/ps2/_draw.c,,GLIDE_grTexCombineFunction,void GLIDE_grTexCombineFunction(int fnc),,2269,2270
+0x001A1AE0,8,system/ps2/_draw.c,,GLIDE_grTexFilterMode,void GLIDE_grTexFilterMode(int minfilter_mode),,2274,2275
+0x001A1AE8,8,system/ps2/_draw.c,,GLIDE_grLoadGammaTable,"void GLIDE_grLoadGammaTable(int a, int b, int c, int d)",,2279,2280
+0x001A1AF0,8,system/ps2/_draw.c,,GLIDE_guAlphaSource,void GLIDE_guAlphaSource(int mode),,2284,2285
+0x001A1AF8,8,system/ps2/_draw.c,,GLIDE_guTexChangeAttributes,"int GLIDE_guTexChangeAttributes(int mmid, int mm_mode, int s_clamp_mode, int minFilterMode)",,2289,2290
+0x001A1B00,8,system/ps2/_draw.c,,GLIDE_guTexChangeLodBias,"int GLIDE_guTexChangeLodBias(int mmid, int lod_bias)",,2294,2295
+0x001A1B08,8,system/ps2/_draw.c,,GLIDE_guFogGenerateLinear,"void GLIDE_guFogGenerateLinear(GrFog_t *fogtable, float nearZ, float farZ)",,2300,2301
+0x001A1B10,8,system/ps2/_draw.c,,GLIDE_grFogColorValue,void GLIDE_grFogColorValue(int col),,2304,2308
+0x001A1B18,8,system/ps2/_draw.c,,GLIDE_grFogTable,void GLIDE_grFogTable(GrFog_t *ft),,2311,2321
+0x001A1B20,8,system/ps2/_draw.c,,GLIDE_grFogMode,void GLIDE_grFogMode(int tbl),,2324,2325
+0x001A1B28,80,system/ps2/_draw.c,,guFade,void guFade(float fFadeAlpha),,2331,2338
+0x001A1B78,76,system/ps2/_draw.c,,InitVertBuffer,void InitVertBuffer(void),,1515,1527
+0x001A1BC8,176,system/ps2/_draw.c,,convert_2_jonhey,"void convert_2_jonhey(jonhey_t *jh_obj, LIMB *model, float *matrix, void **decals)",,1854,1875
+0x001A1C78,24,system/ps2/_draw.c,,ResetTexture,void ResetTexture(void),,2191,2193
+0x001A1C90,8,system/ps2/_wrap.c,,_convmemset,"void _convmemset(void *p, int data, int size)",,18,19
+0x001A1C98,248,system/ps2/_wrap.c,,get_determinant_4x4,float get_determinant_4x4(float *m),,171,219
+0x001A1D90,204,system/ps2/_wrap.c,,adj_sub_det3x3,"float adj_sub_det3x3(float *m, int *a)",,237,252
+0x001A1E60,68,system/ps2/_wrap.c,,InitCode,void InitCode(void),,376,388
+0x001A1EA8,772,system/ps2/_wrap.c,,ReadInput,void ReadInput(void),,475,592
+0x001A21B0,8,system/ps2/_wrap.c,,EndCode,void EndCode(void),,390,391
+0x001A21B8,12,system/ps2/_wrap.c,,_convsrand,void _convsrand(unsigned int seed),,22,24
+0x001A21C8,76,system/ps2/_wrap.c,,_convrand,int _convrand(void),,27,45
+0x001A2218,112,system/ps2/_wrap.c,,_convrandrng,int _convrandrng(int rng),,47,53
+0x001A2288,108,system/ps2/_wrap.c,,load_anim_block,"int load_anim_block(int block, char *file, int version)",,64,72
+0x001A22F8,276,system/ps2/_wrap.c,,matrix_trans,"void matrix_trans(float *result, float *m, float x, float y, float z)",,90,114
+0x001A2410,76,system/ps2/_wrap.c,,matrix_set_identity,void matrix_set_identity(float *result),,132,152
+0x001A2460,108,system/ps2/_wrap.c,,get_adjoint4x4,"void get_adjoint4x4(float *output, float *input)",,293,302
+0x001A24D0,196,system/ps2/_wrap.c,,matrix_mpy,"void matrix_mpy(float *result, float factor)",,318,334
+0x001A2598,372,system/ps2/_wrap.c,,get_inv_matrix4x4,"int get_inv_matrix4x4(float *output, float *input)",,355,373
+0x001A2710,76,system/common/_memory.c,,MemInit,"void MemInit(void *Heap, unsigned long HeapSize)",,40,52
+0x001A2760,96,system/common/_memory.c,,Memory_Free,void Memory_Free(void *Ptr),,80,93
+0x001A27C0,272,system/common/_memory.c,,Memory_Realloc,"void *Memory_Realloc(void *Ptr, unsigned long Size)",,100,129
+0x001A28D0,16,system/common/_memory.c,,Memory_Copy,"void Memory_Copy(void *Dest, void *Src, unsigned long Size)",,136,137
+0x001A28E0,128,system/common/_memory.c,,Memory_AddMemStructIntoFreeList,void Memory_AddMemStructIntoFreeList(MEMSTRUCT *MemStruct),,350,388
+0x001A2960,96,system/common/_memory.c,,Memory_Alloc,"void *Memory_Alloc(unsigned long Size, IDENT Ident)",,60,73
+0x001A29C0,100,system/common/_memory.c,,Memory_RunCheckSums,void Memory_RunCheckSums(char *String),,164,200
+0x001A2A28,28,system/common/_memory.c,,Memory_SetMemStruct,"void Memory_SetMemStruct(MEMSTRUCT *MemStruct, unsigned long Size, MEMSTRUCT *Next, IDENT Ident)",,207,211
+0x001A2A48,16,system/common/_memory.c,,Memory_SizeAddHeader,unsigned long Memory_SizeAddHeader(unsigned long Size),,220,230
+0x001A2A58,232,system/common/_memory.c,,Memory_FindMemStructForAlloc,"MEMSTRUCT *Memory_FindMemStructForAlloc(unsigned long Size, IDENT Ident)",,238,289
+0x001A2B40,96,system/common/_memory.c,,Memory_FindMemStruct,"int Memory_FindMemStruct(MEMSTRUCT *MemStruct, MEMSTRUCT **RetMemStruct, MEMSTRUCT **RetPrevStruct)",,296,321
+0x001A2BA0,148,system/common/_memory.c,,Memory_RemoveMemStructFromUsedList,int Memory_RemoveMemStructFromUsedList(MEMSTRUCT *MemStruct),,328,343
+0x001A2C38,92,system/common/_memory.c,,Memory_CheckFreeMemStructsForMerging,void Memory_CheckFreeMemStructsForMerging(void),,395,413
+0x001A2C98,92,system/common/_memory.c,,Memory_Realloc_Smaller,"void *Memory_Realloc_Smaller(MEMSTRUCT *MemStruct, unsigned long Size)",,420,433
+0x001A2CF8,148,system/common/_memory.c,,Memory_Realloc_Larger,"void *Memory_Realloc_Larger(MEMSTRUCT *MemStruct, unsigned long Size)",,440,452
+0x001A2D90,52,system/common/_memory.c,,Memory_GetFreeMemory,unsigned long Memory_GetFreeMemory(void),,146,157
+0x001A2DC8,84,system/common/_memory.c,,euro_realloc,"void *euro_realloc(void *packet, size_t size)",,28,37
+0x001A2E20,8,system/common/_memory.c,,assert,"void assert(int Param, char *Str)",,13,20
+0x001A2FA0,772,system/ps2/stats.c,static,draw_string,"void draw_string(int *p, char *cp)",,56,141
+0x001A32A8,1044,system/ps2/stats.c,,show_stats,void show_stats(int color),,173,288
+0x001A36C0,124,system/ps2/stats.c,,start_frame,void start_frame(void),,158,169
+0x001A3740,708,system/ps2/cm.c,,cm_execute_command,"int cm_execute_command(int port, int slot, int command, void *para1, void *para2, void *para3, void *para4)",,82,224
+0x001A3A08,920,system/ps2/cm.c,,cm_get_files,"int cm_get_files(int port, int slot, char *path, CM_FILEINFO **head, CM_FILEINFO **tail)",,409,509
+0x001A3DA0,308,system/ps2/cm.c,,cm_load,"int cm_load(int port, int slot, char *filename, int bytes, char *data)",,891,963
+0x001A3ED8,548,system/ps2/cm.c,,cm_write,"int cm_write(int port, int slot, char *filename, int bytes, char *data)",,982,1076
+0x001A4100,28,system/ps2/cm.c,,cm_init,"void cm_init(CM_INFO *cm, int port, int slot)",,40,45
+0x001A4120,48,system/ps2/cm.c,,CM_SCEMCGETINFO,"int CM_SCEMCGETINFO(int port, int slot, int *type, int *free, int *format)",,232,233
+0x001A4150,44,system/ps2/cm.c,,CM_SCEMCOPEN,"int CM_SCEMCOPEN(int port, int slot, char *name, int mode)",,237,238
+0x001A4180,44,system/ps2/cm.c,,CM_SCEMCCLOSE,"int CM_SCEMCCLOSE(int port, int slot, int fd)",,242,243
+0x001A41B0,48,system/ps2/cm.c,,CM_SCEMCSEEK,"int CM_SCEMCSEEK(int port, int slot, int fd, int offset, int mode)",,247,248
+0x001A41E0,48,system/ps2/cm.c,,CM_SCEMCREAD,"int CM_SCEMCREAD(int port, int slot, int fd, void *buff, int size)",,252,253
+0x001A4210,48,system/ps2/cm.c,,CM_SCEMCWRITE,"int CM_SCEMCWRITE(int port, int slot, int fd, void *buff, int size)",,257,258
+0x001A4240,44,system/ps2/cm.c,,CM_SCEMCFLUSH,"int CM_SCEMCFLUSH(int port, int slot, int fd)",,262,263
+0x001A4270,44,system/ps2/cm.c,,CM_SCEMCMKDIR,"int CM_SCEMCMKDIR(int port, int slot, char *name)",,267,268
+0x001A42A0,44,system/ps2/cm.c,,CM_SCEMCCHDIR,"int CM_SCEMCCHDIR(int port, int slot, char *path, char *pwd)",,273,274
+0x001A42D0,52,system/ps2/cm.c,,CM_SCEMCGETDIR,"int CM_SCEMCGETDIR(int port, int slot, char *name, int mode, int maxent, sceMcTblGetDir *table)",,278,279
+0x001A4308,48,system/ps2/cm.c,,CM_SCEMCSETFILEINFO,"int CM_SCEMCSETFILEINFO(int port, int slot, char *name, char *info, int valid)",,283,284
+0x001A4338,44,system/ps2/cm.c,,CM_SCEMCDELETE,"int CM_SCEMCDELETE(int port, int slot, char *name)",,289,290
+0x001A4368,44,system/ps2/cm.c,,CM_SCEMCFORMAT,"int CM_SCEMCFORMAT(int port, int slot)",,294,295
+0x001A4398,44,system/ps2/cm.c,,CM_SCEMCUNFORMAT,"int CM_SCEMCUNFORMAT(int port, int slot)",,300,301
+0x001A43C8,196,system/ps2/cm.c,,cm_fileinfo_add_node,"void cm_fileinfo_add_node(CM_FILEINFO **head, CM_FILEINFO **tail, sceMcTblGetDir *file)",,317,346
+0x001A4490,200,system/ps2/cm.c,,cm_fileinfo_delete_all_nodes,"void cm_fileinfo_delete_all_nodes(CM_FILEINFO **head, CM_FILEINFO **tail)",,362,394
+0x001A4558,100,system/ps2/cm.c,,cm_filecount,int cm_filecount(CM_FILEINFO *node),,524,547
+0x001A45C0,100,system/ps2/cm.c,,cm_filebytes,int cm_filebytes(CM_FILEINFO *node),,606,630
+0x001A4628,48,system/ps2/cm.c,,cm_distcount,"int cm_distcount(CM_FILEINFO *first, CM_FILEINFO *last)",,645,655
+0x001A4658,248,system/ps2/cm.c,,cm_file_exists,"int cm_file_exists(CM_FILEINFO *node, char *c)",,563,592
+0x001A4750,8,system/ps2/cm.c,,cm_display,"void cm_display(int xpos, int ypos, int menu_height, CM_FILEINFO *cs, CM_FILEINFO *st)",,710,767
+0x001A4758,8,system/ps2/cm.c,,cm_display_files,"void cm_display_files(int xpos, int ypos, int menu_height, CM_FILEINFO *cs, CM_FILEINFO *st)",,785,836
+0x001A4760,136,system/ps2/cm.c,,cm_select,"void cm_select(CM_FILEINFO **cs, CM_FILEINFO **ss, int menu_height, int dir)",,668,693
+0x001A47E8,8,system/ps2/cm.c,,cm_display_selected,"void cm_display_selected(int xpos, int ypos, int menu_height, CM_FILEINFO *cs)",,854,873
+0x001A47F0,188,system/ps2/cm.c,,cm_mkdir,"int cm_mkdir(int port, int slot, char *filename)",,1094,1149
+0x001A48B0,472,system/ps2/mctool.c,,load_a_save,"int load_a_save(int port, int slot, char *name, CM_FILEINFO **head, CM_FILEINFO **tail, sceMcIconSys *iconsys)",,329,408
+0x001A4A88,548,system/ps2/mctool.c,,fill_save,"int fill_save(int port, int slot, char *path, char *icon_data, int icon_size, int fill_space)",,426,534
+0x001A4CB0,332,system/ps2/mctool.c,,dump_directory_b,"int dump_directory_b(int port, int slot, char *path)",,591,646
+0x001A4E00,356,system/ps2/mctool.c,,init_iconsys,"void init_iconsys(sceMcIconSys *icon, char *titlename, char *viewname, char *copyname, char *delname)",,661,740
+0x001A4F68,708,system/ps2/mctool.c,,MemCardProc,void MemCardProc(void),,811,934
+0x001A5230,164,system/ps2/mctool.c,,MemoryCardCheck,int MemoryCardCheck(void),,953,1002
+0x001A52D8,208,system/ps2/mctool.c,,FileExists,int FileExists(void),,1007,1094
+0x001A53A8,580,system/ps2/mctool.c,,my_save,"int my_save(int port, int slot, char *path, char *icon_data, int icon_size, int fill_space, char *fill_data)",,1113,1230
+0x001A55F0,804,system/ps2/mctool.c,,SaveIt,"int SaveIt(char *ptr, int size)",,1235,1415
+0x001A5918,284,system/ps2/mctool.c,,LoadIt,"int LoadIt(char *ptr, int size)",,1418,1494
+0x001A5A38,8,system/ps2/mctool.c,,title_bar,void title_bar(char *c),,292,295
+0x001A5A40,8,system/ps2/mctool.c,,status_bar,void status_bar(char *c),,305,308
+0x001A5A48,32,system/ps2/mctool.c,,display_titlename,"void display_titlename(int xpos, int ypos, char *cp, unsigned char lf)",,553,572
+0x001A5A68,188,system/ps2/mctool.c,,dc_read_file,"void *dc_read_file(char *filename, int *bytes)",,754,795
+0x001A5B28,252,system/ps2/mctool.c,,MemCardInit,void MemCardInit(void),,799,807
+0x001A5C28,84,system/ps2/mctool.c,,FormatCard,int FormatCard(void),,1497,1514
+0x001A5C80,204,system/ps2/sjis2asc.c,,sjis2ascii,unsigned char sjis2ascii(unsigned short sjis_code),,120,182
+0x001A5D50,240,system/ps2/sjis2asc.c,,sjis2ascii2,"int sjis2ascii2(unsigned short *sp, char *cp)",,190,232
+0x001A5E40,200,system/ps2/shiftjis.c,,Sjis2Ascii,char Sjis2Ascii(unsigned char *character),,59,107
+0x001A5F08,264,system/ps2/shiftjis.c,,Ascii2Sjis,u_short Ascii2Sjis(unsigned char ascii_code),,157,195
+0x001A6010,164,system/ps2/shiftjis.c,,Sjis2AsciiString,"void Sjis2AsciiString(unsigned char *title, char *string)",,111,131
+0x001A60B8,64,system/ps2/shiftjis.c,,IsSjis,int IsSjis(unsigned char *title),,135,143
+0x001A60F8,16,system/ps2/shiftjis.c,,IsAscii,long IsAscii(char *c),,148,149
+0x001A6108,152,system/ps2/shiftjis.c,,AsciiString2Sjis,"void AsciiString2Sjis(u_char *input, u_short *output)",,199,216
+0x001A61A0,28,system/ps2/shiftjis.c,,SwapShort,short SwapShort(u_short input),,220,222
+0x001A61C0,124,system/ps2/memcard.c,,MemoryBG,void MemoryBG(void),,193,199
+0x001A6240,144,system/ps2/memcard.c,,WaitForCardButtonPress,void WaitForCardButtonPress(int ok),,303,312
+0x001A62D0,76,system/ps2/memcard.c,,CardMsg,void CardMsg(void),,315,319
+0x001A6320,76,system/ps2/memcard.c,,CardMsg_0,void CardMsg_0(void),,323,327
+0x001A6370,24,system/ps2/memcard.c,,CardMsg_1,void CardMsg_1(void),,331,332
+0x001A6388,24,system/ps2/memcard.c,,CardMsg_2,void CardMsg_2(void),,336,337
+0x001A63A0,24,system/ps2/memcard.c,,CardMsg_3,void CardMsg_3(void),,341,342
+0x001A63B8,56,system/ps2/memcard.c,,CardMsg_Line1,void CardMsg_Line1(void),,346,349
+0x001A63F0,56,system/ps2/memcard.c,,CardMsg_Line2,void CardMsg_Line2(void),,353,356
+0x001A6428,304,system/ps2/memcard.c,,ShowFullCardMessage,void ShowFullCardMessage(void),,390,404
+0x001A6558,456,system/ps2/memcard.c,,WaitForCardButtonPress2,int WaitForCardButtonPress2(int ok),,408,447
+0x001A6720,740,system/ps2/memcard.c,,ShowFullCardMessage2,int ShowFullCardMessage2(int ret),,452,495
+0x001A6A08,1548,system/ps2/memcard.c,,MemoryCardConfirm,"int MemoryCardConfirm(char *Line1, char *Line2, char *Line3, int bFlashBothLines)",,506,635
+0x001A7018,92,system/ps2/memcard.c,,ShowReadingFailedMessage,void ShowReadingFailedMessage(void),,638,645
+0x001A7078,820,system/ps2/memcard.c,,ShowReadingCardRetMessage,void ShowReadingCardRetMessage(int ret),,649,719
+0x001A73B0,92,system/ps2/memcard.c,,ShowWritingFailedMessage,void ShowWritingFailedMessage(void),,722,729
+0x001A7410,692,system/ps2/memcard.c,,ShowWritingCardRetMessage,void ShowWritingCardRetMessage(int ret),,732,794
+0x001A76C8,280,system/ps2/memcard.c,,ShowReadingCardMessage,void ShowReadingCardMessage(void),,800,814
+0x001A77E0,280,system/ps2/memcard.c,,ShowWritingCardMessage,void ShowWritingCardMessage(void),,818,834
+0x001A78F8,8360,system/ps2/memcard.c,,LoadTheFuckingGameData,int LoadTheFuckingGameData(void),,900,993
+0x001A99A0,8352,system/ps2/memcard.c,,SaveTheFuckingGameData,int SaveTheFuckingGameData(void),,998,1072
+0x001ABA40,660,system/ps2/memcard.c,,MemoryCardLoad,int MemoryCardLoad(int isbootup),,1075,1166
+0x001ABCD8,1036,system/ps2/memcard.c,,MemoryCardSave,void MemoryCardSave(int warn),,1171,1283
+0x001AC0E8,88,system/ps2/memcard.c,,DeleteCardMessage,void DeleteCardMessage(void),,286,294
+0x001AC140,112,system/ps2/memcard.c,,get_all_joy_val_cur,LONGLONG get_all_joy_val_cur(void),,204,214
+0x001AC1B0,112,system/ps2/memcard.c,,get_all_but_val_cur,LONGLONG get_all_but_val_cur(void),,216,226
+0x001AC220,40,system/ps2/memcard.c,,MemFormat,int MemFormat(void),,230,231
+0x001AC248,8,system/ps2/memcard.c,,MemDelete,void MemDelete(void),,237,238
+0x001AC250,136,system/ps2/memcard.c,,MemoryCardExists,int MemoryCardExists(void),,245,269
+0x001AC2D8,40,system/ps2/memcard.c,,MemFileExist,int MemFileExist(void),,273,283
+0x001AC300,60,system/ps2/memcard.c,,DeleteCardYesNoMessage,void DeleteCardYesNoMessage(void),,297,299
+0x001AC340,104,system/ps2/memcard.c,,CardMsg_Yes,void CardMsg_Yes(void),,359,367
+0x001AC3A8,104,system/ps2/memcard.c,,CardMsg_No,void CardMsg_No(void),,371,379
+0x001AC410,84,system/ps2/memcard.c,,WarnCardMessage,void WarnCardMessage(char *Line),,383,386
+0x001AC468,52,system/ps2/memcard.c,,MemCalcSlotXSum,unsigned long MemCalcSlotXSum(SaveDataSlotDef *pSaveData),,875,895
+0x001AC4A0,208,system/common/version.c,,Version,void Version(void),,24,33
+0x001AC570,80,system/ps2/mov/movmain.c,,vramclear,void vramclear(void),,149,153
+0x001AC5C0,296,system/ps2/mov/movmain.c,,movmain,int movmain(void),,163,210
+0x001AC6E8,680,system/ps2/mov/movmain.c,static,readMpeg,"int readMpeg(VideoDec *vd, ReadBuf *rb, StrFile *file)",,249,393
+0x001AC990,8,system/ps2/mov/movmain.c,,switchThread,void switchThread(void),,400,401
+0x001AC998,628,system/ps2/mov/movmain.c,static,initAll,void initAll(char *bsfilename),,418,520
+0x001ACC10,180,system/ps2/mov/movmain.c,static,termAll,void termAll(void),,528,549
+0x001ACCC8,16,system/ps2/mov/movmain.c,,ErrMessage,void ErrMessage(char *message),,568,569
+0x001ACCD8,12,system/ps2/mov/movmain.c,,proceedAudio,void proceedAudio(void),,608,609
+0x001ACCE8,24,system/ps2/mov/movmain.c,static,defMain,void defMain(void),,557,560
+0x001ACD00,112,system/ps2/mov/movmain.c,static,movie,u_int movie(char *name),,222,234
+0x001ACD70,56,system/ps2/mov/movmain.c,static,isAudioOK,int isAudioOK(void),,409,410
+0x001ACDA8,96,system/ps2/mov/movmain.c,,MoviePlay,int MoviePlay(int whichmovie),,614,618
+0x001ACE08,288,system/ps2/mov/read.c,,videoCallback,"int videoCallback(sceMpeg *mp, sceMpegCbDataStr *str, void *data)",,39,72
+0x001ACF28,312,system/ps2/mov/read.c,static,copy2area,"int copy2area(u_char *pd0, int d0, u_char *pd1, int d1, u_char *ps0, int s0, u_char *ps1, int s1)",,121,140
+0x001AD060,212,system/ps2/mov/read.c,,pcmCallback,"int pcmCallback(sceMpeg *mp, sceMpegCbDataStr *str, void *data)",,79,113
+0x001AD138,24,system/ps2/mov/readbuf.c,,readBufCreate,void readBufCreate(ReadBuf *b),,32,33
+0x001AD150,8,system/ps2/mov/readbuf.c,,readBufDelete,void readBufDelete(ReadBuf *b),,42,43
+0x001AD158,48,system/ps2/mov/readbuf.c,,readBufBeginPut,"int readBufBeginPut(ReadBuf *b, u_char **ptr)",,50,56
+0x001AD188,68,system/ps2/mov/readbuf.c,,readBufEndPut,"int readBufEndPut(ReadBuf *b, int size)",,63,70
+0x001AD1D0,72,system/ps2/mov/readbuf.c,,readBufBeginGet,"int readBufBeginGet(ReadBuf *b, u_char **ptr)",,77,81
+0x001AD218,36,system/ps2/mov/readbuf.c,,readBufEndGet,"int readBufEndGet(ReadBuf *b, int size)",,89,95
+0x001AD240,128,system/ps2/mov/audiodec.c,,audioDecPause,void audioDecPause(AudioDec *ad),,132,157
+0x001AD2C0,284,system/ps2/mov/audiodec.c,,audioDecEndPut,"void audioDecEndPut(AudioDec *ad, int size)",,257,302
+0x001AD3E0,436,system/ps2/mov/audiodec.c,,audioDecSendToIOP,int audioDecSendToIOP(AudioDec *ad),,318,368
+0x001AD598,68,system/ps2/mov/audiodec.c,static,changeInputVolume,void changeInputVolume(u_int val),,479,481
+0x001AD5E0,240,system/ps2/mov/audiodec.c,,audioDecCreate,"int audioDecCreate(AudioDec *ad, u_char *buff, int buffSize, int iopBuffSize)",,58,106
+0x001AD6D0,60,system/ps2/mov/audiodec.c,,audioDecDelete,int audioDecDelete(AudioDec *ad),,114,124
+0x001AD710,160,system/ps2/mov/audiodec.c,,audioDecBeginPut,"void audioDecBeginPut(AudioDec *ad, u_char **ptr0, int *len0, u_char **ptr1, int *len1)",,217,250
+0x001AD7B0,20,system/ps2/mov/audiodec.c,,audioDecIsPreset,int audioDecIsPreset(AudioDec *ad),,309,310
+0x001AD7C8,108,system/ps2/mov/audiodec.c,,audioDecStart,void audioDecStart(AudioDec *ad),,184,187
+0x001AD838,68,system/ps2/mov/audiodec.c,,audioDecReset,void audioDecReset(AudioDec *ad),,194,207
+0x001AD880,108,system/ps2/mov/audiodec.c,,audioDecResume,void audioDecResume(AudioDec *ad),,164,176
+0x001AD8F0,168,system/ps2/mov/audiodec.c,static,iopGetArea,"void iopGetArea(int *pd0, int *d0, int *pd1, int *d1, AudioDec *ad, int pos)",,376,394
+0x001AD998,348,system/ps2/mov/audiodec.c,static,sendToIOP2area,"int sendToIOP2area(int pd0, int d0, int pd1, int d1, u_char *ps0, int s0, u_char *ps1, int s1)",,403,432
+0x001ADAF8,116,system/ps2/mov/audiodec.c,static,sendToIOP,"int sendToIOP(int dst, u_char *src, int size)",,439,459
+0x001ADB70,104,system/ps2/mov/audiodec.c,static,changeMasterVolume,void changeMasterVolume(u_int val),,466,472
+0x001ADBD8,404,system/ps2/mov/vibuf.c,,viBufReset,int viBufReset(ViBuf *f),,149,191
+0x001ADD70,232,system/ps2/mov/vibuf.c,,viBufBeginPut,"void viBufBeginPut(ViBuf *f, u_char **ptr0, int *len0, u_char **ptr1, int *len1)",,199,226
+0x001ADE58,80,system/ps2/mov/vibuf.c,,viBufEndPut,"void viBufEndPut(ViBuf *f, int size)",,233,239
+0x001ADEA8,720,system/ps2/mov/vibuf.c,,viBufAddDMA,int viBufAddDMA(ViBuf *f),,247,337
+0x001AE178,428,system/ps2/mov/vibuf.c,,viBufStopDMA,int viBufStopDMA(ViBuf *f),,344,372
+0x001AE328,1040,system/ps2/mov/vibuf.c,,viBufRestartDMA,int viBufRestartDMA(ViBuf *f),,379,459
+0x001AE738,80,system/ps2/mov/vibuf.c,,viBufFlush,void viBufFlush(ViBuf *f),,515,520
+0x001AE788,364,system/ps2/mov/vibuf.c,,viBufModifyPts,"int viBufModifyPts(ViBuf *f, TimeStamp *new_ts)",,528,567
+0x001AE8F8,396,system/ps2/mov/vibuf.c,,viBufGetTs,"int viBufGetTs(ViBuf *f, TimeStamp *ts)",,605,650
+0x001AEA88,120,system/ps2/mov/vibuf.c,,viBufCreate,"int viBufCreate(ViBuf *f, u_long128 *data, u_long128 *tag, int size, TimeStamp *ts, int n_ts)",,114,142
+0x001AEB00,176,system/ps2/mov/vibuf.c,,viBufDelete,int viBufDelete(ViBuf *f),,466,474
+0x001AEBB0,64,system/ps2/mov/vibuf.c,,viBufIsActive,int viBufIsActive(ViBuf *f),,481,491
+0x001AEBF0,236,system/ps2/mov/vibuf.c,,viBufPutTs,"int viBufPutTs(ViBuf *f, TimeStamp *ts)",,574,599
+0x001AECE0,76,system/ps2/mov/vibuf.c,,viBufCount,int viBufCount(ViBuf *f),,498,508
+0x001AED30,64,system/ps2/mov/vibuf.c,,getFIFOindex,"int getFIFOindex(ViBuf *f, void *addr)",,68,74
+0x001AED70,112,system/ps2/mov/vibuf.c,,setD3_CHCR,void setD3_CHCR(u_int val),,77,83
+0x001AEDE0,112,system/ps2/mov/vibuf.c,,setD4_CHCR,void setD4_CHCR(u_int val),,86,92
+0x001AEE50,36,system/ps2/mov/vibuf.c,,scTag2,"void scTag2(QWORD *q, void *addr, u_int id, u_int qwc)",,100,101
+0x001AEE78,8,system/ps2/mov/videodec.c,,videoDecSetDecodeMode,"void videoDecSetDecodeMode(VideoDec *vd, int ni, int np, int nb)",,81,82
+0x001AEE80,8,system/ps2/mov/videodec.c,,videoDecBeginPut,"void videoDecBeginPut(VideoDec *vd, u_char **ptr0, int *len0, u_char **ptr1, int *len1)",,102,103
+0x001AEE88,8,system/ps2/mov/videodec.c,,videoDecEndPut,"void videoDecEndPut(VideoDec *vd, int size)",,111,112
+0x001AEE90,204,system/ps2/mov/videodec.c,,videoDecFlush,int videoDecFlush(VideoDec *vd),,213,242
+0x001AEF60,444,system/ps2/mov/videodec.c,,decBs0,int decBs0(VideoDec *vd),,281,351
+0x001AF120,8,system/ps2/mov/videodec.c,,videoDecReset,void videoDecReset(VideoDec *vd),,120,121
+0x001AF128,256,system/ps2/mov/videodec.c,,videoDecCreate,"int videoDecCreate(VideoDec *vd, u_char *mpegWork, int mpegWorkSize, u_long128 *data, u_long128 *tag, int tagSize, TimeStamp *pts, int n_pts)",,52,73
+0x001AF228,52,system/ps2/mov/videodec.c,,videoDecDelete,int videoDecDelete(VideoDec *vd),,129,133
+0x001AF260,12,system/ps2/mov/videodec.c,,videoDecAbort,void videoDecAbort(VideoDec *vd),,141,142
+0x001AF270,8,system/ps2/mov/videodec.c,,videoDecGetState,u_int videoDecGetState(VideoDec *vd),,150,151
+0x001AF278,12,system/ps2/mov/videodec.c,,videoDecSetState,"u_int videoDecSetState(VideoDec *vd, u_int state)",,159,165
+0x001AF288,28,system/ps2/mov/videodec.c,,videoDecInputCount,int videoDecInputCount(VideoDec *vd),,189,190
+0x001AF2A8,52,system/ps2/mov/videodec.c,,videoDecInputSpaceCount,int videoDecInputSpaceCount(VideoDec *vd),,198,206
+0x001AF2E0,76,system/ps2/mov/videodec.c,,videoDecIsFlushed,int videoDecIsFlushed(VideoDec *vd),,250,253
+0x001AF330,32,system/ps2/mov/videodec.c,,videoDecSetStream,"int videoDecSetStream(VideoDec *vd, int strType, int ch, sceMpegCallback cb, void *data)",,91,93
+0x001AF350,60,system/ps2/mov/videodec.c,,videoDecPutTs,"int videoDecPutTs(VideoDec *vd, long pts_val, long dts_val, u_char *start, int len)",,173,182
+0x001AF390,112,system/ps2/mov/videodec.c,,videoDecMain,void videoDecMain(VideoDec *vd),,260,271
+0x001AF400,40,system/ps2/mov/videodec.c,,mpegError,"int mpegError(sceMpeg *mp, sceMpegCbDataError *cberror, void *anyData)",,358,360
+0x001AF428,44,system/ps2/mov/videodec.c,,mpegNodata,"int mpegNodata(sceMpeg *mp, sceMpegCbData *cbdata, void *anyData)",,368,371
+0x001AF458,36,system/ps2/mov/videodec.c,,mpegStopDMA,"int mpegStopDMA(sceMpeg *mp, sceMpegCbData *cbdata, void *anyData)",,379,382
+0x001AF480,36,system/ps2/mov/videodec.c,,mpegRestartDMA,"int mpegRestartDMA(sceMpeg *mp, sceMpegCbData *cbdata, void *anyData)",,390,393
+0x001AF4A8,68,system/ps2/mov/videodec.c,,mpegTS,"int mpegTS(sceMpeg *mp, sceMpegCbDataTimeStamp *cbts, void *anyData)",,402,409
+0x001AF4F0,312,system/ps2/mov/videodec.c,static,cpy2area,"int cpy2area(u_char *pd0, int d0, u_char *pd1, int d1, u_char *ps0, int s0, u_char *ps1, int s1)",,417,436
+0x001AF628,72,system/ps2/mov/vobuf.c,,voBufCreate,"void voBufCreate(VoBuf *f, VoData *data, VoTag *tag, int size)",,36,48
+0x001AF670,16,system/ps2/mov/vobuf.c,,voBufReset,void voBufReset(VoBuf *f),,55,57
+0x001AF680,20,system/ps2/mov/vobuf.c,,voBufIsFull,int voBufIsFull(VoBuf *f),,61,62
+0x001AF698,128,system/ps2/mov/vobuf.c,,voBufIncCount,void voBufIncCount(VoBuf *f),,66,76
+0x001AF718,52,system/ps2/mov/vobuf.c,,voBufGetData,VoData *voBufGetData(VoBuf *f),,79,81
+0x001AF750,8,system/ps2/mov/vobuf.c,,voBufDelete,void voBufDelete(VoBuf *f),,51,52
+0x001AF758,12,system/ps2/mov/vobuf.c,,voBufIsEmpty,int voBufIsEmpty(VoBuf *f),,88,89
+0x001AF768,84,system/ps2/mov/vobuf.c,,voBufGetTag,VoTag *voBufGetTag(VoBuf *f),,93,96
+0x001AF7C0,32,system/ps2/mov/vobuf.c,,voBufDecCount,void voBufDecCount(VoBuf *f),,99,102
+0x001AF7E0,600,system/ps2/mov/disp.c,,clearGsMem,"void clearGsMem(int r, int g, int b, int disp_width, int disp_height)",,54,109
+0x001AFA38,880,system/ps2/mov/disp.c,,setImageTag,"void setImageTag(u_int *tags, void *image, int index, int image_w, int image_h)",,116,228
+0x001AFDA8,452,system/ps2/mov/disp.c,,vblankHandler,int vblankHandler(int val),,235,281
+0x001AFF70,72,system/ps2/mov/disp.c,,startDisplay,void startDisplay(int waitEven),,303,310
+0x001AFFB8,20,system/ps2/mov/disp.c,,endDisplay,void endDisplay(void),,318,320
+0x001AFFD0,72,system/ps2/mov/disp.c,,handler_endimage,int handler_endimage(int val),,288,294
+0x001B0018,108,system/ps2/mov/movutil.c,,loadModule,void loadModule(char *moduleName),,34,38
+0x001B0088,764,system/ps2/mov/strfile.c,,strFileOpen,"int strFileOpen(StrFile *file, char *filename)",,47,144
+0x001B0388,80,system/ps2/mov/strfile.c,,strFileClose,int strFileClose(StrFile *file),,151,158
+0x001B03D8,60,system/ps2/mov/strfile.c,,strFileRead,"int strFileRead(StrFile *file, void *buff, int size)",,166,178

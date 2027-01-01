@@ -1,0 +1,92 @@
+file,bytes,linked,why
+goose/draw.c,24,yes,
+goose/fonts.c,744,yes,
+goose/gfader.c,492,yes,
+goose/mthread.c,832,no,.text: 1 of 211 words differ
+goose/object.c,1708,yes,
+goose/ostrings.c,3720,no,.text: 1 of 940 words differ
+goose/process.c,3096,yes,
+goose/sincos.c,752,yes,
+goose/sprites.c,9148,no,1 functions are not in its object
+goose/switch.c,3072,no,.text: 47 of 776 words differ
+goose/texture.c,1676,yes,
+nba/ani3d/anim.c,27764,no,2 functions are not in its object
+nba/ani3d/pipe3d.c,11904,no,.text: 11 of 2994 words differ
+nba/arena.c,29408,no,1 functions are not in its object
+nba/attract.c,3852,no,.text: 14 of 968 words differ
+nba/atw.c,5232,no,.text: 27 of 1317 words differ
+nba/ball.c,26804,no,.text: 76 of 6722 words differ
+nba/base.c,1784,no,.text: 4 of 448 words differ
+nba/cambot.c,25208,no,4 functions are not in its object
+nba/detect.c,7820,no,1 functions are not in its object
+nba/dribbler.c,4896,no,1 functions are not in its object
+nba/drone.c,19784,no,4 functions are not in its object
+nba/drone21.c,9800,no,.text: 52 of 2461 words differ
+nba/drone2b.c,4144,no,.text: 18 of 1039 words differ
+nba/droneatw.c,3888,no,.text: 19 of 978 words differ
+nba/dronep_.c,2328,no,.data: 196 of 322 words differ; .text: 7 of 585 words differ
+nba/droneso.c,2100,no,.text: 4 of 530 words differ
+nba/dronex.c,2612,no,.text: 11 of 659 words differ
+nba/eurocom.c,17940,no,.data: overlaps another file; .text: 276 of 4513 words differ
+nba/help.c,16,yes,
+nba/main.c,108,yes,
+nba/mainproc.c,2164,no,.text: 1 of 546 words differ
+nba/mgames.c,19076,no,.text: 119 of 4792 words differ
+nba/nba.c,14744,no,1 functions are not in its object
+nba/particle.c,2960,no,2 functions are not in its object
+nba/player.c,112920,no,17 functions are not in its object
+nba/plyrinf_.c,4524,no,.text: 25 of 1138 words differ
+nba/plyrinfo.c,27024,no,2 functions are not in its object
+nba/plyrinfox.c,1508,no,1 functions are not in its object
+nba/pmisc.c,848,no,.text: 5 of 212 words differ
+nba/practice.c,908,no,.text: 7 of 229 words differ
+nba/putil.c,6644,no,.text: 1 of 1667 words differ
+nba/record.c,5100,no,.text: 2 of 1292 words differ
+nba/replay.c,11164,no,2 functions are not in its object
+nba/sel_.c,18796,no,2 functions are not in its object
+nba/seladj_.c,10112,no,.text: 23 of 2540 words differ
+nba/selcp_.c,9104,no,.rodata: overlaps another file; .text: 62 of 2288 words differ
+nba/seldrft_.c,5904,no,.text: 21 of 1477 words differ
+nba/select.c,18452,no,1 functions are not in its object
+nba/selht_.c,6832,no,.text: 23 of 1716 words differ
+nba/selplay_.c,1252,yes,
+nba/selsea_.c,6760,no,.text: 18 of 1700 words differ
+nba/seltm_.c,10576,no,2 functions are not in its object
+nba/seltrn_.c,10376,no,2 functions are not in its object
+nba/shootout.c,7264,no,.text: 21 of 1832 words differ
+nba/sounds.c,20196,no,.text: overlaps another file
+nba/teamdata.c,9716,yes,
+nba/transit.c,2904,no,1 functions are not in its object
+nba/trivia.c,7356,no,1 functions are not in its object
+nba/twentyone.c,2092,no,.text: 10 of 530 words differ
+nba/twoball.c,11384,no,.data: overlaps another file; .text: 72 of 2865 words differ
+nba/util.c,428,no,.text: 1 of 109 words differ
+nba/vsscreen.c,2852,no,1 functions are not in its object
+system/common/_memory.c,1780,yes,
+system/common/version.c,208,yes,
+system/ps2/_draw.c,13072,no,1 functions are not in its object
+system/ps2/_wrap.c,2644,no,.data: overlaps another file
+system/ps2/adpcmrpc.c,200,yes,
+system/ps2/cm.c,4396,no,.bss: overlaps another file; .data: 5 of 5 words differ; .text: 514 of 1116 words differ
+system/ps2/fs.c,804,yes,
+system/ps2/gs.c,7816,no,.text: 2 of 1963 words differ
+system/ps2/gstex.c,4324,no,.text: 6 of 1085 words differ
+system/ps2/mainps2.c,980,no,.text: 1 of 246 words differ
+system/ps2/mctool.c,5028,no,.rodata: 5 of 210 words differ; .text: overlaps another file
+system/ps2/memcard.c,25256,no,.text: 19 of 6327 words differ
+system/ps2/midi_rpc.c,436,yes,
+system/ps2/mov/audiodec.c,2416,yes,
+system/ps2/mov/disp.c,2096,no,.text: 4 of 526 words differ
+system/ps2/mov/movmain.c,2188,no,2 functions are not in its object
+system/ps2/mov/movutil.c,108,yes,
+system/ps2/mov/read.c,812,no,.rodata: overlaps another file; .text: overlaps another file
+system/ps2/mov/readbuf.c,256,yes,
+system/ps2/mov/strfile.c,904,yes,
+system/ps2/mov/vibuf.c,4740,yes,
+system/ps2/mov/videodec.c,1916,no,.text: 15 of 492 words differ
+system/ps2/mov/vobuf.c,424,yes,
+system/ps2/pad.c,5176,yes,
+system/ps2/shiftjis.c,888,yes,
+system/ps2/sjis2asc.c,444,no,.text: overlaps another file
+system/ps2/ss.c,22252,no,.text: 17 of 5575 words differ
+system/ps2/stats.c,1940,yes,
